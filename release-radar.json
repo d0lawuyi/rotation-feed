@@ -1,0 +1,132 @@
+{
+  "name": "Friday Release Radar",
+  "playlist_name": "ROTATION | Release Radar | Dec 11",
+  "mix_id": "radar-2026-12-11",
+  "local_time": "2026-12-11T22:07:31.106193-05:00",
+  "target": 20,
+  "catalog_verified": true,
+  "shortfall": 0,
+  "tracks": [
+    {
+      "title": "Glory",
+      "artist": "Wale & Smino",
+      "catalog_id": "6845219712",
+      "query": "Glory Wale & Smino"
+    },
+    {
+      "title": "Tomorrow Today",
+      "artist": "Wale & Kel-P",
+      "catalog_id": "6845209977",
+      "query": "Tomorrow Today Wale & Kel-P"
+    },
+    {
+      "title": "Michael Fredo (Intro)",
+      "artist": "Wale",
+      "catalog_id": "6845219437",
+      "query": "Michael Fredo (Intro) Wale"
+    },
+    {
+      "title": "Chalk It",
+      "artist": "Wale",
+      "catalog_id": "6845219715",
+      "query": "Chalk It Wale"
+    },
+    {
+      "title": "Fly Away Pt. 2",
+      "artist": "Wale & Summer Walker",
+      "catalog_id": "6845219718",
+      "query": "Fly Away Pt. 2 Wale & Summer Walker"
+    },
+    {
+      "title": "Michael Fredo",
+      "artist": "Wale",
+      "catalog_id": "6845219438",
+      "query": "Michael Fredo Wale"
+    },
+    {
+      "title": "Outcome",
+      "artist": "Limoblaze & LE:GEND",
+      "catalog_id": "6828593370",
+      "query": "Outcome Limoblaze & LE:GEND"
+    },
+    {
+      "title": "Ife",
+      "artist": "Limoblaze & LE:GEND",
+      "catalog_id": "6828593373",
+      "query": "Ife Limoblaze & LE:GEND"
+    },
+    {
+      "title": "Fallen",
+      "artist": "Limoblaze & LE:GEND",
+      "catalog_id": "6828593382",
+      "query": "Fallen Limoblaze & LE:GEND"
+    },
+    {
+      "title": "Moli",
+      "artist": "Limoblaze, LE:GEND & Sunkey Daniel",
+      "catalog_id": "6828593363",
+      "query": "Moli Limoblaze, LE:GEND & Sunkey Daniel"
+    },
+    {
+      "title": "AROMANCIA",
+      "artist": "Teni & Seyi Vibez",
+      "catalog_id": "6843060668",
+      "query": "AROMANCIA Teni & Seyi Vibez"
+    },
+    {
+      "title": "Payment",
+      "artist": "Dhriz & DJ CORA",
+      "catalog_id": "6841947235",
+      "query": "Payment Dhriz & DJ CORA"
+    },
+    {
+      "title": "Whisper",
+      "artist": "DJ CORA",
+      "catalog_id": "6839830894",
+      "query": "Whisper DJ CORA"
+    },
+    {
+      "title": "Makoti",
+      "artist": "Babalwa M & Kelvin Momo",
+      "catalog_id": "6844235743",
+      "query": "Makoti Babalwa M & Kelvin Momo"
+    },
+    {
+      "title": "Ku'Phelile (feat. Mashudu)",
+      "artist": "Babalwa M & Kelvin Momo",
+      "catalog_id": "6844235539",
+      "query": "Ku'Phelile (feat. Mashudu) Babalwa M & Kelvin Momo"
+    },
+    {
+      "title": "Ma'Gumeda (Outro)",
+      "artist": "Babalwa M, Kelvin Momo & Sino Msolo",
+      "catalog_id": "6844235744",
+      "query": "Ma'Gumeda (Outro) Babalwa M, Kelvin Momo & Sino Msolo"
+    },
+    {
+      "title": "Tsamaya Zembe",
+      "artist": "Tumza D'Kota, Kabza De Small & El.Stephano",
+      "catalog_id": "6844431219",
+      "query": "Tsamaya Zembe Tumza D'Kota, Kabza De Small & El.Stephano"
+    },
+    {
+      "title": "Via Church",
+      "artist": "Tumza D'Kota, Kabza De Small, El.Stephano & Jacksman",
+      "catalog_id": "6844431233",
+      "query": "Via Church Tumza D'Kota, Kabza De Small, El.Stephano & Jacksman"
+    },
+    {
+      "title": "Rock it (feat. Rams De Violinist & Djy Mloshka)",
+      "artist": "Kabza De Small, Lerumo & PaRkz_The Dj",
+      "catalog_id": "6842934725",
+      "query": "Rock it (feat. Rams De Violinist & Djy Mloshka) Kabza De Small, Lerumo & PaRkz_The Dj"
+    },
+    {
+      "title": "December No Mercy 2027 Mixtape",
+      "artist": "Dj 4kerty",
+      "catalog_id": "6845943859",
+      "query": "December No Mercy 2027 Mixtape Dj 4kerty"
+    }
+  ],
+  "schema_version": 3
+}
