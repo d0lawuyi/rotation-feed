@@ -1,198 +1,258 @@
 {
-  "name": "Outside Hours",
-  "local_time": "2026-12-11T22:07:31.106193-05:00",
+  "name": "Morning Therapy",
+  "local_time": "2026-12-12T07:05:30.068445-05:00",
   "target": 50,
-  "mix_id": "2026-12-11-18",
-  "playlist_name": "ROTATION | lagos street-pop afro dance evening | Dec 11 18:00",
-  "valid_from": "2026-12-11T18:00:00-05:00",
-  "expires_at": "2026-12-12T00:00:00-05:00",
+  "mix_id": "2026-12-12-06",
+  "playlist_name": "ROTATION | smooth r&b lagos street-pop morning | Dec 12 06:00",
+  "valid_from": "2026-12-12T06:00:00-05:00",
+  "expires_at": "2026-12-12T12:00:00-05:00",
   "schema_version": 3,
   "tracks": [
     {
-      "title": "Feel Alright",
-      "artist": "Rema & Wizkid",
-      "catalog_id": "6831560095",
-      "query": "Feel Alright Rema & Wizkid"
+      "title": "YSF",
+      "artist": "Wale, Teni & Seyi Vibez",
+      "catalog_id": "1849571247",
+      "query": "YSF Wale, Teni & Seyi Vibez"
     },
     {
-      "title": "Kiss",
-      "artist": "2Baba & Mavo",
-      "catalog_id": "6832381371",
-      "query": "Kiss 2Baba & Mavo"
+      "title": "Start",
+      "artist": "Frank Ocean",
+      "catalog_id": "1440765928",
+      "query": "Start Frank Ocean"
     },
     {
-      "title": "Whiskey",
-      "artist": "Darkoo & FOLA",
-      "catalog_id": "6831048356",
-      "query": "Whiskey Darkoo & FOLA"
+      "title": "Big Head",
+      "artist": "Wale & ODUMODUBLVCK",
+      "catalog_id": "1849571249",
+      "query": "Big Head Wale & ODUMODUBLVCK"
     },
     {
-      "title": "inbox",
-      "artist": "Minz & Mavo",
-      "catalog_id": "6835518618",
-      "query": "inbox Minz & Mavo"
+      "title": "Thinkin Bout You",
+      "artist": "Frank Ocean",
+      "catalog_id": "1440766128",
+      "query": "Thinkin Bout You Frank Ocean"
     },
     {
-      "title": "BD Baby",
-      "artist": "Seyi Vibez",
-      "catalog_id": "1819141699",
-      "query": "BD Baby Seyi Vibez"
+      "title": "City On Fire",
+      "artist": "Wale & Odeal",
+      "catalog_id": "1849567247",
+      "query": "City On Fire Wale & Odeal"
     },
     {
-      "title": "OGBA II",
-      "artist": "Jamie Black & Mavo",
-      "catalog_id": "6833471646",
-      "query": "OGBA II Jamie Black & Mavo"
+      "title": "Ballin'",
+      "artist": "PARTYNEXTDOOR",
+      "catalog_id": "1662160918",
+      "query": "Ballin' PARTYNEXTDOOR"
     },
     {
-      "title": "Man of The Year",
-      "artist": "Seyi Vibez",
-      "catalog_id": "1710231876",
-      "query": "Man of The Year Seyi Vibez"
+      "title": "Since I Have A Lover",
+      "artist": "6LACK",
+      "catalog_id": "1675613565",
+      "query": "Since I Have A Lover 6LACK"
     },
     {
-      "title": "MONEY CONSTANT",
-      "artist": "DJ Maphorisa, DJ Tunez, Wizkid & Mavo",
-      "catalog_id": "1848130579",
-      "query": "MONEY CONSTANT DJ Maphorisa, DJ Tunez, Wizkid & Mavo"
+      "title": "F o r  C e r t a i n",
+      "artist": "PARTYNEXTDOOR",
+      "catalog_id": "1738703118",
+      "query": "F o r  C e r t a i n PARTYNEXTDOOR"
     },
     {
-      "title": "Manchester",
-      "artist": "Seyi Vibez",
-      "catalog_id": "1756913985",
-      "query": "Manchester Seyi Vibez"
+      "title": "Which One",
+      "artist": "Drake & Central Cee",
+      "catalog_id": "6769649191",
+      "query": "Which One Drake & Central Cee"
     },
     {
-      "title": "Olo mi",
-      "artist": "Tml Vibez",
-      "catalog_id": "1853001548",
-      "query": "Olo mi Tml Vibez"
+      "title": "fue mejor",
+      "artist": "Kali Uchis & PARTYNEXTDOOR",
+      "catalog_id": "1541731016",
+      "query": "fue mejor Kali Uchis & PARTYNEXTDOOR"
     },
     {
-      "title": "10 Kilo",
-      "artist": "Davido",
-      "catalog_id": "1780380355",
-      "query": "10 Kilo Davido"
+      "title": "Circadian Rhythm",
+      "artist": "Drake",
+      "catalog_id": "1765800386",
+      "query": "Circadian Rhythm Drake"
     },
     {
-      "title": "Saturday Night",
-      "artist": "Ayo Maff",
-      "catalog_id": "1837765333",
-      "query": "Saturday Night Ayo Maff"
+      "title": "For Me (Remix)",
+      "artist": "Loe Shimmy & Brent Faiyaz",
+      "catalog_id": "1777073320",
+      "query": "For Me (Remix) Loe Shimmy & Brent Faiyaz"
     },
     {
-      "title": "Jowo",
-      "artist": "Davido",
-      "catalog_id": "1534199529",
-      "query": "Jowo Davido"
+      "title": "Weston Road Flows",
+      "artist": "Drake",
+      "catalog_id": "1440843059",
+      "query": "Weston Road Flows Drake"
     },
     {
-      "title": "Blessings (feat. Wizkid & Gimba)",
-      "artist": "DJ Tunez",
-      "catalog_id": "1687095868",
-      "query": "Blessings (feat. Wizkid & Gimba) DJ Tunez"
+      "title": "like it was. [bonus track]",
+      "artist": "Brent Faiyaz",
+      "catalog_id": "6797579877",
+      "query": "like it was. [bonus track] Brent Faiyaz"
     },
     {
-      "title": "If",
-      "artist": "Davido",
-      "catalog_id": "1205929261",
-      "query": "If Davido"
+      "title": "DIE TRYING",
+      "artist": "PARTYNEXTDOOR, Drake & Yebba",
+      "catalog_id": "6814098335",
+      "query": "DIE TRYING PARTYNEXTDOOR, Drake & Yebba"
     },
     {
-      "title": "Body Work",
-      "artist": "Txmmyily & Mavo",
-      "catalog_id": "1789736442",
-      "query": "Body Work Txmmyily & Mavo"
+      "title": "ROLLING STONE",
+      "artist": "Brent Faiyaz",
+      "catalog_id": "1631016227",
+      "query": "ROLLING STONE Brent Faiyaz"
     },
     {
-      "title": "Get Better",
-      "artist": "Zlatan & FOLA",
-      "catalog_id": "1800217342",
-      "query": "Get Better Zlatan & FOLA"
+      "title": "Mr Rebel",
+      "artist": "Tems",
+      "catalog_id": "1410334724",
+      "query": "Mr Rebel Tems"
     },
     {
-      "title": "Busybiza",
-      "artist": "Mavo",
-      "catalog_id": "1753833087",
-      "query": "Busybiza Mavo"
+      "title": "Best Time",
+      "artist": "Brent Faiyaz",
+      "catalog_id": "1710673361",
+      "query": "Best Time Brent Faiyaz"
     },
     {
-      "title": "One Condition",
-      "artist": "DJ Tunez, Wizkid & FOLA",
-      "catalog_id": "1824417365",
-      "query": "One Condition DJ Tunez, Wizkid & FOLA"
+      "title": "Burning",
+      "artist": "Tems",
+      "catalog_id": "1750361980",
+      "query": "Burning Tems"
     },
     {
-      "title": "Tumo Weto",
-      "artist": "Mavo",
-      "catalog_id": "1718979910",
-      "query": "Tumo Weto Mavo"
+      "title": "London Summers",
+      "artist": "Odeal",
+      "catalog_id": "1814004030",
+      "query": "London Summers Odeal"
     },
     {
-      "title": "Dangbana Riddim",
-      "artist": "Bella Shmurda & FOLA",
-      "catalog_id": "1806940484",
-      "query": "Dangbana Riddim Bella Shmurda & FOLA"
+      "title": "The Key",
+      "artist": "Tems",
+      "catalog_id": "1532252924",
+      "query": "The Key Tems"
     },
     {
-      "title": "Asphalt 8",
-      "artist": "Mavo",
-      "catalog_id": "1718979916",
-      "query": "Asphalt 8 Mavo"
+      "title": "Blame U",
+      "artist": "Odeal",
+      "catalog_id": "1777741395",
+      "query": "Blame U Odeal"
     },
     {
-      "title": "Nights In The Sun",
-      "artist": "Odeal & Wizkid",
-      "catalog_id": "1852308611",
-      "query": "Nights In The Sun Odeal & Wizkid"
+      "title": "Pink + White",
+      "artist": "Frank Ocean",
+      "catalog_id": "1146195714",
+      "query": "Pink + White Frank Ocean"
     },
     {
-      "title": "Azul (Remix)",
-      "artist": "G4 Boyz & Mavo",
-      "catalog_id": "1890840092",
-      "query": "Azul (Remix) G4 Boyz & Mavo"
+      "title": "Coming Home (feat. Jorja Smith)",
+      "artist": "Odeal & Jorja Smith",
+      "catalog_id": "6792506853",
+      "query": "Coming Home (feat. Jorja Smith) Odeal & Jorja Smith"
     },
     {
-      "title": "alone (feat. BhadBoi OML)",
-      "artist": "FOLA",
-      "catalog_id": "1777531105",
-      "query": "alone (feat. BhadBoi OML) FOLA"
+      "title": "99 (feat. Daecolm)",
+      "artist": "Olamide, Seyi Vibez, Asake & Young Jonn",
+      "catalog_id": "1811180157",
+      "query": "99 (feat. Daecolm) Olamide, Seyi Vibez, Asake & Young Jonn"
     },
     {
-      "title": "Pray",
+      "title": "Bad Girl (feat. Asake)",
       "artist": "Wizkid",
-      "catalog_id": "1780459846",
-      "query": "Pray Wizkid"
+      "catalog_id": "1780459826",
+      "query": "Bad Girl (feat. Asake) Wizkid"
     },
     {
-      "title": "First Things First",
-      "artist": "FOLA",
-      "catalog_id": "1647214297",
-      "query": "First Things First FOLA"
+      "title": "AROMANCIA",
+      "artist": "Teni & Seyi Vibez",
+      "catalog_id": "6843060668",
+      "query": "AROMANCIA Teni & Seyi Vibez"
     },
     {
-      "title": "I Love Lagos",
-      "artist": "Olamide",
-      "catalog_id": "1368233010",
-      "query": "I Love Lagos Olamide"
+      "title": "2027 Party Hard Mixtape",
+      "artist": "Dj 4kerty",
+      "catalog_id": "6839924784",
+      "query": "2027 Party Hard Mixtape Dj 4kerty"
     },
     {
-      "title": "who does that? (feat. Bella Shmurda)",
-      "artist": "FOLA",
-      "catalog_id": "1777531028",
-      "query": "who does that? (feat. Bella Shmurda) FOLA"
+      "title": "Na Money",
+      "artist": "DJ Tunez & Shoday",
+      "catalog_id": "6825989116",
+      "query": "Na Money DJ Tunez & Shoday"
     },
     {
-      "title": "Love No Go Die",
-      "artist": "Olamide",
-      "catalog_id": "1368202672",
-      "query": "Love No Go Die Olamide"
+      "title": "Ire",
+      "artist": "Abefe & Muyeez",
+      "catalog_id": "6830738214",
+      "query": "Ire Abefe & Muyeez"
     },
     {
-      "title": "Stay For The Night",
-      "artist": "Vybz Kartel & Wizkid",
-      "catalog_id": "6778629777",
-      "query": "Stay For The Night Vybz Kartel & Wizkid"
+      "title": "Simple Things",
+      "artist": "DJ Tunez, Tay Iwar, Mannywellz & Kemuel",
+      "catalog_id": "6825989118",
+      "query": "Simple Things DJ Tunez, Tay Iwar, Mannywellz & Kemuel"
+    },
+    {
+      "title": "Ukanigbe II",
+      "artist": "Mavo",
+      "catalog_id": "1736210925",
+      "query": "Ukanigbe II Mavo"
+    },
+    {
+      "title": "STINGY",
+      "artist": "DJ Tunez, Daecolm, Khaid & Kemuel",
+      "catalog_id": "1872600642",
+      "query": "STINGY DJ Tunez, Daecolm, Khaid & Kemuel"
+    },
+    {
+      "title": "Amen",
+      "artist": "Asake",
+      "catalog_id": "1891869208",
+      "query": "Amen Asake"
+    },
+    {
+      "title": "Paper",
+      "artist": "Tml Vibez, Dj 4kerty & Young Jonn",
+      "catalog_id": "1790930615",
+      "query": "Paper Tml Vibez, Dj 4kerty & Young Jonn"
+    },
+    {
+      "title": "MCBH",
+      "artist": "Asake",
+      "catalog_id": "1891869441",
+      "query": "MCBH Asake"
+    },
+    {
+      "title": "Frames (Who's Gonna Know)",
+      "artist": "Wizkid",
+      "catalog_id": "1651723704",
+      "query": "Frames (Who's Gonna Know) Wizkid"
+    },
+    {
+      "title": "Uhh Yeahh",
+      "artist": "Asake",
+      "catalog_id": "1760853928",
+      "query": "Uhh Yeahh Asake"
+    },
+    {
+      "title": "Show You the Money",
+      "artist": "Wizkid",
+      "catalog_id": "1627800104",
+      "query": "Show You the Money Wizkid"
+    },
+    {
+      "title": "MAGAA",
+      "artist": "L.A.X & Tml Vibez",
+      "catalog_id": "6771175935",
+      "query": "MAGAA L.A.X & Tml Vibez"
+    },
+    {
+      "title": "Eja Meja (feat. Asake)",
+      "artist": "BNXN",
+      "catalog_id": "6788498990",
+      "query": "Eja Meja (feat. Asake) BNXN"
     },
     {
       "title": "Where I’m from (feat. Seyi Vibez)",
@@ -201,10 +261,10 @@
       "query": "Where I’m from (feat. Seyi Vibez) Tml Vibez"
     },
     {
-      "title": "Ease Your Mind (feat. Wizkid & Kel-P)",
-      "artist": "StarBoy",
-      "catalog_id": "1490257795",
-      "query": "Ease Your Mind (feat. Wizkid & Kel-P) StarBoy"
+      "title": "BROTHER (feat. Asake)",
+      "artist": "Ashidapo",
+      "catalog_id": "1755161723",
+      "query": "BROTHER (feat. Asake) Ashidapo"
     },
     {
       "title": "Goated (feat. Seyi Vibez)",
@@ -231,76 +291,16 @@
       "query": "Bend Down Pause (feat. Wizkid) Runtown"
     },
     {
-      "title": "BODY (danz) [feat. Mavo]",
-      "artist": "CKay",
-      "catalog_id": "1846446765",
-      "query": "BODY (danz) [feat. Mavo] CKay"
-    },
-    {
-      "title": "99 (feat. Daecolm)",
-      "artist": "Olamide, Seyi Vibez, Asake & Young Jonn",
-      "catalog_id": "1811180157",
-      "query": "99 (feat. Daecolm) Olamide, Seyi Vibez, Asake & Young Jonn"
-    },
-    {
-      "title": "Bad Girl (feat. Asake)",
-      "artist": "Wizkid",
-      "catalog_id": "1780459826",
-      "query": "Bad Girl (feat. Asake) Wizkid"
-    },
-    {
-      "title": "Worldwide",
-      "artist": "Asake",
-      "catalog_id": "1760853706",
-      "query": "Worldwide Asake"
-    },
-    {
-      "title": "Call Me",
-      "artist": "KJ Spio, Mavo & Gyakie",
-      "catalog_id": "6777216354",
-      "query": "Call Me KJ Spio, Mavo & Gyakie"
-    },
-    {
-      "title": "Turbulence",
-      "artist": "Wizkid & Asake",
-      "catalog_id": "1867908449",
-      "query": "Turbulence Wizkid & Asake"
-    },
-    {
-      "title": "Welele (feat. Leemckrazy, Al Xapo, W4DE, Carter IV & Smeez & D3an)",
-      "artist": "TxC, Mavo, Shoday & RALD",
-      "catalog_id": "1856307827",
-      "query": "Welele (feat. Leemckrazy, Al Xapo, W4DE, Carter IV & Smeez & D3an) TxC, Mavo, Shoday & RALD"
-    },
-    {
-      "title": "MMS",
-      "artist": "Asake & Wizkid",
-      "catalog_id": "1760853692",
-      "query": "MMS Asake & Wizkid"
-    },
-    {
-      "title": "Eja Meja (feat. Asake)",
-      "artist": "BNXN",
-      "catalog_id": "6788498990",
-      "query": "Eja Meja (feat. Asake) BNXN"
-    },
-    {
-      "title": "Fuji Vibe",
-      "artist": "Asake",
-      "catalog_id": "1760853932",
-      "query": "Fuji Vibe Asake"
-    },
-    {
-      "title": "BROTHER (feat. Asake)",
-      "artist": "Ashidapo",
-      "catalog_id": "1755161723",
-      "query": "BROTHER (feat. Asake) Ashidapo"
-    },
-    {
       "title": "Chanel (feat. Asake)",
       "artist": "Blaqbonez",
       "catalog_id": "6841686710",
       "query": "Chanel (feat. Asake) Blaqbonez"
+    },
+    {
+      "title": "BODY (danz) [feat. Mavo]",
+      "artist": "CKay",
+      "catalog_id": "1846446765",
+      "query": "BODY (danz) [feat. Mavo] CKay"
     },
     {
       "title": "Mon Cheri (feat. Asake, Ashidapo, Chinko Ekun & Sunkey Daniel)",
