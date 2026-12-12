@@ -1,162 +1,252 @@
 {
-  "name": "Morning Therapy",
-  "local_time": "2026-12-12T07:05:30.068445-05:00",
+  "name": "Midday Motion",
+  "local_time": "2026-12-12T13:31:45.755916-05:00",
   "target": 50,
-  "mix_id": "2026-12-12-06",
-  "playlist_name": "ROTATION | smooth r&b lagos street-pop morning | Dec 12 06:00",
-  "valid_from": "2026-12-12T06:00:00-05:00",
-  "expires_at": "2026-12-12T12:00:00-05:00",
+  "mix_id": "2026-12-12-12",
+  "playlist_name": "ROTATION | street rap lagos street-pop afternoon | Dec 12 12:00",
+  "valid_from": "2026-12-12T12:00:00-05:00",
+  "expires_at": "2026-12-12T18:00:00-05:00",
   "schema_version": 3,
   "tracks": [
     {
-      "title": "YSF",
-      "artist": "Wale, Teni & Seyi Vibez",
-      "catalog_id": "1849571247",
-      "query": "YSF Wale, Teni & Seyi Vibez"
+      "title": "Chinese V",
+      "artist": "Babyface Ray & Babyfxce E",
+      "catalog_id": "6833198761",
+      "query": "Chinese V Babyface Ray & Babyfxce E"
     },
     {
-      "title": "Start",
-      "artist": "Frank Ocean",
-      "catalog_id": "1440765928",
-      "query": "Start Frank Ocean"
+      "title": "Have u ever?",
+      "artist": "YFN Lucci & YTB Fatt",
+      "catalog_id": "6836938788",
+      "query": "Have u ever? YFN Lucci & YTB Fatt"
     },
     {
-      "title": "Big Head",
-      "artist": "Wale & ODUMODUBLVCK",
-      "catalog_id": "1849571249",
-      "query": "Big Head Wale & ODUMODUBLVCK"
+      "title": "When I Call",
+      "artist": "Babyface Ray & 42 Dugg",
+      "catalog_id": "6833198755",
+      "query": "When I Call Babyface Ray & 42 Dugg"
     },
     {
-      "title": "Thinkin Bout You",
-      "artist": "Frank Ocean",
-      "catalog_id": "1440766128",
-      "query": "Thinkin Bout You Frank Ocean"
+      "title": "Trap Money",
+      "artist": "Yungeen Ace & Real Boston Richey",
+      "catalog_id": "1656318777",
+      "query": "Trap Money Yungeen Ace & Real Boston Richey"
     },
     {
-      "title": "City On Fire",
-      "artist": "Wale & Odeal",
-      "catalog_id": "1849567247",
-      "query": "City On Fire Wale & Odeal"
+      "title": "Ghetto Symphony",
+      "artist": "Babyface Ray, Peezy & King Hendrick$",
+      "catalog_id": "6833198622",
+      "query": "Ghetto Symphony Babyface Ray, Peezy & King Hendrick$"
     },
     {
-      "title": "Ballin'",
-      "artist": "PARTYNEXTDOOR",
-      "catalog_id": "1662160918",
-      "query": "Ballin' PARTYNEXTDOOR"
+      "title": "Wassam Baby",
+      "artist": "Rob49 & Lil Wayne",
+      "catalog_id": "1725274210",
+      "query": "Wassam Baby Rob49 & Lil Wayne"
     },
     {
-      "title": "Since I Have A Lover",
-      "artist": "6LACK",
-      "catalog_id": "1675613565",
-      "query": "Since I Have A Lover 6LACK"
+      "title": "Uncle Sam",
+      "artist": "Rio Da Yung Og",
+      "catalog_id": "1789712382",
+      "query": "Uncle Sam Rio Da Yung Og"
     },
     {
-      "title": "F o r  C e r t a i n",
-      "artist": "PARTYNEXTDOOR",
-      "catalog_id": "1738703118",
-      "query": "F o r  C e r t a i n PARTYNEXTDOOR"
+      "title": "Bentley Mulsanne",
+      "artist": "Rob49",
+      "catalog_id": "1690490415",
+      "query": "Bentley Mulsanne Rob49"
     },
     {
-      "title": "Which One",
-      "artist": "Drake & Central Cee",
-      "catalog_id": "6769649191",
-      "query": "Which One Drake & Central Cee"
+      "title": "Fein Rental",
+      "artist": "Rio Da Yung Og",
+      "catalog_id": "1501440118",
+      "query": "Fein Rental Rio Da Yung Og"
     },
     {
-      "title": "fue mejor",
-      "artist": "Kali Uchis & PARTYNEXTDOOR",
-      "catalog_id": "1541731016",
-      "query": "fue mejor Kali Uchis & PARTYNEXTDOOR"
+      "title": "Steppers (feat. EST Gee, Mozzy, Blac Youngsta & CMG The Label)",
+      "artist": "Yo Gotti, Moneybagg Yo & 42 Dugg",
+      "catalog_id": "1633306836",
+      "query": "Steppers (feat. EST Gee, Mozzy, Blac Youngsta & CMG The Label) Yo Gotti, Moneybagg Yo & 42 Dugg"
     },
     {
-      "title": "Circadian Rhythm",
-      "artist": "Drake",
-      "catalog_id": "1765800386",
-      "query": "Circadian Rhythm Drake"
+      "title": "X",
+      "artist": "EST Gee",
+      "catalog_id": "1643855671",
+      "query": "X EST Gee"
     },
     {
-      "title": "For Me (Remix)",
-      "artist": "Loe Shimmy & Brent Faiyaz",
-      "catalog_id": "1777073320",
-      "query": "For Me (Remix) Loe Shimmy & Brent Faiyaz"
+      "title": "Free Woo",
+      "artist": "42 Dugg",
+      "catalog_id": "1582579098",
+      "query": "Free Woo 42 Dugg"
     },
     {
-      "title": "Weston Road Flows",
-      "artist": "Drake",
-      "catalog_id": "1440843059",
-      "query": "Weston Road Flows Drake"
+      "title": "Come Home",
+      "artist": "EST Gee",
+      "catalog_id": "1643855287",
+      "query": "Come Home EST Gee"
     },
     {
-      "title": "like it was. [bonus track]",
-      "artist": "Brent Faiyaz",
-      "catalog_id": "6797579877",
-      "query": "like it was. [bonus track] Brent Faiyaz"
+      "title": "Free RIC (feat. Lil Durk)",
+      "artist": "42 Dugg",
+      "catalog_id": "1582578534",
+      "query": "Free RIC (feat. Lil Durk) 42 Dugg"
     },
     {
-      "title": "DIE TRYING",
-      "artist": "PARTYNEXTDOOR, Drake & Yebba",
-      "catalog_id": "6814098335",
-      "query": "DIE TRYING PARTYNEXTDOOR, Drake & Yebba"
+      "title": "Superman",
+      "artist": "Lil Baby & Young Thug",
+      "catalog_id": "1862603781",
+      "query": "Superman Lil Baby & Young Thug"
     },
     {
-      "title": "ROLLING STONE",
-      "artist": "Brent Faiyaz",
-      "catalog_id": "1631016227",
-      "query": "ROLLING STONE Brent Faiyaz"
+      "title": "Meet Me At The Top",
+      "artist": "Babyfxce E",
+      "catalog_id": "1732787420",
+      "query": "Meet Me At The Top Babyfxce E"
     },
     {
-      "title": "Mr Rebel",
-      "artist": "Tems",
-      "catalog_id": "1410334724",
-      "query": "Mr Rebel Tems"
+      "title": "500 Followers",
+      "artist": "Real Boston Richey",
+      "catalog_id": "6802442820",
+      "query": "500 Followers Real Boston Richey"
     },
     {
-      "title": "Best Time",
-      "artist": "Brent Faiyaz",
-      "catalog_id": "1710673361",
-      "query": "Best Time Brent Faiyaz"
+      "title": "Hot Outside",
+      "artist": "Babyfxce E",
+      "catalog_id": "1732786869",
+      "query": "Hot Outside Babyfxce E"
     },
     {
-      "title": "Burning",
-      "artist": "Tems",
-      "catalog_id": "1750361980",
-      "query": "Burning Tems"
+      "title": "Played First",
+      "artist": "Real Boston Richey",
+      "catalog_id": "6802442818",
+      "query": "Played First Real Boston Richey"
     },
     {
-      "title": "London Summers",
-      "artist": "Odeal",
-      "catalog_id": "1814004030",
-      "query": "London Summers Odeal"
+      "title": "Go Yeezy",
+      "artist": "Babyfxce E",
+      "catalog_id": "1805177808",
+      "query": "Go Yeezy Babyfxce E"
     },
     {
-      "title": "The Key",
-      "artist": "Tems",
-      "catalog_id": "1532252924",
-      "query": "The Key Tems"
+      "title": "Carnivore",
+      "artist": "Real Boston Richey",
+      "catalog_id": "6802442817",
+      "query": "Carnivore Real Boston Richey"
     },
     {
-      "title": "Blame U",
-      "artist": "Odeal",
-      "catalog_id": "1777741395",
-      "query": "Blame U Odeal"
+      "title": "Dead Fresh",
+      "artist": "Lil Baby",
+      "catalog_id": "6791695695",
+      "query": "Dead Fresh Lil Baby"
     },
     {
-      "title": "Pink + White",
-      "artist": "Frank Ocean",
-      "catalog_id": "1146195714",
-      "query": "Pink + White Frank Ocean"
+      "title": "Bet Not Lack",
+      "artist": "Screwly G",
+      "catalog_id": "1760837403",
+      "query": "Bet Not Lack Screwly G"
     },
     {
-      "title": "Coming Home (feat. Jorja Smith)",
-      "artist": "Odeal & Jorja Smith",
-      "catalog_id": "6792506853",
-      "query": "Coming Home (feat. Jorja Smith) Odeal & Jorja Smith"
+      "title": "FR",
+      "artist": "Lil Baby",
+      "catalog_id": "1649121036",
+      "query": "FR Lil Baby"
     },
     {
-      "title": "99 (feat. Daecolm)",
-      "artist": "Olamide, Seyi Vibez, Asake & Young Jonn",
-      "catalog_id": "1811180157",
-      "query": "99 (feat. Daecolm) Olamide, Seyi Vibez, Asake & Young Jonn"
+      "title": "Picked Off",
+      "artist": "Screwly G",
+      "catalog_id": "1760837398",
+      "query": "Picked Off Screwly G"
+    },
+    {
+      "title": "Everybody Shooters Too",
+      "artist": "42 Dugg & EST Gee",
+      "catalog_id": "1617325878",
+      "query": "Everybody Shooters Too 42 Dugg & EST Gee"
+    },
+    {
+      "title": "I’m Him",
+      "artist": "Screwly G",
+      "catalog_id": "1760837390",
+      "query": "I’m Him Screwly G"
+    },
+    {
+      "title": "Different Music",
+      "artist": "Rio Da Yung Og",
+      "catalog_id": "1830610719",
+      "query": "Different Music Rio Da Yung Og"
+    },
+    {
+      "title": "Shark (feat. Rio Da Yung Og)",
+      "artist": "Jorjiana",
+      "catalog_id": "1815378151",
+      "query": "Shark (feat. Rio Da Yung Og) Jorjiana"
+    },
+    {
+      "title": "Club Outside (feat. Lil Baby)",
+      "artist": "Young Stoner Life & Young Thug",
+      "catalog_id": "6807231225",
+      "query": "Club Outside (feat. Lil Baby) Young Stoner Life & Young Thug"
+    },
+    {
+      "title": "5500 Degrees (feat. Lil Baby, 42 Dugg & Rylo Rodriguez)",
+      "artist": "EST Gee",
+      "catalog_id": "1576450213",
+      "query": "5500 Degrees (feat. Lil Baby, 42 Dugg & Rylo Rodriguez) EST Gee"
+    },
+    {
+      "title": "December No Mercy 2027 Mixtape",
+      "artist": "Dj 4kerty",
+      "catalog_id": "6845943859",
+      "query": "December No Mercy 2027 Mixtape Dj 4kerty"
+    },
+    {
+      "title": "Suru (feat. Stormzy)",
+      "artist": "Asake",
+      "catalog_id": "1760853919",
+      "query": "Suru (feat. Stormzy) Asake"
+    },
+    {
+      "title": "Mamba (with Bella Shmurda & Seyi Vibez)",
+      "artist": "larrylanes, Bella Shmurda & Seyi Vibez",
+      "catalog_id": "1817716477",
+      "query": "Mamba (with Bella Shmurda & Seyi Vibez) larrylanes, Bella Shmurda & Seyi Vibez"
+    },
+    {
+      "title": "Rora",
+      "artist": "Asake",
+      "catalog_id": "1891869202",
+      "query": "Rora Asake"
+    },
+    {
+      "title": "Bullion Van",
+      "artist": "Seyi Vibez",
+      "catalog_id": "1710273250",
+      "query": "Bullion Van Seyi Vibez"
+    },
+    {
+      "title": "Gratitude",
+      "artist": "Asake",
+      "catalog_id": "1891869198",
+      "query": "Gratitude Asake"
+    },
+    {
+      "title": "Kun Faya Kun (Be and it is)",
+      "artist": "Seyi Vibez",
+      "catalog_id": "1818005995",
+      "query": "Kun Faya Kun (Be and it is) Seyi Vibez"
+    },
+    {
+      "title": "How Low (feat. Seyi Vibez) [Remix]",
+      "artist": "Kashcoming",
+      "catalog_id": "1727621745",
+      "query": "How Low (feat. Seyi Vibez) [Remix] Kashcoming"
+    },
+    {
+      "title": "Flakky",
+      "artist": "Seyi Vibez",
+      "catalog_id": "1710232231",
+      "query": "Flakky Seyi Vibez"
     },
     {
       "title": "Bad Girl (feat. Asake)",
@@ -165,88 +255,16 @@
       "query": "Bad Girl (feat. Asake) Wizkid"
     },
     {
-      "title": "AROMANCIA",
-      "artist": "Teni & Seyi Vibez",
-      "catalog_id": "6843060668",
-      "query": "AROMANCIA Teni & Seyi Vibez"
+      "title": "99 (feat. Daecolm)",
+      "artist": "Olamide, Seyi Vibez, Asake & Young Jonn",
+      "catalog_id": "1811180157",
+      "query": "99 (feat. Daecolm) Olamide, Seyi Vibez, Asake & Young Jonn"
     },
     {
-      "title": "2027 Party Hard Mixtape",
-      "artist": "Dj 4kerty",
-      "catalog_id": "6839924784",
-      "query": "2027 Party Hard Mixtape Dj 4kerty"
-    },
-    {
-      "title": "Na Money",
-      "artist": "DJ Tunez & Shoday",
-      "catalog_id": "6825989116",
-      "query": "Na Money DJ Tunez & Shoday"
-    },
-    {
-      "title": "Ire",
-      "artist": "Abefe & Muyeez",
-      "catalog_id": "6830738214",
-      "query": "Ire Abefe & Muyeez"
-    },
-    {
-      "title": "Simple Things",
-      "artist": "DJ Tunez, Tay Iwar, Mannywellz & Kemuel",
-      "catalog_id": "6825989118",
-      "query": "Simple Things DJ Tunez, Tay Iwar, Mannywellz & Kemuel"
-    },
-    {
-      "title": "Ukanigbe II",
-      "artist": "Mavo",
-      "catalog_id": "1736210925",
-      "query": "Ukanigbe II Mavo"
-    },
-    {
-      "title": "STINGY",
-      "artist": "DJ Tunez, Daecolm, Khaid & Kemuel",
-      "catalog_id": "1872600642",
-      "query": "STINGY DJ Tunez, Daecolm, Khaid & Kemuel"
-    },
-    {
-      "title": "Amen",
-      "artist": "Asake",
-      "catalog_id": "1891869208",
-      "query": "Amen Asake"
-    },
-    {
-      "title": "Paper",
-      "artist": "Tml Vibez, Dj 4kerty & Young Jonn",
-      "catalog_id": "1790930615",
-      "query": "Paper Tml Vibez, Dj 4kerty & Young Jonn"
-    },
-    {
-      "title": "MCBH",
-      "artist": "Asake",
-      "catalog_id": "1891869441",
-      "query": "MCBH Asake"
-    },
-    {
-      "title": "Frames (Who's Gonna Know)",
-      "artist": "Wizkid",
-      "catalog_id": "1651723704",
-      "query": "Frames (Who's Gonna Know) Wizkid"
-    },
-    {
-      "title": "Uhh Yeahh",
-      "artist": "Asake",
-      "catalog_id": "1760853928",
-      "query": "Uhh Yeahh Asake"
-    },
-    {
-      "title": "Show You the Money",
-      "artist": "Wizkid",
-      "catalog_id": "1627800104",
-      "query": "Show You the Money Wizkid"
-    },
-    {
-      "title": "MAGAA",
-      "artist": "L.A.X & Tml Vibez",
-      "catalog_id": "6771175935",
-      "query": "MAGAA L.A.X & Tml Vibez"
+      "title": "Goated (feat. Seyi Vibez)",
+      "artist": "Tml Vibez",
+      "catalog_id": "1715907417",
+      "query": "Goated (feat. Seyi Vibez) Tml Vibez"
     },
     {
       "title": "Eja Meja (feat. Asake)",
@@ -267,12 +285,6 @@
       "query": "BROTHER (feat. Asake) Ashidapo"
     },
     {
-      "title": "Goated (feat. Seyi Vibez)",
-      "artist": "Tml Vibez",
-      "catalog_id": "1715907417",
-      "query": "Goated (feat. Seyi Vibez) Tml Vibez"
-    },
-    {
       "title": "SPEND SPEND (feat. Mavo)",
       "artist": "Kashcoming",
       "catalog_id": "6823217856",
@@ -285,22 +297,10 @@
       "query": "Low (feat. Wizkid) Larry Gaaga"
     },
     {
-      "title": "Bend Down Pause (feat. Wizkid)",
-      "artist": "Runtown",
-      "catalog_id": "1485255723",
-      "query": "Bend Down Pause (feat. Wizkid) Runtown"
-    },
-    {
       "title": "Chanel (feat. Asake)",
       "artist": "Blaqbonez",
       "catalog_id": "6841686710",
       "query": "Chanel (feat. Asake) Blaqbonez"
-    },
-    {
-      "title": "BODY (danz) [feat. Mavo]",
-      "artist": "CKay",
-      "catalog_id": "1846446765",
-      "query": "BODY (danz) [feat. Mavo] CKay"
     },
     {
       "title": "Mon Cheri (feat. Asake, Ashidapo, Chinko Ekun & Sunkey Daniel)",
