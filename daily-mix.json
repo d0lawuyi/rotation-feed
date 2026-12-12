@@ -1,207 +1,309 @@
 {
   "name": "Outside Hours",
-  "local_time": "2026-12-11T20:38:05.079129-05:00",
+  "local_time": "2026-12-11T21:03:06.286533-05:00",
   "target": 50,
   "tracks": [
     {
-      "title": "Beginning",
-      "artist": "Ayo Maff"
+      "title": "Time To Dance",
+      "artist": "DJ Yk Mule",
+      "catalog_id": "6814513791",
+      "query": "Time To Dance DJ Yk Mule"
     },
     {
-      "title": "Sunshine",
-      "artist": "Asake"
+      "title": "Back 2 U",
+      "artist": "Seyi Vibez",
+      "catalog_id": "6803950471",
+      "query": "Back 2 U Seyi Vibez"
     },
     {
-      "title": "Group Chat",
-      "artist": "Famous Pluto, Muyeez"
-    },
-    {
-      "title": "Paper",
-      "artist": "Tml Vibez, Dj 4kerty, Young Jonn"
-    },
-    {
-      "title": "Confidential",
-      "artist": "Screwly G"
-    },
-    {
-      "title": "9 Days",
-      "artist": "Ayo Maff"
-    },
-    {
-      "title": "1 Milli",
-      "artist": "Davido"
-    },
-    {
-      "title": "Aaree Ika",
-      "artist": "DJ CORA"
-    },
-    {
-      "title": "Tumo Weto",
-      "artist": "Mavo"
-    },
-    {
-      "title": "Dangbana Riddim",
-      "artist": "Bella Shmurda, FOLA"
-    },
-    {
-      "title": "Kilobizzy",
-      "artist": "Mavo"
-    },
-    {
-      "title": "That What You Got",
-      "artist": "YTB Fatt"
-    },
-    {
-      "title": "5500 Degrees (feat. Lil Baby, 42 Dugg & Rylo Rodriguez)",
-      "artist": "EST Gee, Lil Baby, 42 Dugg, Rylo Rodriguez"
-    },
-    {
-      "title": "Krazy",
-      "artist": "Real Boston Richey"
-    },
-    {
-      "title": "Let's Do It (feat. Playboi Carti & Skooly)",
-      "artist": "Lil Baby, Playboi Carti, Skooly"
-    },
-    {
-      "title": "Oliver Groove",
-      "artist": "DJ Yk Mule"
-    },
-    {
-      "title": "Poco Dance",
-      "artist": "Papayana, Poco Lee"
-    },
-    {
-      "title": "Can't B Trusted",
-      "artist": "LUCKI, Lil Baby"
-    },
-    {
-      "title": "Shakabulizzy",
-      "artist": "Mavo"
-    },
-    {
-      "title": "Chanel (feat. Asake)",
-      "artist": "Blaqbonez, Asake"
-    },
-    {
-      "title": "Mood",
-      "artist": "Asake"
-    },
-    {
-      "title": "Neck of the Woods",
-      "artist": "Real Boston Richey"
-    },
-    {
-      "title": "PTP",
-      "artist": "Babyfxce E"
-    },
-    {
-      "title": "Pray",
-      "artist": "Wizkid"
-    },
-    {
-      "title": "Use Me",
-      "artist": "Mavo, P.Priime"
-    },
-    {
-      "title": "Nawl",
-      "artist": "Tay B, Babyfxce E"
-    },
-    {
-      "title": "Echoes (feat. Tony Duardo, Manana & Lusanda)",
-      "artist": "Uncle Waffles"
-    },
-    {
-      "title": "Day Play (feat. Dannyboi Hnr)",
-      "artist": "DJ CORA"
-    },
-    {
-      "title": "Malian Music",
-      "artist": "Dj Yk Mule"
-    },
-    {
-      "title": "All Us",
-      "artist": "Lil Baby"
-    },
-    {
-      "title": "caricature",
-      "artist": "FOLA"
-    },
-    {
-      "title": "Different Music",
-      "artist": "Rio Da Yung Og"
-    },
-    {
-      "title": "Listen To Me",
-      "artist": "Rio Da Yung Og"
-    },
-    {
-      "title": "Joy Is Here",
-      "artist": "Dj Yk Mule"
-    },
-    {
-      "title": "Fuji Vibe",
-      "artist": "Asake"
-    },
-    {
-      "title": "Where I’m from",
-      "artist": "Tml Vibez, Seyi Vibez"
-    },
-    {
-      "title": "Kai!",
-      "artist": "Olamide, Wizkid"
-    },
-    {
-      "title": "Bad To Me",
-      "artist": "Wizkid"
-    },
-    {
-      "title": "Para Boy",
-      "artist": "DJ CORA"
-    },
-    {
-      "title": "Oblelanalana",
-      "artist": "Dj Yk Mule"
-    },
-    {
-      "title": "Playa Shit",
-      "artist": "Screwly G"
-    },
-    {
-      "title": "Après Minuit (feat. Tiakola)",
-      "artist": "Wizkid"
-    },
-    {
-      "title": "Kilonso",
-      "artist": "DJ Yk Mule"
-    },
-    {
-      "title": "I’m Him",
-      "artist": "Screwly G"
-    },
-    {
-      "title": "Bobo",
-      "artist": "Olamide"
-    },
-    {
-      "title": "Suddenly (feat. Young Jonn)",
-      "artist": "Seyi Vibez"
-    },
-    {
-      "title": "Shenk Me",
-      "artist": "DJ 808, Mavo"
+      "title": "Leaked",
+      "artist": "Lil Baby",
+      "catalog_id": "1392816073",
+      "query": "Leaked Lil Baby"
     },
     {
       "title": "MMS",
-      "artist": "Asake, Wizkid"
+      "artist": "Asake & Wizkid",
+      "catalog_id": "1760853692",
+      "query": "MMS Asake & Wizkid"
+    },
+    {
+      "title": "Asphalt 8",
+      "artist": "Mavo",
+      "catalog_id": "1718979916",
+      "query": "Asphalt 8 Mavo"
+    },
+    {
+      "title": "With You (feat. Omah Lay)",
+      "artist": "Davido",
+      "catalog_id": "1780380430",
+      "query": "With You (feat. Omah Lay) Davido"
+    },
+    {
+      "title": "Show You the Money",
+      "artist": "Wizkid",
+      "catalog_id": "1627800104",
+      "query": "Show You the Money Wizkid"
+    },
+    {
+      "title": "Day Play (feat. Dannyboi Hnr)",
+      "artist": "DJ CORA",
+      "catalog_id": "1736653688",
+      "query": "Day Play (feat. Dannyboi Hnr) DJ CORA"
+    },
+    {
+      "title": "Tell The Truth",
+      "artist": "Babyfxce E",
+      "catalog_id": "1732787075",
+      "query": "Tell The Truth Babyfxce E"
+    },
+    {
+      "title": "Flakky",
+      "artist": "Seyi Vibez",
+      "catalog_id": "1710232231",
+      "query": "Flakky Seyi Vibez"
+    },
+    {
+      "title": "Felony",
+      "artist": "Ayo Maff",
+      "catalog_id": "1796252292",
+      "query": "Felony Ayo Maff"
+    },
+    {
+      "title": "Kun Faya Kun (Be and it is)",
+      "artist": "Seyi Vibez",
+      "catalog_id": "1818005995",
+      "query": "Kun Faya Kun (Be and it is) Seyi Vibez"
+    },
+    {
+      "title": "Late Night",
+      "artist": "Babyfxce E",
+      "catalog_id": "1812756653",
+      "query": "Late Night Babyfxce E"
+    },
+    {
+      "title": "Midnight Prayer",
+      "artist": "Vigro Deep",
+      "catalog_id": "1489994120",
+      "query": "Midnight Prayer Vigro Deep"
+    },
+    {
+      "title": "Where I’m from (feat. Seyi Vibez)",
+      "artist": "Tml Vibez",
+      "catalog_id": "1754571970",
+      "query": "Where I’m from (feat. Seyi Vibez) Tml Vibez"
+    },
+    {
+      "title": "Gratitude",
+      "artist": "Asake",
+      "catalog_id": "1891869198",
+      "query": "Gratitude Asake"
+    },
+    {
+      "title": "Low (feat. Wizkid)",
+      "artist": "Larry Gaaga",
+      "catalog_id": "1499198520",
+      "query": "Low (feat. Wizkid) Larry Gaaga"
+    },
+    {
+      "title": "Real Spill",
+      "artist": "Lil Baby",
+      "catalog_id": "1649120589",
+      "query": "Real Spill Lil Baby"
+    },
+    {
+      "title": "Frames (Who's Gonna Know)",
+      "artist": "Wizkid",
+      "catalog_id": "1651723704",
+      "query": "Frames (Who's Gonna Know) Wizkid"
+    },
+    {
+      "title": "BODY (danz) [feat. Mavo]",
+      "artist": "CKay",
+      "catalog_id": "1846446765",
+      "query": "BODY (danz) [feat. Mavo] CKay"
+    },
+    {
+      "title": "Joro",
+      "artist": "Wizkid",
+      "catalog_id": "1471034860",
+      "query": "Joro Wizkid"
+    },
+    {
+      "title": "Uhh Yeahh",
+      "artist": "Asake",
+      "catalog_id": "1760853928",
+      "query": "Uhh Yeahh Asake"
+    },
+    {
+      "title": "Malian Music",
+      "artist": "DJ Yk Mule",
+      "catalog_id": "1848366003",
+      "query": "Malian Music DJ Yk Mule"
+    },
+    {
+      "title": "Eja Meja (feat. Asake)",
+      "artist": "BNXN",
+      "catalog_id": "6788498990",
+      "query": "Eja Meja (feat. Asake) BNXN"
+    },
+    {
+      "title": "Ain’t Goin",
+      "artist": "Lil Baby",
+      "catalog_id": "6846205620",
+      "query": "Ain’t Goin Lil Baby"
+    },
+    {
+      "title": "BROTHER (feat. Asake)",
+      "artist": "Ashidapo",
+      "catalog_id": "1755161723",
+      "query": "BROTHER (feat. Asake) Ashidapo"
+    },
+    {
+      "title": "Chance (Na Ham)",
+      "artist": "Seyi Vibez",
+      "catalog_id": "1819142049",
+      "query": "Chance (Na Ham) Seyi Vibez"
+    },
+    {
+      "title": "Formation",
+      "artist": "Adekunle Gold & Olamide",
+      "catalog_id": "1893417493",
+      "query": "Formation Adekunle Gold & Olamide"
+    },
+    {
+      "title": "Busybiza",
+      "artist": "Mavo",
+      "catalog_id": "1753833087",
+      "query": "Busybiza Mavo"
+    },
+    {
+      "title": "Joy Joy",
+      "artist": "DJ Yk Mule",
+      "catalog_id": "1887488693",
+      "query": "Joy Joy DJ Yk Mule"
+    },
+    {
+      "title": "Essence (feat. Tems)",
+      "artist": "Wizkid",
+      "catalog_id": "1531532767",
+      "query": "Essence (feat. Tems) Wizkid"
+    },
+    {
+      "title": "First Things First",
+      "artist": "FOLA",
+      "catalog_id": "1647214297",
+      "query": "First Things First FOLA"
+    },
+    {
+      "title": "Hunter Boys Street Mix 2025 (DJ Mix)",
+      "artist": "DJ CORA",
+      "catalog_id": "1865557655",
+      "query": "Hunter Boys Street Mix 2025 (DJ Mix) DJ CORA"
+    },
+    {
+      "title": "One Condition",
+      "artist": "DJ Tunez, Wizkid & FOLA",
+      "catalog_id": "1824417365",
+      "query": "One Condition DJ Tunez, Wizkid & FOLA"
     },
     {
       "title": "Turbulence",
-      "artist": "Wizkid, Asake"
+      "artist": "Wizkid & Asake",
+      "catalog_id": "1867908449",
+      "query": "Turbulence Wizkid & Asake"
     },
     {
-      "title": "Call Me (feat. Tu Musica)",
-      "artist": "KJ Spio, Mavo, Gyakie, Ronaldinho Gaúcho, Tu Musica"
+      "title": "Call Me",
+      "artist": "KJ Spio, Mavo & Gyakie",
+      "catalog_id": "6777216354",
+      "query": "Call Me KJ Spio, Mavo & Gyakie"
+    },
+    {
+      "title": "Bitch You Weird",
+      "artist": "Real Boston Richey",
+      "catalog_id": "6763396038",
+      "query": "Bitch You Weird Real Boston Richey"
+    },
+    {
+      "title": "Carnivore",
+      "artist": "Real Boston Richey",
+      "catalog_id": "6802442817",
+      "query": "Carnivore Real Boston Richey"
+    },
+    {
+      "title": "MCBH",
+      "artist": "Asake",
+      "catalog_id": "1891869441",
+      "query": "MCBH Asake"
+    },
+    {
+      "title": "Uwelona (feat. Tony Duardo, Boi Bizza, Nvcho and Sino Msolo)",
+      "artist": "Uncle Waffles",
+      "catalog_id": "1639131178",
+      "query": "Uwelona (feat. Tony Duardo, Boi Bizza, Nvcho and Sino Msolo) Uncle Waffles"
+    },
+    {
+      "title": "Cheap",
+      "artist": "Real Boston Richey",
+      "catalog_id": "1706408169",
+      "query": "Cheap Real Boston Richey"
+    },
+    {
+      "title": "Eduro Joor",
+      "artist": "DJ CORA",
+      "catalog_id": "1835919741",
+      "query": "Eduro Joor DJ CORA"
+    },
+    {
+      "title": "Street Memory",
+      "artist": "DJ Yk Mule",
+      "catalog_id": "1872384380",
+      "query": "Street Memory DJ Yk Mule"
+    },
+    {
+      "title": "Amen",
+      "artist": "Asake",
+      "catalog_id": "1891869208",
+      "query": "Amen Asake"
+    },
+    {
+      "title": "Dead Fresh",
+      "artist": "Lil Baby",
+      "catalog_id": "6791695695",
+      "query": "Dead Fresh Lil Baby"
+    },
+    {
+      "title": "Bad Girl (feat. Asake)",
+      "artist": "Wizkid",
+      "catalog_id": "1780459826",
+      "query": "Bad Girl (feat. Asake) Wizkid"
+    },
+    {
+      "title": "Man of The Year",
+      "artist": "Seyi Vibez",
+      "catalog_id": "1710231876",
+      "query": "Man of The Year Seyi Vibez"
+    },
+    {
+      "title": "Let’s Do It",
+      "artist": "Lil Baby, Playboi Carti & Skooly",
+      "catalog_id": "1862603353",
+      "query": "Let’s Do It Lil Baby, Playboi Carti & Skooly"
+    },
+    {
+      "title": "Sax Dance Guitar (feat. Mastertune)",
+      "artist": "DJ Yk Mule",
+      "catalog_id": "1871438589",
+      "query": "Sax Dance Guitar (feat. Mastertune) DJ Yk Mule"
+    },
+    {
+      "title": "Confidential",
+      "artist": "Screwly G",
+      "catalog_id": "1756811459",
+      "query": "Confidential Screwly G"
     }
-  ]
+  ],
+  "shortfall": 0,
+  "catalog_verified": true
 }
