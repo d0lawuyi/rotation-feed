@@ -1,225 +1,171 @@
 {
-  "name": "Morning Therapy",
-  "local_time": "2026-12-13T06:40:54.008287-05:00",
+  "name": "Midday Motion",
+  "local_time": "2026-12-13T12:40:44.149075-05:00",
   "target": 50,
-  "mix_id": "2026-12-13-06",
-  "playlist_name": "ROTATION | sunday smooth r&b morning | Dec 13 06:00",
-  "valid_from": "2026-12-13T06:00:00-05:00",
-  "expires_at": "2026-12-13T12:00:00-05:00",
+  "mix_id": "2026-12-13-12",
+  "playlist_name": "ROTATION | sunday street rap afternoon | Dec 13 12:00",
+  "valid_from": "2026-12-13T12:00:00-05:00",
+  "expires_at": "2026-12-13T18:00:00-05:00",
   "schema_version": 3,
   "tracks": [
     {
-      "title": "Tomorrow Today",
-      "artist": "Wale & Kel-P",
-      "catalog_id": "6845209977",
-      "query": "Tomorrow Today Wale & Kel-P"
+      "title": "Wadup Wadup",
+      "artist": "Real Boston Richey",
+      "catalog_id": "6835598598",
+      "query": "Wadup Wadup Real Boston Richey"
     },
     {
-      "title": "Lagos Love",
-      "artist": "Tems",
-      "catalog_id": "1853635935",
-      "query": "Lagos Love Tems"
+      "title": "Everybody Shooters Too",
+      "artist": "42 Dugg & EST Gee",
+      "catalog_id": "1617325878",
+      "query": "Everybody Shooters Too 42 Dugg & EST Gee"
     },
     {
-      "title": "On Me",
-      "artist": "6LACK & Odeal",
-      "catalog_id": "1884792304",
-      "query": "On Me 6LACK & Odeal"
+      "title": "Dead Fresh",
+      "artist": "Lil Baby",
+      "catalog_id": "6791695695",
+      "query": "Dead Fresh Lil Baby"
     },
     {
-      "title": "Joy",
-      "artist": "PARTYNEXTDOOR",
-      "catalog_id": "6803230851",
-      "query": "Joy PARTYNEXTDOOR"
+      "title": "Get Back (Instrumental)",
+      "artist": "YTB Fatt",
+      "catalog_id": "1772996972",
+      "query": "Get Back (Instrumental) YTB Fatt"
     },
     {
-      "title": "Overthink",
-      "artist": "Wale & Elmiene",
-      "catalog_id": "6793423261",
-      "query": "Overthink Wale & Elmiene"
+      "title": "Do Dat",
+      "artist": "Rio Da Yung Og",
+      "catalog_id": "1789712379",
+      "query": "Do Dat Rio Da Yung Og"
     },
     {
-      "title": "Wild Irish Roses",
-      "artist": "Smino",
-      "catalog_id": "1443261137",
-      "query": "Wild Irish Roses Smino"
+      "title": "Have u ever?",
+      "artist": "YFN Lucci & YTB Fatt",
+      "catalog_id": "6836938788",
+      "query": "Have u ever? YFN Lucci & YTB Fatt"
     },
     {
-      "title": "18",
-      "artist": "Kris Wu, Rich Brian, Trippie Redd, Joji & Baauer",
-      "catalog_id": "1336342086",
-      "query": "18 Kris Wu, Rich Brian, Trippie Redd, Joji & Baauer"
+      "title": "Lose A Loser",
+      "artist": "Real Boston Richey",
+      "catalog_id": "6802442823",
+      "query": "Lose A Loser Real Boston Richey"
     },
     {
-      "title": "Long Nights",
-      "artist": "6LACK",
-      "catalog_id": "1519170037",
-      "query": "Long Nights 6LACK"
+      "title": "In The Air",
+      "artist": "YTB Fatt & Rylo Rodriguez",
+      "catalog_id": "1747693951",
+      "query": "In The Air YTB Fatt & Rylo Rodriguez"
     },
     {
-      "title": "Crystal Tears",
-      "artist": "Elmiene",
-      "catalog_id": "1733878476",
-      "query": "Crystal Tears Elmiene"
+      "title": "Help Me 2",
+      "artist": "Real Boston Richey",
+      "catalog_id": "1771900544",
+      "query": "Help Me 2 Real Boston Richey"
     },
     {
-      "title": "The Grinch",
-      "artist": "Trippie Redd",
-      "catalog_id": "1711426501",
-      "query": "The Grinch Trippie Redd"
+      "title": "Conspiracy V2",
+      "artist": "YTB Fatt & Lil Durk",
+      "catalog_id": "1760042113",
+      "query": "Conspiracy V2 YTB Fatt & Lil Durk"
     },
     {
-      "title": "PRBLMS",
-      "artist": "6LACK",
-      "catalog_id": "1443075794",
-      "query": "PRBLMS 6LACK"
+      "title": "Let’s Do It",
+      "artist": "Lil Baby, Playboi Carti & Skooly",
+      "catalog_id": "1862603353",
+      "query": "Let’s Do It Lil Baby, Playboi Carti & Skooly"
     },
     {
-      "title": "Belly",
-      "artist": "Wale",
-      "catalog_id": "1852124945",
-      "query": "Belly Wale"
+      "title": "Different Music",
+      "artist": "Rio Da Yung Og",
+      "catalog_id": "1830610719",
+      "query": "Different Music Rio Da Yung Og"
     },
     {
-      "title": "Miss Hot July",
-      "artist": "Elmiene",
-      "catalog_id": "1832776764",
-      "query": "Miss Hot July Elmiene"
+      "title": "Fine Shit",
+      "artist": "Real Boston Richey",
+      "catalog_id": "1878179289",
+      "query": "Fine Shit Real Boston Richey"
     },
     {
-      "title": "Look What You've Done",
-      "artist": "Drake",
-      "catalog_id": "1440746689",
-      "query": "Look What You've Done Drake"
+      "title": "ON DET",
+      "artist": "Moneybagg Yo & YTB Fatt",
+      "catalog_id": "1751425509",
+      "query": "ON DET Moneybagg Yo & YTB Fatt"
     },
     {
-      "title": "Reclusive",
-      "artist": "Elmiene",
-      "catalog_id": "1860405760",
-      "query": "Reclusive Elmiene"
+      "title": "Lose Control",
+      "artist": "C Stunna & Real Boston Richey",
+      "catalog_id": "1756978483",
+      "query": "Lose Control C Stunna & Real Boston Richey"
     },
     {
-      "title": "Jodeci Freestyle (feat. J. Cole)",
-      "artist": "Drake",
-      "catalog_id": "1475179806",
-      "query": "Jodeci Freestyle (feat. J. Cole) Drake"
+      "title": "UNDEFEATED",
+      "artist": "EST Gee",
+      "catalog_id": "1676725200",
+      "query": "UNDEFEATED EST Gee"
     },
     {
-      "title": "Nights In The Sun",
-      "artist": "Odeal & Wizkid",
-      "catalog_id": "1852308611",
-      "query": "Nights In The Sun Odeal & Wizkid"
+      "title": "Tell The Truth",
+      "artist": "Babyfxce E",
+      "catalog_id": "1732787075",
+      "query": "Tell The Truth Babyfxce E"
     },
     {
-      "title": "7969 Santa",
-      "artist": "Drake",
-      "catalog_id": "1710694573",
-      "query": "7969 Santa Drake"
+      "title": "Club Outside (feat. Lil Baby)",
+      "artist": "Young Stoner Life & Young Thug",
+      "catalog_id": "6807231225",
+      "query": "Club Outside (feat. Lil Baby) Young Stoner Life & Young Thug"
     },
     {
-      "title": "For Me (Remix)",
-      "artist": "Loe Shimmy & Brent Faiyaz",
-      "catalog_id": "1777073320",
-      "query": "For Me (Remix) Loe Shimmy & Brent Faiyaz"
+      "title": "Death Around The Corner (feat. Machine Gun Kelly)",
+      "artist": "EST Gee",
+      "catalog_id": "1643855685",
+      "query": "Death Around The Corner (feat. Machine Gun Kelly) EST Gee"
     },
     {
-      "title": "Emotionless",
-      "artist": "Drake",
-      "catalog_id": "1406109861",
-      "query": "Emotionless Drake"
+      "title": "PTP",
+      "artist": "Babyfxce E",
+      "catalog_id": "1756783760",
+      "query": "PTP Babyfxce E"
     },
     {
-      "title": "like it was. [bonus track]",
-      "artist": "Brent Faiyaz",
-      "catalog_id": "6797579877",
-      "query": "like it was. [bonus track] Brent Faiyaz"
+      "title": "Leaked",
+      "artist": "Lil Baby",
+      "catalog_id": "1392816073",
+      "query": "Leaked Lil Baby"
     },
     {
-      "title": "Pound Cake / Paris Morton Music 2 (feat. JAŸ-Z)",
-      "artist": "Drake",
-      "catalog_id": "1440820758",
-      "query": "Pound Cake / Paris Morton Music 2 (feat. JAŸ-Z) Drake"
+      "title": "Fox Boyz",
+      "artist": "Screwly G",
+      "catalog_id": "1760837397",
+      "query": "Fox Boyz Screwly G"
     },
     {
-      "title": "Best Time",
-      "artist": "Brent Faiyaz",
-      "catalog_id": "1710673361",
-      "query": "Best Time Brent Faiyaz"
+      "title": "Late Night",
+      "artist": "Babyfxce E",
+      "catalog_id": "1812756653",
+      "query": "Late Night Babyfxce E"
     },
     {
-      "title": "Which One",
-      "artist": "Drake & Central Cee",
-      "catalog_id": "6769649191",
-      "query": "Which One Drake & Central Cee"
+      "title": "Real Spill",
+      "artist": "Lil Baby",
+      "catalog_id": "1649120589",
+      "query": "Real Spill Lil Baby"
     },
     {
-      "title": "ROLLING STONE",
-      "artist": "Brent Faiyaz",
-      "catalog_id": "1631016227",
-      "query": "ROLLING STONE Brent Faiyaz"
-    },
-    {
-      "title": "Circadian Rhythm",
-      "artist": "Drake",
-      "catalog_id": "1765800386",
-      "query": "Circadian Rhythm Drake"
-    },
-    {
-      "title": "Burning",
-      "artist": "Tems",
-      "catalog_id": "1750361980",
-      "query": "Burning Tems"
-    },
-    {
-      "title": "Jumbotron Shit Poppin",
-      "artist": "Drake",
-      "catalog_id": "1653012715",
-      "query": "Jumbotron Shit Poppin Drake"
-    },
-    {
-      "title": "London Summers",
-      "artist": "Odeal",
-      "catalog_id": "1814004030",
-      "query": "London Summers Odeal"
-    },
-    {
-      "title": "Weston Road Flows",
-      "artist": "Drake",
-      "catalog_id": "1440843059",
-      "query": "Weston Road Flows Drake"
-    },
-    {
-      "title": "Blame U",
-      "artist": "Odeal",
-      "catalog_id": "1777741395",
-      "query": "Blame U Odeal"
-    },
-    {
-      "title": "The Remorse",
-      "artist": "Drake",
-      "catalog_id": "1584449542",
-      "query": "The Remorse Drake"
-    },
-    {
-      "title": "Coming Home (feat. Jorja Smith)",
-      "artist": "Odeal & Jorja Smith",
-      "catalog_id": "6792506853",
-      "query": "Coming Home (feat. Jorja Smith) Odeal & Jorja Smith"
-    },
-    {
-      "title": "DIE TRYING",
-      "artist": "PARTYNEXTDOOR, Drake & Yebba",
-      "catalog_id": "6814098335",
-      "query": "DIE TRYING PARTYNEXTDOOR, Drake & Yebba"
-    },
-    {
-      "title": "Pink + White",
-      "artist": "Frank Ocean",
-      "catalog_id": "1146195714",
-      "query": "Pink + White Frank Ocean"
+      "title": "Shark (feat. Rio Da Yung Og)",
+      "artist": "Jorjiana",
+      "catalog_id": "1815378151",
+      "query": "Shark (feat. Rio Da Yung Og) Jorjiana"
     }
   ],
-  "shortfall": 15,
+  "shortfall": 25,
   "catalog_verified": true,
-  "engine_version": "5.1"
+  "engine_version": "5.3",
+  "tempo_target_bpm": [
+    80,
+    135
+  ],
+  "tempo_matched": 0,
+  "tempo_unknown": 25
 }
