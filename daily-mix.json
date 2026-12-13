@@ -1,126 +1,174 @@
 {
-  "name": "After Dark",
-  "local_time": "2026-12-13T00:41:00.165854-05:00",
+  "name": "Morning Therapy",
+  "local_time": "2026-12-13T06:40:54.008287-05:00",
   "target": 50,
-  "mix_id": "2026-12-13-00",
-  "playlist_name": "ROTATION | sunday smooth r&b melodic rap late night | Dec 13 00:00",
-  "valid_from": "2026-12-13T00:00:00-05:00",
-  "expires_at": "2026-12-13T06:00:00-05:00",
+  "mix_id": "2026-12-13-06",
+  "playlist_name": "ROTATION | sunday smooth r&b morning | Dec 13 06:00",
+  "valid_from": "2026-12-13T06:00:00-05:00",
+  "expires_at": "2026-12-13T12:00:00-05:00",
   "schema_version": 3,
   "tracks": [
     {
-      "title": "Michael Fredo (Intro)",
-      "artist": "Wale",
-      "catalog_id": "6845219437",
-      "query": "Michael Fredo (Intro) Wale"
+      "title": "Tomorrow Today",
+      "artist": "Wale & Kel-P",
+      "catalog_id": "6845209977",
+      "query": "Tomorrow Today Wale & Kel-P"
     },
     {
-      "title": "DSN",
-      "artist": "Brent Faiyaz",
-      "catalog_id": "1021415267",
-      "query": "DSN Brent Faiyaz"
-    },
-    {
-      "title": "Chalk It",
-      "artist": "Wale",
-      "catalog_id": "6845219715",
-      "query": "Chalk It Wale"
-    },
-    {
-      "title": "Bluffin",
-      "artist": "Brent Faiyaz",
-      "catalog_id": "1488014202",
-      "query": "Bluffin Brent Faiyaz"
-    },
-    {
-      "title": "Conundrum",
-      "artist": "Wale",
-      "catalog_id": "6845219095",
-      "query": "Conundrum Wale"
-    },
-    {
-      "title": "Burn One (Interlude)",
-      "artist": "Brent Faiyaz",
-      "catalog_id": "1287758289",
-      "query": "Burn One (Interlude) Brent Faiyaz"
-    },
-    {
-      "title": "Blanco Pt. 2 (feat. Freddie Gibbs)",
-      "artist": "Wale",
-      "catalog_id": "6845219716",
-      "query": "Blanco Pt. 2 (feat. Freddie Gibbs) Wale"
-    },
-    {
-      "title": "First",
+      "title": "Lagos Love",
       "artist": "Tems",
-      "catalog_id": "1853635931",
-      "query": "First Tems"
+      "catalog_id": "1853635935",
+      "query": "Lagos Love Tems"
     },
     {
-      "title": "Where To Start",
+      "title": "On Me",
+      "artist": "6LACK & Odeal",
+      "catalog_id": "1884792304",
+      "query": "On Me 6LACK & Odeal"
+    },
+    {
+      "title": "Joy",
+      "artist": "PARTYNEXTDOOR",
+      "catalog_id": "6803230851",
+      "query": "Joy PARTYNEXTDOOR"
+    },
+    {
+      "title": "Overthink",
+      "artist": "Wale & Elmiene",
+      "catalog_id": "6793423261",
+      "query": "Overthink Wale & Elmiene"
+    },
+    {
+      "title": "Wild Irish Roses",
+      "artist": "Smino",
+      "catalog_id": "1443261137",
+      "query": "Wild Irish Roses Smino"
+    },
+    {
+      "title": "18",
+      "artist": "Kris Wu, Rich Brian, Trippie Redd, Joji & Baauer",
+      "catalog_id": "1336342086",
+      "query": "18 Kris Wu, Rich Brian, Trippie Redd, Joji & Baauer"
+    },
+    {
+      "title": "Long Nights",
+      "artist": "6LACK",
+      "catalog_id": "1519170037",
+      "query": "Long Nights 6LACK"
+    },
+    {
+      "title": "Crystal Tears",
+      "artist": "Elmiene",
+      "catalog_id": "1733878476",
+      "query": "Crystal Tears Elmiene"
+    },
+    {
+      "title": "The Grinch",
+      "artist": "Trippie Redd",
+      "catalog_id": "1711426501",
+      "query": "The Grinch Trippie Redd"
+    },
+    {
+      "title": "PRBLMS",
+      "artist": "6LACK",
+      "catalog_id": "1443075794",
+      "query": "PRBLMS 6LACK"
+    },
+    {
+      "title": "Belly",
       "artist": "Wale",
-      "catalog_id": "6845219105",
-      "query": "Where To Start Wale"
+      "catalog_id": "1852124945",
+      "query": "Belly Wale"
     },
     {
-      "title": "Damages",
+      "title": "Miss Hot July",
+      "artist": "Elmiene",
+      "catalog_id": "1832776764",
+      "query": "Miss Hot July Elmiene"
+    },
+    {
+      "title": "Look What You've Done",
+      "artist": "Drake",
+      "catalog_id": "1440746689",
+      "query": "Look What You've Done Drake"
+    },
+    {
+      "title": "Reclusive",
+      "artist": "Elmiene",
+      "catalog_id": "1860405760",
+      "query": "Reclusive Elmiene"
+    },
+    {
+      "title": "Jodeci Freestyle (feat. J. Cole)",
+      "artist": "Drake",
+      "catalog_id": "1475179806",
+      "query": "Jodeci Freestyle (feat. J. Cole) Drake"
+    },
+    {
+      "title": "Nights In The Sun",
+      "artist": "Odeal & Wizkid",
+      "catalog_id": "1852308611",
+      "query": "Nights In The Sun Odeal & Wizkid"
+    },
+    {
+      "title": "7969 Santa",
+      "artist": "Drake",
+      "catalog_id": "1710694573",
+      "query": "7969 Santa Drake"
+    },
+    {
+      "title": "For Me (Remix)",
+      "artist": "Loe Shimmy & Brent Faiyaz",
+      "catalog_id": "1777073320",
+      "query": "For Me (Remix) Loe Shimmy & Brent Faiyaz"
+    },
+    {
+      "title": "Emotionless",
+      "artist": "Drake",
+      "catalog_id": "1406109861",
+      "query": "Emotionless Drake"
+    },
+    {
+      "title": "like it was. [bonus track]",
+      "artist": "Brent Faiyaz",
+      "catalog_id": "6797579877",
+      "query": "like it was. [bonus track] Brent Faiyaz"
+    },
+    {
+      "title": "Pound Cake / Paris Morton Music 2 (feat. JAŸ-Z)",
+      "artist": "Drake",
+      "catalog_id": "1440820758",
+      "query": "Pound Cake / Paris Morton Music 2 (feat. JAŸ-Z) Drake"
+    },
+    {
+      "title": "Best Time",
+      "artist": "Brent Faiyaz",
+      "catalog_id": "1710673361",
+      "query": "Best Time Brent Faiyaz"
+    },
+    {
+      "title": "Which One",
+      "artist": "Drake & Central Cee",
+      "catalog_id": "6769649191",
+      "query": "Which One Drake & Central Cee"
+    },
+    {
+      "title": "ROLLING STONE",
+      "artist": "Brent Faiyaz",
+      "catalog_id": "1631016227",
+      "query": "ROLLING STONE Brent Faiyaz"
+    },
+    {
+      "title": "Circadian Rhythm",
+      "artist": "Drake",
+      "catalog_id": "1765800386",
+      "query": "Circadian Rhythm Drake"
+    },
+    {
+      "title": "Burning",
       "artist": "Tems",
-      "catalog_id": "1532252919",
-      "query": "Damages Tems"
-    },
-    {
-      "title": "Be Easy (feat. Brazy)",
-      "artist": "Odeal",
-      "catalog_id": "1688167548",
-      "query": "Be Easy (feat. Brazy) Odeal"
-    },
-    {
-      "title": "Isaka II (6am)",
-      "artist": "Ciza, Tems & OMAH LAY",
-      "catalog_id": "1835834716",
-      "query": "Isaka II (6am) Ciza, Tems & OMAH LAY"
-    },
-    {
-      "title": "Cry On You",
-      "artist": "Mannywellz & Odeal",
-      "catalog_id": "6822801272",
-      "query": "Cry On You Mannywellz & Odeal"
-    },
-    {
-      "title": "90 Proof",
-      "artist": "Smino & J. Cole",
-      "catalog_id": "1646547545",
-      "query": "90 Proof Smino & J. Cole"
-    },
-    {
-      "title": "You're Stuck",
-      "artist": "Odeal & Summer Walker",
-      "catalog_id": "1777741389",
-      "query": "You're Stuck Odeal & Summer Walker"
-    },
-    {
-      "title": "Lonely",
-      "artist": "Wale & Shaboozey",
-      "catalog_id": "6845219707",
-      "query": "Lonely Wale & Shaboozey"
-    },
-    {
-      "title": "Mwah!",
-      "artist": "Lojay & Odeal",
-      "catalog_id": "1802237383",
-      "query": "Mwah! Lojay & Odeal"
-    },
-    {
-      "title": "Fly Away",
-      "artist": "Wale",
-      "catalog_id": "6845219459",
-      "query": "Fly Away Wale"
-    },
-    {
-      "title": "So Beautiful",
-      "artist": "Johnny Venus & 6LACK",
-      "catalog_id": "1798273053",
-      "query": "So Beautiful Johnny Venus & 6LACK"
+      "catalog_id": "1750361980",
+      "query": "Burning Tems"
     },
     {
       "title": "Jumbotron Shit Poppin",
@@ -129,10 +177,22 @@
       "query": "Jumbotron Shit Poppin Drake"
     },
     {
-      "title": "Ex Calling",
-      "artist": "6LACK",
-      "catalog_id": "1443075855",
-      "query": "Ex Calling 6LACK"
+      "title": "London Summers",
+      "artist": "Odeal",
+      "catalog_id": "1814004030",
+      "query": "London Summers Odeal"
+    },
+    {
+      "title": "Weston Road Flows",
+      "artist": "Drake",
+      "catalog_id": "1440843059",
+      "query": "Weston Road Flows Drake"
+    },
+    {
+      "title": "Blame U",
+      "artist": "Odeal",
+      "catalog_id": "1777741395",
+      "query": "Blame U Odeal"
     },
     {
       "title": "The Remorse",
@@ -141,175 +201,25 @@
       "query": "The Remorse Drake"
     },
     {
-      "title": "Higher",
-      "artist": "Tems",
-      "catalog_id": "1532252614",
-      "query": "Higher Tems"
+      "title": "Coming Home (feat. Jorja Smith)",
+      "artist": "Odeal & Jorja Smith",
+      "catalog_id": "6792506853",
+      "query": "Coming Home (feat. Jorja Smith) Odeal & Jorja Smith"
     },
     {
-      "title": "New Bestie",
-      "artist": "Drake",
-      "catalog_id": "6769649198",
-      "query": "New Bestie Drake"
+      "title": "DIE TRYING",
+      "artist": "PARTYNEXTDOOR, Drake & Yebba",
+      "catalog_id": "6814098335",
+      "query": "DIE TRYING PARTYNEXTDOOR, Drake & Yebba"
     },
     {
-      "title": "99 (feat. Daecolm)",
-      "artist": "Olamide, Seyi Vibez, Asake & Young Jonn",
-      "catalog_id": "1811180157",
-      "query": "99 (feat. Daecolm) Olamide, Seyi Vibez, Asake & Young Jonn"
-    },
-    {
-      "title": "Bad Girl (feat. Asake)",
-      "artist": "Wizkid",
-      "catalog_id": "1780459826",
-      "query": "Bad Girl (feat. Asake) Wizkid"
-    },
-    {
-      "title": "awade",
-      "artist": "FOLA",
-      "catalog_id": "6810267029",
-      "query": "awade FOLA"
-    },
-    {
-      "title": "Maria (feat. Lasmid)",
-      "artist": "Tml Vibez",
-      "catalog_id": "1755813698",
-      "query": "Maria (feat. Lasmid) Tml Vibez"
-    },
-    {
-      "title": "who does that? (feat. Bella Shmurda)",
-      "artist": "FOLA",
-      "catalog_id": "1777531028",
-      "query": "who does that? (feat. Bella Shmurda) FOLA"
-    },
-    {
-      "title": "Where I’m from (feat. Seyi Vibez)",
-      "artist": "Tml Vibez",
-      "catalog_id": "1754571970",
-      "query": "Where I’m from (feat. Seyi Vibez) Tml Vibez"
-    },
-    {
-      "title": "alone (feat. BhadBoi OML)",
-      "artist": "FOLA",
-      "catalog_id": "1777531105",
-      "query": "alone (feat. BhadBoi OML) FOLA"
-    },
-    {
-      "title": "Goated (feat. Seyi Vibez)",
-      "artist": "Tml Vibez",
-      "catalog_id": "1715907417",
-      "query": "Goated (feat. Seyi Vibez) Tml Vibez"
-    },
-    {
-      "title": "Eja Meja (feat. Asake)",
-      "artist": "BNXN",
-      "catalog_id": "6788498990",
-      "query": "Eja Meja (feat. Asake) BNXN"
-    },
-    {
-      "title": "SPEND SPEND (feat. Mavo)",
-      "artist": "Kashcoming",
-      "catalog_id": "6823217856",
-      "query": "SPEND SPEND (feat. Mavo) Kashcoming"
-    },
-    {
-      "title": "Low (feat. Wizkid)",
-      "artist": "Larry Gaaga",
-      "catalog_id": "1499198520",
-      "query": "Low (feat. Wizkid) Larry Gaaga"
-    },
-    {
-      "title": "How Low (feat. Seyi Vibez) [Remix]",
-      "artist": "Kashcoming",
-      "catalog_id": "1727621745",
-      "query": "How Low (feat. Seyi Vibez) [Remix] Kashcoming"
-    },
-    {
-      "title": "Chanel (feat. Asake)",
-      "artist": "Blaqbonez",
-      "catalog_id": "6841686710",
-      "query": "Chanel (feat. Asake) Blaqbonez"
-    },
-    {
-      "title": "Cage Feeling",
-      "artist": "YoungBoy Never Broke Again",
-      "catalog_id": "1610227093",
-      "query": "Cage Feeling YoungBoy Never Broke Again"
-    },
-    {
-      "title": "Boyz Don't Cry",
-      "artist": "Rod Wave",
-      "catalog_id": "1705141986",
-      "query": "Boyz Don't Cry Rod Wave"
-    },
-    {
-      "title": "Perfecto",
-      "artist": "YoungBoy Never Broke Again",
-      "catalog_id": "1882484551",
-      "query": "Perfecto YoungBoy Never Broke Again"
-    },
-    {
-      "title": "Long Journey",
-      "artist": "Rod Wave",
-      "catalog_id": "1708124686",
-      "query": "Long Journey Rod Wave"
-    },
-    {
-      "title": "Holy",
-      "artist": "YoungBoy Never Broke Again",
-      "catalog_id": "1638212106",
-      "query": "Holy YoungBoy Never Broke Again"
-    },
-    {
-      "title": "25",
-      "artist": "Rod Wave",
-      "catalog_id": "1773340059",
-      "query": "25 Rod Wave"
-    },
-    {
-      "title": "Can't Let The World In",
-      "artist": "Rich The Kid & YoungBoy Never Broke Again",
-      "catalog_id": "1540665202",
-      "query": "Can't Let The World In Rich The Kid & YoungBoy Never Broke Again"
-    },
-    {
-      "title": "Bruddas",
-      "artist": "Rylo Rodriguez",
-      "catalog_id": "6775925319",
-      "query": "Bruddas Rylo Rodriguez"
-    },
-    {
-      "title": "Everything Different",
-      "artist": "Culture Jam, YoungBoy Never Broke Again & Rod Wave",
-      "catalog_id": "1567088078",
-      "query": "Everything Different Culture Jam, YoungBoy Never Broke Again & Rod Wave"
-    },
-    {
-      "title": "Unfuckwitable",
-      "artist": "Rylo Rodriguez",
-      "catalog_id": "1694600024",
-      "query": "Unfuckwitable Rylo Rodriguez"
-    },
-    {
-      "title": "Flags To The Sky (feat. YoungBoy Never Broke Again)",
-      "artist": "NoCap",
-      "catalog_id": "1627527520",
-      "query": "Flags To The Sky (feat. YoungBoy Never Broke Again) NoCap"
-    },
-    {
-      "title": "LIVING UP",
-      "artist": "Hurricane Wisdom",
-      "catalog_id": "1882843611",
-      "query": "LIVING UP Hurricane Wisdom"
-    },
-    {
-      "title": "5500 Degrees (feat. Lil Baby, 42 Dugg & Rylo Rodriguez)",
-      "artist": "EST Gee",
-      "catalog_id": "1576450213",
-      "query": "5500 Degrees (feat. Lil Baby, 42 Dugg & Rylo Rodriguez) EST Gee"
+      "title": "Pink + White",
+      "artist": "Frank Ocean",
+      "catalog_id": "1146195714",
+      "query": "Pink + White Frank Ocean"
     }
   ],
-  "shortfall": 0,
+  "shortfall": 15,
   "catalog_verified": true,
-  "engine_version": "5.0"
+  "engine_version": "5.1"
 }
