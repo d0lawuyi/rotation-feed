@@ -1,0 +1,66 @@
+{
+  "playlist_name": "Velvet Afterglow",
+  "target": 200,
+  "tracks": [
+    {
+      "title": "Pink + White",
+      "artist": "Frank Ocean",
+      "apple_music_url": "https://music.apple.com/us/song/1146195714"
+    },
+    {
+      "title": "Get You (feat. Kali Uchis)",
+      "artist": "Daniel Caesar",
+      "apple_music_url": "https://music.apple.com/us/song/1799080775"
+    },
+    {
+      "title": "What You Heard",
+      "artist": "Sonder",
+      "apple_music_url": "https://music.apple.com/us/song/1450541516"
+    },
+    {
+      "title": "Break from Toronto",
+      "artist": "PARTYNEXTDOOR",
+      "apple_music_url": "https://music.apple.com/us/song/1662160914"
+    },
+    {
+      "title": "Pretty Little Fears (feat. J. Cole)",
+      "artist": "6LACK",
+      "apple_music_url": "https://music.apple.com/us/song/1434346001"
+    },
+    {
+      "title": "London Summers",
+      "artist": "Odeal",
+      "apple_music_url": "https://music.apple.com/us/song/1822666385"
+    },
+    {
+      "title": "The Key",
+      "artist": "Tems",
+      "apple_music_url": "https://music.apple.com/us/song/1532252924"
+    },
+    {
+      "title": "Summers Over Interlude",
+      "artist": "Drake",
+      "apple_music_url": "https://music.apple.com/us/song/1440841723"
+    },
+    {
+      "title": "I Like It",
+      "artist": "DeBarge",
+      "apple_music_url": "https://music.apple.com/us/song/1443817879"
+    },
+    {
+      "title": "Someday",
+      "artist": "Elmiene",
+      "apple_music_url": "https://music.apple.com/us/song/1704060605"
+    },
+    {
+      "title": "I Wanna Sex You Up (Single Mix)",
+      "artist": "Color Me Badd",
+      "apple_music_url": "https://music.apple.com/us/song/281619481"
+    },
+    {
+      "title": "505",
+      "artist": "Arctic Monkeys",
+      "apple_music_url": "https://music.apple.com/us/song/251499791"
+    }
+  ]
+}
