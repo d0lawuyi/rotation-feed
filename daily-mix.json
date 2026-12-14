@@ -1,361 +1,334 @@
 {
-  "name": "After Dark",
-  "local_time": "2026-12-14T00:41:12.584790-05:00",
+  "name": "Morning Therapy",
+  "local_time": "2026-12-14T06:41:01.518965-05:00",
   "target": 50,
-  "mix_id": "2026-12-14-00",
-  "playlist_name": "velvet melodies late night",
-  "valid_from": "2026-12-14T00:00:00-05:00",
-  "expires_at": "2026-12-14T06:00:00-05:00",
+  "mix_id": "2026-12-14-06",
+  "playlist_name": "morning windows down morning",
+  "valid_from": "2026-12-14T06:00:00-05:00",
+  "expires_at": "2026-12-14T12:00:00-05:00",
   "schema_version": 3,
   "tracks": [
     {
-      "title": "Glory",
-      "artist": "Wale & Smino",
-      "catalog_id": "6845210271",
-      "query": "Glory Wale & Smino",
+      "title": "No One Knows",
+      "artist": "Brent Faiyaz",
+      "catalog_id": "1153937630",
+      "query": "No One Knows Brent Faiyaz",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6845210271"
+      "apple_music_url": "https://music.apple.com/us/song/1153937630"
     },
     {
-      "title": "Dreams Money Can Buy",
+      "title": "Voices in My Head (Interlude)",
+      "artist": "Tems",
+      "catalog_id": "1750362206",
+      "query": "Voices in My Head (Interlude) Tems",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1750362206"
+    },
+    {
+      "title": "F**k the World (Summer in London)",
+      "artist": "Brent Faiyaz",
+      "catalog_id": "1468335898",
+      "query": "F**k the World (Summer in London) Brent Faiyaz",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1468335898"
+    },
+    {
+      "title": "Molotov",
+      "artist": "Odeal",
+      "catalog_id": "1852308442",
+      "query": "Molotov Odeal",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1852308442"
+    },
+    {
+      "title": "Running on E",
+      "artist": "Brent Faiyaz",
+      "catalog_id": "1544548761",
+      "query": "Running on E Brent Faiyaz",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1544548761"
+    },
+    {
+      "title": "SHOWBIZ",
+      "artist": "Odeal",
+      "catalog_id": "1777741393",
+      "query": "SHOWBIZ Odeal",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1777741393"
+    },
+    {
+      "title": "HELLZ ANGEL",
+      "artist": "Amaarae",
+      "catalog_id": "1534617542",
+      "query": "HELLZ ANGEL Amaarae",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1534617542",
+      "passport_scene": "lagos-alte",
+      "passport_label": "lagos in another dimension",
+      "passport_region": "Nigeria / Ghana"
+    },
+    {
+      "title": "Venom",
+      "artist": "Odeal",
+      "catalog_id": "1455856540",
+      "query": "Venom Odeal",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1455856540"
+    },
+    {
+      "title": "Allure",
+      "artist": "Brent Faiyaz",
+      "catalog_id": "1544547903",
+      "query": "Allure Brent Faiyaz",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1544547903"
+    },
+    {
+      "title": "Monster Boys",
+      "artist": "Odeal",
+      "catalog_id": "1822666388",
+      "query": "Monster Boys Odeal",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1822666388"
+    },
+    {
+      "title": "First World Problemz / Nobody Carez",
+      "artist": "Brent Faiyaz",
+      "catalog_id": "1287758290",
+      "query": "First World Problemz / Nobody Carez Brent Faiyaz",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1287758290"
+    },
+    {
+      "title": "Dansah",
+      "artist": "Marzi & Odeal",
+      "catalog_id": "1475780538",
+      "query": "Dansah Marzi & Odeal",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1475780538"
+    },
+    {
+      "title": "Showmetheway !!",
+      "artist": "Cruel Santino & Poco Lee",
+      "catalog_id": "1670235314",
+      "query": "Showmetheway !! Cruel Santino & Poco Lee",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1670235314",
+      "passport_scene": "lagos-alte",
+      "passport_label": "lagos in another dimension",
+      "passport_region": "Nigeria / Ghana"
+    },
+    {
+      "title": "30 for 30 Freestyle",
       "artist": "Drake",
-      "catalog_id": "1475177817",
-      "query": "Dreams Money Can Buy Drake",
+      "catalog_id": "1440843413",
+      "query": "30 for 30 Freestyle Drake",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1475177817"
+      "apple_music_url": "https://music.apple.com/us/song/1440843413"
     },
     {
-      "title": "Home",
-      "artist": "Brent Faiyaz",
-      "catalog_id": "1287758287",
-      "query": "Home Brent Faiyaz",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1287758287"
-    },
-    {
-      "title": "Come Thru",
-      "artist": "Drake",
-      "catalog_id": "1440829873",
-      "query": "Come Thru Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440829873"
-    },
-    {
-      "title": "Why'z It So Hard",
-      "artist": "Brent Faiyaz",
-      "catalog_id": "1438193394",
-      "query": "Why'z It So Hard Brent Faiyaz",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1438193394"
-    },
-    {
-      "title": "Girls Need Love (Remix)",
-      "artist": "Summer Walker & Drake",
-      "catalog_id": "1481606296",
-      "query": "Girls Need Love (Remix) Summer Walker & Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1481606296"
-    },
-    {
-      "title": "Cilvia Demo",
-      "artist": "Isaiah Rashad",
-      "catalog_id": "807204237",
-      "query": "Cilvia Demo Isaiah Rashad",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/807204237",
-      "passport_scene": "soul-rap",
-      "passport_label": "soul in the verses",
-      "passport_region": "US"
-    },
-    {
-      "title": "Womanizer",
-      "artist": "Odeal",
-      "catalog_id": "1255775471",
-      "query": "Womanizer Odeal",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1255775471"
-    },
-    {
-      "title": "Poison",
-      "artist": "Brent Faiyaz",
-      "catalog_id": "1153937624",
-      "query": "Poison Brent Faiyaz",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1153937624"
-    },
-    {
-      "title": "How I Live (Live)",
-      "artist": "Odeal",
-      "catalog_id": "1441193897",
-      "query": "How I Live (Live) Odeal",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1441193897"
-    },
-    {
-      "title": "Lens",
-      "artist": "Frank Ocean",
-      "catalog_id": "1229433402",
-      "query": "Lens Frank Ocean",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1229433402"
-    },
-    {
-      "title": "Dance Floor",
-      "artist": "Odeal",
-      "catalog_id": "1441835012",
-      "query": "Dance Floor Odeal",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1441835012"
-    },
-    {
-      "title": "Jerome (feat. Joey Bada$$)",
-      "artist": "Mick Jenkins",
-      "catalog_id": "1503803993",
-      "query": "Jerome (feat. Joey Bada$$) Mick Jenkins",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1503803993",
-      "passport_scene": "soul-rap",
-      "passport_label": "soul in the verses",
-      "passport_region": "US"
-    },
-    {
-      "title": "Bite Back",
-      "artist": "Odeal",
-      "catalog_id": "1408928874",
-      "query": "Bite Back Odeal",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1408928874"
-    },
-    {
-      "title": "Wus Good / Curious",
+      "title": "WEST DISTRICT",
       "artist": "PARTYNEXTDOOR",
-      "catalog_id": "1662160916",
-      "query": "Wus Good / Curious PARTYNEXTDOOR",
+      "catalog_id": "6814094492",
+      "query": "WEST DISTRICT PARTYNEXTDOOR",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1662160916"
+      "apple_music_url": "https://music.apple.com/us/song/6814094492"
     },
     {
-      "title": "OTW",
-      "artist": "Khalid, 6LACK & Ty Dolla $ign",
-      "catalog_id": "1373820766",
-      "query": "OTW Khalid, 6LACK & Ty Dolla $ign",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1373820766"
-    },
-    {
-      "title": "C h e e r s",
-      "artist": "PARTYNEXTDOOR",
-      "catalog_id": "1738702602",
-      "query": "C h e e r s PARTYNEXTDOOR",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1738702602"
-    },
-    {
-      "title": "Coupe Se' Yern",
-      "artist": "Smino",
-      "catalog_id": "1414622110",
-      "query": "Coupe Se' Yern Smino",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1414622110"
-    },
-    {
-      "title": "Make a Mall",
-      "artist": "Preme & PARTYNEXTDOOR",
-      "catalog_id": "1595720201",
-      "query": "Make a Mall Preme & PARTYNEXTDOOR",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1595720201"
-    },
-    {
-      "title": "A lot",
-      "artist": "Isaiah Rashad",
-      "catalog_id": "1149507782",
-      "query": "A lot Isaiah Rashad",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1149507782",
-      "passport_scene": "soul-rap",
-      "passport_label": "soul in the verses",
-      "passport_region": "US"
-    },
-    {
-      "title": "Sex In The Porsche",
-      "artist": "Diddy & PARTYNEXTDOOR",
-      "catalog_id": "1658908827",
-      "query": "Sex In The Porsche Diddy & PARTYNEXTDOOR",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1658908827"
-    },
-    {
-      "title": "Grab the Wheel",
-      "artist": "Timbaland & 6LACK",
-      "catalog_id": "1318853054",
-      "query": "Grab the Wheel Timbaland & 6LACK",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1318853054"
-    },
-    {
-      "title": "Ciabatta",
-      "artist": "Smino",
-      "catalog_id": "1264155472",
-      "query": "Ciabatta Smino",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1264155472",
-      "passport_scene": "soul-rap",
-      "passport_label": "soul in the verses",
-      "passport_region": "US"
-    },
-    {
-      "title": "Ghetto Christmas",
-      "artist": "Love Renaissance (LVRN), 6LACK & Summer Walker",
-      "catalog_id": "1539592349",
-      "query": "Ghetto Christmas Love Renaissance (LVRN), 6LACK & Summer Walker",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1539592349"
-    },
-    {
-      "title": "Run Up",
-      "artist": "Major Lazer, PARTYNEXTDOOR & Nicki Minaj",
-      "catalog_id": "1694799731",
-      "query": "Run Up Major Lazer, PARTYNEXTDOOR & Nicki Minaj",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1694799731"
-    },
-    {
-      "title": "L.M.F.",
-      "artist": "Smino",
-      "catalog_id": "1441333671",
-      "query": "L.M.F. Smino",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1441333671",
-      "passport_scene": "soul-rap",
-      "passport_label": "soul in the verses",
-      "passport_region": "US"
-    },
-    {
-      "title": "Miss Hot July",
-      "artist": "Elmiene & Ghostface Killah",
-      "catalog_id": "1851234478",
-      "query": "Miss Hot July Elmiene & Ghostface Killah",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1851234478"
-    },
-    {
-      "title": "Maraca",
-      "artist": "Smino",
-      "catalog_id": "1440884457",
-      "query": "Maraca Smino",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440884457"
-    },
-    {
-      "title": "KILLA MODE (feat. Storm Ford)",
-      "artist": "WESTSIDE BOOGIE",
-      "catalog_id": "1628877881",
-      "query": "KILLA MODE (feat. Storm Ford) WESTSIDE BOOGIE",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1628877881",
-      "passport_scene": "soul-rap",
-      "passport_label": "soul in the verses",
-      "passport_region": "US"
-    },
-    {
-      "title": "The Ride",
+      "title": "Tuscan Leather",
       "artist": "Drake",
-      "catalog_id": "1440643128",
-      "query": "The Ride Drake",
+      "catalog_id": "1440824487",
+      "query": "Tuscan Leather Drake",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440643128"
+      "apple_music_url": "https://music.apple.com/us/song/1440824487"
     },
     {
-      "title": "Bless Me",
+      "title": "Sleigh",
+      "artist": "Smino, monte booker & Masego",
+      "catalog_id": "1492543612",
+      "query": "Sleigh Smino, monte booker & Masego",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1492543612"
+    },
+    {
+      "title": "With You (feat. PARTYNEXTDOOR)",
+      "artist": "Drake",
+      "catalog_id": "1440841378",
+      "query": "With You (feat. PARTYNEXTDOOR) Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1440841378"
+    },
+    {
+      "title": "No Fuss",
+      "artist": "OG Parker & PARTYNEXTDOOR",
+      "catalog_id": "1601742373",
+      "query": "No Fuss OG Parker & PARTYNEXTDOOR",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1601742373"
+    },
+    {
+      "title": "Cash (feat. Davido) [Remix]",
+      "artist": "Lady Donli",
+      "catalog_id": "1491814595",
+      "query": "Cash (feat. Davido) [Remix] Lady Donli",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1491814595",
+      "passport_scene": "lagos-alte",
+      "passport_label": "lagos in another dimension",
+      "passport_region": "Nigeria / Ghana"
+    },
+    {
+      "title": "Just Might",
+      "artist": "Summer Walker & PARTYNEXTDOOR",
+      "catalog_id": "1481606182",
+      "query": "Just Might Summer Walker & PARTYNEXTDOOR",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1481606182"
+    },
+    {
+      "title": "The Motion",
+      "artist": "Drake",
+      "catalog_id": "1475177818",
+      "query": "The Motion Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1475177818"
+    },
+    {
+      "title": "Rules",
       "artist": "6LACK",
-      "catalog_id": "1114626007",
-      "query": "Bless Me 6LACK",
+      "catalog_id": "1440898173",
+      "query": "Rules 6LACK",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1114626007"
+      "apple_music_url": "https://music.apple.com/us/song/1440898173"
     },
     {
-      "title": "Crack Rock",
-      "artist": "Frank Ocean",
-      "catalog_id": "1440766579",
-      "query": "Crack Rock Frank Ocean",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440766579"
-    },
-    {
-      "title": "I'm Convinced",
-      "artist": "Mick Jenkins",
-      "catalog_id": "1492746845",
-      "query": "I'm Convinced Mick Jenkins",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1492746845",
-      "passport_scene": "soul-rap",
-      "passport_label": "soul in the verses",
-      "passport_region": "US"
-    },
-    {
-      "title": "Emotionless",
+      "title": "Diplomatic Immunity",
       "artist": "Drake",
-      "catalog_id": "1418213268",
-      "query": "Emotionless Drake",
+      "catalog_id": "1413883588",
+      "query": "Diplomatic Immunity Drake",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1418213268"
+      "apple_music_url": "https://music.apple.com/us/song/1413883588"
     },
     {
-      "title": "Switch",
-      "artist": "6LACK",
-      "catalog_id": "1434346005",
-      "query": "Switch 6LACK",
+      "title": "Trina",
+      "artist": "Smino",
+      "catalog_id": "1484103198",
+      "query": "Trina Smino",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1434346005"
+      "apple_music_url": "https://music.apple.com/us/song/1484103198"
     },
     {
-      "title": "Weston Road Flows",
+      "title": "Long Way Home (feat. SkweiRd)",
+      "artist": "Nonso Amadi",
+      "catalog_id": "1034977213",
+      "query": "Long Way Home (feat. SkweiRd) Nonso Amadi",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1034977213",
+      "passport_scene": "lagos-alte",
+      "passport_label": "lagos in another dimension",
+      "passport_region": "Nigeria / Ghana"
+    },
+    {
+      "title": "Max Julien",
+      "artist": "Wale",
+      "catalog_id": "6845210265",
+      "query": "Max Julien Wale",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6845210265"
+    },
+    {
+      "title": "Two Birds, One Stone",
       "artist": "Drake",
-      "catalog_id": "1440841375",
-      "query": "Weston Road Flows Drake",
+      "catalog_id": "1444854680",
+      "query": "Two Birds, One Stone Drake",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440841375"
+      "apple_music_url": "https://music.apple.com/us/song/1444854680"
     },
     {
-      "title": "Nights In The Sun",
-      "artist": "Odeal & Wizkid",
-      "catalog_id": "1852308611",
-      "query": "Nights In The Sun Odeal & Wizkid",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1852308611"
+      "title": "Imported",
+      "artist": "Jessie Reyez & 6LACK",
+      "catalog_id": "1458389579",
+      "query": "Imported Jessie Reyez & 6LACK",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1458389579"
     },
     {
-      "title": "Jumbotron Shit Poppin",
+      "title": "Wednesday Night Interlude (feat. PARTYNEXTDOOR)",
       "artist": "Drake",
-      "catalog_id": "1652999570",
-      "query": "Jumbotron Shit Poppin Drake",
+      "catalog_id": "1440840300",
+      "query": "Wednesday Night Interlude (feat. PARTYNEXTDOOR) Drake",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1652999570"
+      "apple_music_url": "https://music.apple.com/us/song/1440840300"
     },
     {
-      "title": "For Me (Remix)",
-      "artist": "Loe Shimmy & Brent Faiyaz",
-      "catalog_id": "1777073320",
-      "query": "For Me (Remix) Loe Shimmy & Brent Faiyaz",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1777073320"
-    },
-    {
-      "title": "The Remorse",
+      "title": "Unforgettable (feat. Young Jeezy)",
       "artist": "Drake",
-      "catalog_id": "1584282131",
-      "query": "The Remorse Drake",
+      "catalog_id": "1440762714",
+      "query": "Unforgettable (feat. Young Jeezy) Drake",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1584282131"
+      "apple_music_url": "https://music.apple.com/us/song/1440762714"
     },
     {
-      "title": "Best Time",
-      "artist": "Brent Faiyaz",
-      "catalog_id": "1710673740",
-      "query": "Best Time Brent Faiyaz",
+      "title": "Never",
+      "artist": "Nonso Amadi",
+      "catalog_id": "1473378306",
+      "query": "Never Nonso Amadi",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1710673740"
+      "apple_music_url": "https://music.apple.com/us/song/1473378306",
+      "passport_scene": "lagos-alte",
+      "passport_label": "lagos in another dimension",
+      "passport_region": "Nigeria / Ghana"
+    },
+    {
+      "title": "Middle of the Ocean",
+      "artist": "Drake",
+      "catalog_id": "1652999567",
+      "query": "Middle of the Ocean Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1652999567"
+    },
+    {
+      "title": "Nice For What",
+      "artist": "Drake",
+      "catalog_id": "1418213383",
+      "query": "Nice For What Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1418213383"
+    },
+    {
+      "title": "Come and See Me",
+      "artist": "PARTYNEXTDOOR & Drake",
+      "catalog_id": "6800906664",
+      "query": "Come and See Me PARTYNEXTDOOR & Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6800906664"
+    },
+    {
+      "title": "SAD GIRLZ LUV MONEY (feat. Kali Uchis) [Remix]",
+      "artist": "Amaarae & MOLIY",
+      "catalog_id": "1596135564",
+      "query": "SAD GIRLZ LUV MONEY (feat. Kali Uchis) [Remix] Amaarae & MOLIY",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1596135564",
+      "passport_scene": "lagos-alte",
+      "passport_label": "lagos in another dimension",
+      "passport_region": "Nigeria / Ghana"
+    },
+    {
+      "title": "Over My Dead Body",
+      "artist": "Drake",
+      "catalog_id": "1440642618",
+      "query": "Over My Dead Body Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1440642618"
+    },
+    {
+      "title": "New Bestie",
+      "artist": "Drake",
+      "catalog_id": "6769557062",
+      "query": "New Bestie Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6769557062"
     },
     {
       "title": "7969 Santa",
@@ -366,14 +339,6 @@
       "apple_music_url": "https://music.apple.com/us/song/1716979126"
     },
     {
-      "title": "ROLLING STONE",
-      "artist": "Brent Faiyaz",
-      "catalog_id": "1629943104",
-      "query": "ROLLING STONE Brent Faiyaz",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1629943104"
-    },
-    {
       "title": "DIE TRYING",
       "artist": "PARTYNEXTDOOR, Drake & Yebba",
       "catalog_id": "6814096109",
@@ -382,69 +347,104 @@
       "apple_music_url": "https://music.apple.com/us/song/6814096109"
     },
     {
-      "title": "like it was. [bonus track]",
-      "artist": "Brent Faiyaz",
-      "catalog_id": "6797579877",
-      "query": "like it was. [bonus track] Brent Faiyaz",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6797579877"
+      "title": "Outside",
+      "artist": "Dayo Bello & Odeal",
+      "catalog_id": "1678308029",
+      "query": "Outside Dayo Bello & Odeal",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1678308029"
     },
     {
-      "title": "Burning",
-      "artist": "Tems",
-      "catalog_id": "1750361980",
-      "query": "Burning Tems",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1750361980"
-    },
-    {
-      "title": "London Summers",
-      "artist": "Odeal",
-      "catalog_id": "1814004030",
-      "query": "London Summers Odeal",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1814004030"
-    },
-    {
-      "title": "Pink + White",
+      "title": "Nights",
       "artist": "Frank Ocean",
-      "catalog_id": "1146195714",
-      "query": "Pink + White Frank Ocean",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1146195714"
+      "catalog_id": "1146195720",
+      "query": "Nights Frank Ocean",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1146195720"
     },
     {
-      "title": "Blame U",
-      "artist": "Odeal",
-      "catalog_id": "1777741395",
-      "query": "Blame U Odeal",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1777741395"
+      "title": "Chargie1653mp3",
+      "artist": "Odeal & Marzi",
+      "catalog_id": "1459054326",
+      "query": "Chargie1653mp3 Odeal & Marzi",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1459054326"
     },
     {
-      "title": "Coming Home (feat. Jorja Smith)",
-      "artist": "Odeal & Jorja Smith",
-      "catalog_id": "6792506853",
-      "query": "Coming Home (feat. Jorja Smith) Odeal & Jorja Smith",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6792506853"
+      "title": "Biking (feat. JAŸ-Z & Tyler, the Creator)",
+      "artist": "Frank Ocean",
+      "catalog_id": "1225119941",
+      "query": "Biking (feat. JAŸ-Z & Tyler, the Creator) Frank Ocean",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1225119941"
+    },
+    {
+      "title": "Dragon Fruit Freestyle",
+      "artist": "Lady Donli",
+      "catalog_id": "1570956623",
+      "query": "Dragon Fruit Freestyle Lady Donli",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1570956623",
+      "passport_scene": "lagos-alte",
+      "passport_label": "lagos in another dimension",
+      "passport_region": "Nigeria / Ghana"
+    },
+    {
+      "title": "Señorita",
+      "artist": "RzBeats, Dizzilo & Odeal",
+      "catalog_id": "1458257296",
+      "query": "Señorita RzBeats, Dizzilo & Odeal",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1458257296"
+    },
+    {
+      "title": "Nobody But You",
+      "artist": "Sonder & Jorja Smith",
+      "catalog_id": "1554579037",
+      "query": "Nobody But You Sonder & Jorja Smith",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1554579037"
+    },
+    {
+      "title": "ROLLING STONE",
+      "artist": "Brent Faiyaz",
+      "catalog_id": "1629943104",
+      "query": "ROLLING STONE Brent Faiyaz",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1629943104"
+    },
+    {
+      "title": "Crack Rock",
+      "artist": "Frank Ocean",
+      "catalog_id": "1440766579",
+      "query": "Crack Rock Frank Ocean",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1440766579"
+    },
+    {
+      "title": "Best Time",
+      "artist": "Brent Faiyaz",
+      "catalog_id": "1710673740",
+      "query": "Best Time Brent Faiyaz",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1710673740"
     }
   ],
   "shortfall": 0,
   "catalog_verified": true,
   "engine_version": "5.6.2",
   "tempo_filter": "disabled_pending_reliable_source",
-  "favorites": 18,
-  "discoveries": 32,
-  "release_discoveries": 1,
-  "explicit_tracks": 42,
-  "naturally_nonexplicit_tracks": 8,
+  "favorites": 7,
+  "discoveries": 43,
+  "release_discoveries": 0,
+  "explicit_tracks": 50,
+  "naturally_nonexplicit_tracks": 0,
   "censored_tracks": 0,
-  "rotation_title": "velvet melodies late night",
+  "rotation_title": "morning windows down morning",
   "naming_mood": "after-hours",
-  "context_title": "smooth r&b late night",
+  "context_title": "smooth r&b morning",
   "passport_scenes": [
-    "soul-rap"
+    "lagos-alte"
   ],
   "passport_count": 7,
   "passport_target": 7,
