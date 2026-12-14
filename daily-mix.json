@@ -1,449 +1,452 @@
 {
-  "name": "Midday Motion",
-  "local_time": "2026-12-14T12:40:44.494159-05:00",
+  "name": "Outside Hours",
+  "local_time": "2026-12-14T18:41:17.162789-05:00",
   "target": 50,
-  "mix_id": "2026-12-14-12",
-  "playlist_name": "still applying pressure sunlit hours",
-  "valid_from": "2026-12-14T12:00:00-05:00",
-  "expires_at": "2026-12-14T18:00:00-05:00",
+  "mix_id": "2026-12-14-18",
+  "playlist_name": "bassline business nightfall",
+  "valid_from": "2026-12-14T18:00:00-05:00",
+  "expires_at": "2026-12-15T00:00:00-05:00",
   "schema_version": 3,
   "tracks": [
     {
-      "title": "Never Recover",
-      "artist": "Lil Baby, Gunna & Drake",
-      "catalog_id": "1437955727",
-      "query": "Never Recover Lil Baby, Gunna & Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1437955727"
-    },
-    {
-      "title": "Next Up",
-      "artist": "Babyfxce E",
-      "catalog_id": "1619194724",
-      "query": "Next Up Babyfxce E",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1619194724"
-    },
-    {
-      "title": "What Happened",
-      "artist": "YTB Fatt & Lil Baby",
-      "catalog_id": "1756680041",
-      "query": "What Happened YTB Fatt & Lil Baby",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1756680041"
-    },
-    {
-      "title": "2 Guns",
-      "artist": "Fox BD & Screwly G",
-      "catalog_id": "1789872774",
-      "query": "2 Guns Fox BD & Screwly G",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1789872774"
-    },
-    {
-      "title": "All of a Sudden (feat. Moneybagg Yo)",
-      "artist": "Lil Baby",
-      "catalog_id": "1440928667",
-      "query": "All of a Sudden (feat. Moneybagg Yo) Lil Baby",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440928667"
-    },
-    {
-      "title": "Demons Whispering",
-      "artist": "Screwly G",
-      "catalog_id": "1793259842",
-      "query": "Demons Whispering Screwly G",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1793259842"
-    },
-    {
-      "title": "Flows (feat. Sleepy Hallow)",
-      "artist": "Sheff G",
-      "catalog_id": "1479636663",
-      "query": "Flows (feat. Sleepy Hallow) Sheff G",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1479636663",
-      "passport_scene": "ny-drill",
-      "passport_label": "borough frequency",
-      "passport_region": "US Northeast / UK"
-    },
-    {
-      "title": "Letter To Fam",
-      "artist": "Screwly G",
-      "catalog_id": "1787326723",
-      "query": "Letter To Fam Screwly G",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1787326723"
-    },
-    {
-      "title": "Frank Nitty",
-      "artist": "FBE Starks & Babyfxce E",
-      "catalog_id": "1639408757",
-      "query": "Frank Nitty FBE Starks & Babyfxce E",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1639408757"
-    },
-    {
-      "title": "In to Win",
-      "artist": "Headie One",
-      "catalog_id": "1439095334",
-      "query": "In to Win Headie One",
+      "title": "Makoti",
+      "artist": "Babalwa M & Kelvin Momo",
+      "catalog_id": "6844235743",
+      "query": "Makoti Babalwa M & Kelvin Momo",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1439095334",
-      "passport_scene": "ny-drill",
-      "passport_label": "borough frequency",
-      "passport_region": "US Northeast / UK"
+      "apple_music_url": "https://music.apple.com/us/song/6844235743"
     },
     {
-      "title": "2 Million Up (feat. Rob49)",
-      "artist": "Peezy, Jeezy & Real Boston Richey",
-      "catalog_id": "1654036411",
-      "query": "2 Million Up (feat. Rob49) Peezy, Jeezy & Real Boston Richey",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1654036411"
-    },
-    {
-      "title": "Lil Cali & Pakistan",
-      "artist": "Ralo & Lil Baby",
-      "catalog_id": "1308637373",
-      "query": "Lil Cali & Pakistan Ralo & Lil Baby",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1308637373"
-    },
-    {
-      "title": "Jail Call (Skit)",
-      "artist": "Unknown T",
-      "catalog_id": "1522440493",
-      "query": "Jail Call (Skit) Unknown T",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1522440493",
-      "passport_scene": "ny-drill",
-      "passport_label": "borough frequency",
-      "passport_region": "US Northeast / UK"
-    },
-    {
-      "title": "Buckets",
-      "artist": "FBG Murda & Screwly G",
-      "catalog_id": "1777292317",
-      "query": "Buckets FBG Murda & Screwly G",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1777292317"
-    },
-    {
-      "title": "More Money Than Followers",
-      "artist": "DJ Bubba & Rylo Rodriguez",
-      "catalog_id": "1588284249",
-      "query": "More Money Than Followers DJ Bubba & Rylo Rodriguez",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1588284249"
-    },
-    {
-      "title": "Free Swerv",
-      "artist": "Lil Sane & Screwly G",
-      "catalog_id": "1800692760",
-      "query": "Free Swerv Lil Sane & Screwly G",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1800692760"
-    },
-    {
-      "title": "Told (Brian Eno Remix)",
-      "artist": "Headie One & Fred again..",
-      "catalog_id": "1506788921",
-      "query": "Told (Brian Eno Remix) Headie One & Fred again..",
+      "title": "Bad Girl (Mixed)",
+      "artist": "Wizkid & Asake",
+      "catalog_id": "1840953550",
+      "query": "Bad Girl (Mixed) Wizkid & Asake",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1506788921",
-      "passport_scene": "ny-drill",
-      "passport_label": "borough frequency",
-      "passport_region": "US Northeast / UK"
+      "apple_music_url": "https://music.apple.com/us/song/1840953550"
     },
     {
-      "title": "Moshpit",
-      "artist": "Lil Sane & Screwly G",
-      "catalog_id": "1818654838",
-      "query": "Moshpit Lil Sane & Screwly G",
+      "title": "Elemure Dance Beat",
+      "artist": "DJ Yk Mule",
+      "catalog_id": "6793095888",
+      "query": "Elemure Dance Beat DJ Yk Mule",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1818654838"
+      "apple_music_url": "https://music.apple.com/us/song/6793095888"
     },
     {
-      "title": "Ufo",
-      "artist": "Yante Montana & YTB Fatt",
-      "catalog_id": "1697921668",
-      "query": "Ufo Yante Montana & YTB Fatt",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1697921668"
+      "title": "Jogodo (Mixed)",
+      "artist": "Wizkid & Asake",
+      "catalog_id": "6793975545",
+      "query": "Jogodo (Mixed) Wizkid & Asake",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6793975545"
     },
     {
-      "title": "Moody",
-      "artist": "Sheff G",
-      "catalog_id": "1510052229",
-      "query": "Moody Sheff G",
+      "title": "Jamiu Bulala",
+      "artist": "DJ Yk Mule",
+      "catalog_id": "6810162588",
+      "query": "Jamiu Bulala DJ Yk Mule",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1510052229",
-      "passport_scene": "ny-drill",
-      "passport_label": "borough frequency",
-      "passport_region": "US Northeast / UK"
+      "apple_music_url": "https://music.apple.com/us/song/6810162588"
     },
     {
-      "title": "Pose",
-      "artist": "Hopout Shawn & YTB Fatt",
-      "catalog_id": "1703882344",
-      "query": "Pose Hopout Shawn & YTB Fatt",
+      "title": "Amapiano",
+      "artist": "Asake & Olamide",
+      "catalog_id": "1688641993",
+      "query": "Amapiano Asake & Olamide",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1703882344"
+      "apple_music_url": "https://music.apple.com/us/song/1688641993"
     },
     {
-      "title": "Fake Don",
-      "artist": "Babyfxce E",
-      "catalog_id": "6818634941",
-      "query": "Fake Don Babyfxce E",
+      "title": "Boom It Off",
+      "artist": "Skillibeng",
+      "catalog_id": "1566243189",
+      "query": "Boom It Off Skillibeng",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6818634941"
+      "apple_music_url": "https://music.apple.com/us/song/1566243189",
+      "passport_scene": "accra-dancehall",
+      "passport_label": "accra sound system",
+      "passport_region": "Ghana / Jamaica"
     },
     {
-      "title": "West Memphis to Blytheville",
-      "artist": "SlimJefe006 & YTB Fatt",
-      "catalog_id": "1655477677",
-      "query": "West Memphis to Blytheville SlimJefe006 & YTB Fatt",
+      "title": "Mr Money",
+      "artist": "Asake",
+      "catalog_id": "1653508806",
+      "query": "Mr Money Asake",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1655477677"
+      "apple_music_url": "https://music.apple.com/us/song/1653508806"
     },
     {
-      "title": "Broad Day",
-      "artist": "Babyfxce E",
-      "catalog_id": "6799147402",
-      "query": "Broad Day Babyfxce E",
+      "title": "Wahala",
+      "artist": "DJ CORA",
+      "catalog_id": "1744182925",
+      "query": "Wahala DJ CORA",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6799147402"
+      "apple_music_url": "https://music.apple.com/us/song/1744182925"
     },
     {
-      "title": "Driller sh!t",
-      "artist": "Unknown T",
-      "catalog_id": "1574153219",
-      "query": "Driller sh!t Unknown T",
+      "title": "Sungba",
+      "artist": "Asake",
+      "catalog_id": "1609532605",
+      "query": "Sungba Asake",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1574153219",
-      "passport_scene": "ny-drill",
-      "passport_label": "borough frequency",
-      "passport_region": "US Northeast / UK"
+      "apple_music_url": "https://music.apple.com/us/song/1609532605"
     },
     {
-      "title": "PTP",
-      "artist": "Babyfxce E",
-      "catalog_id": "1775560198",
-      "query": "PTP Babyfxce E",
+      "title": "Hello Kala",
+      "artist": "DJ CORA",
+      "catalog_id": "1744182989",
+      "query": "Hello Kala DJ CORA",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1775560198"
+      "apple_music_url": "https://music.apple.com/us/song/1744182989"
     },
     {
-      "title": "4 Dat Money",
-      "artist": "Lil Poppa, YTB Fatt & CMG The Label",
-      "catalog_id": "1709693022",
-      "query": "4 Dat Money Lil Poppa, YTB Fatt & CMG The Label",
+      "title": "Loaded",
+      "artist": "Tiwa Savage & Asake",
+      "catalog_id": "1650286859",
+      "query": "Loaded Tiwa Savage & Asake",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1709693022"
+      "apple_music_url": "https://music.apple.com/us/song/1650286859"
     },
     {
-      "title": "What Bag I’m In",
-      "artist": "Babyfxce E",
-      "catalog_id": "1860992070",
-      "query": "What Bag I’m In Babyfxce E",
+      "title": "Commando",
+      "artist": "Shatta Wale & Bounty Killer",
+      "catalog_id": "1725684667",
+      "query": "Commando Shatta Wale & Bounty Killer",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1860992070"
+      "apple_music_url": "https://music.apple.com/us/song/1725684667",
+      "passport_scene": "accra-dancehall",
+      "passport_label": "accra sound system",
+      "passport_region": "Ghana / Jamaica"
     },
     {
-      "title": "Ain't Enough",
-      "artist": "Real Boston Richey",
-      "catalog_id": "1640555984",
-      "query": "Ain't Enough Real Boston Richey",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1640555984"
+      "title": "PALAZZO",
+      "artist": "SPINALL & Asake",
+      "catalog_id": "1622254376",
+      "query": "PALAZZO SPINALL & Asake",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1622254376"
     },
     {
-      "title": "Rotel",
-      "artist": "Babyfxce E",
-      "catalog_id": "1813017484",
-      "query": "Rotel Babyfxce E",
+      "title": "Bitch Leleyi",
+      "artist": "DJ CORA",
+      "catalog_id": "1743308861",
+      "query": "Bitch Leleyi DJ CORA",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1813017484"
+      "apple_music_url": "https://music.apple.com/us/song/1743308861"
     },
     {
-      "title": "No Peace",
-      "artist": "Real Boston Richey",
-      "catalog_id": "1777458795",
-      "query": "No Peace Real Boston Richey",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1777458795"
+      "title": "THAT GIRL!",
+      "artist": "Darkoo & Asake",
+      "catalog_id": "6794283641",
+      "query": "THAT GIRL! Darkoo & Asake",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6794283641"
     },
     {
-      "title": "What She Like",
-      "artist": "Lil Baby",
-      "catalog_id": "1858158643",
-      "query": "What She Like Lil Baby",
+      "title": "Bizza Bizza",
+      "artist": "DJ CORA",
+      "catalog_id": "1743795844",
+      "query": "Bizza Bizza DJ CORA",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1858158643"
+      "apple_music_url": "https://music.apple.com/us/song/1743795844"
     },
     {
-      "title": "Fox Boyz",
-      "artist": "Screwly G",
-      "catalog_id": "1760431743",
-      "query": "Fox Boyz Screwly G",
+      "title": "Blessings (Remix)",
+      "artist": "Fridayy & Asake",
+      "catalog_id": "1658655593",
+      "query": "Blessings (Remix) Fridayy & Asake",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1760431743"
+      "apple_music_url": "https://music.apple.com/us/song/1658655593"
     },
     {
-      "title": "Real Spill",
-      "artist": "Lil Baby",
-      "catalog_id": "1648587140",
-      "query": "Real Spill Lil Baby",
+      "title": "Ayeyintibaje Ma",
+      "artist": "DJ CORA",
+      "catalog_id": "1738369861",
+      "query": "Ayeyintibaje Ma DJ CORA",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1648587140"
+      "apple_music_url": "https://music.apple.com/us/song/1738369861"
     },
     {
-      "title": "Idols R’ Us",
-      "artist": "Rylo Rodriguez",
-      "catalog_id": "6786552378",
-      "query": "Idols R’ Us Rylo Rodriguez",
+      "title": "Nobody Has to Know",
+      "artist": "Kranium",
+      "catalog_id": "1047017017",
+      "query": "Nobody Has to Know Kranium",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6786552378"
+      "apple_music_url": "https://music.apple.com/us/song/1047017017",
+      "passport_scene": "accra-dancehall",
+      "passport_label": "accra sound system",
+      "passport_region": "Ghana / Jamaica"
     },
     {
-      "title": "Leaked",
-      "artist": "Lil Baby",
-      "catalog_id": "1384782183",
-      "query": "Leaked Lil Baby",
+      "title": "Skilo Dance Beat (feat. Skilo Richie)",
+      "artist": "DJ CORA",
+      "catalog_id": "1744996489",
+      "query": "Skilo Dance Beat (feat. Skilo Richie) DJ CORA",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1384782183"
+      "apple_music_url": "https://music.apple.com/us/song/1744996489"
     },
     {
-      "title": "SPIN",
-      "artist": "YTB Fatt",
-      "catalog_id": "6796863775",
-      "query": "SPIN YTB Fatt",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6796863775"
+      "title": "Jo",
+      "artist": "Billion Solar & DJ Yk Mule",
+      "catalog_id": "1786205925",
+      "query": "Jo Billion Solar & DJ Yk Mule",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1786205925"
     },
     {
-      "title": "Point Guard",
-      "artist": "NoCap",
-      "catalog_id": "1441571630",
-      "query": "Point Guard NoCap",
+      "title": "Ijo Chicken",
+      "artist": "DJ CORA",
+      "catalog_id": "1719689828",
+      "query": "Ijo Chicken DJ CORA",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1441571630"
+      "apple_music_url": "https://music.apple.com/us/song/1719689828"
     },
     {
-      "title": "Hot Outside",
-      "artist": "Babyfxce E",
-      "catalog_id": "1710308533",
-      "query": "Hot Outside Babyfxce E",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1710308533"
+      "title": "OGO",
+      "artist": "C4T & DJ Yk Mule",
+      "catalog_id": "6841962129",
+      "query": "OGO C4T & DJ Yk Mule",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6841962129"
     },
     {
-      "title": "500 Followers",
-      "artist": "Real Boston Richey",
-      "catalog_id": "6790866233",
-      "query": "500 Followers Real Boston Richey",
+      "title": "Nakupenda - Live in London (feat. Zlatan & Al Xapo)",
+      "artist": "TxC, Davido, Shoday & Scotts Maphuma",
+      "catalog_id": "6825473147",
+      "query": "Nakupenda - Live in London (feat. Zlatan & Al Xapo) TxC, Davido, Shoday & Scotts Maphuma",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6790866233"
+      "apple_music_url": "https://music.apple.com/us/song/6825473147"
     },
     {
-      "title": "Dead Fresh",
-      "artist": "Lil Baby",
-      "catalog_id": "6790569133",
-      "query": "Dead Fresh Lil Baby",
+      "title": "Danger",
+      "artist": "Shatta Wale",
+      "catalog_id": "1876487402",
+      "query": "Danger Shatta Wale",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6790569133"
+      "apple_music_url": "https://music.apple.com/us/song/1876487402",
+      "passport_scene": "accra-dancehall",
+      "passport_label": "accra sound system",
+      "passport_region": "Ghana / Jamaica"
     },
     {
-      "title": "Unfuckwitable",
-      "artist": "Rylo Rodriguez",
-      "catalog_id": "1694585220",
-      "query": "Unfuckwitable Rylo Rodriguez",
+      "title": "Unleash",
+      "artist": "Poco Lee & Kizz Daniel",
+      "catalog_id": "1705956948",
+      "query": "Unleash Poco Lee & Kizz Daniel",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1694585220"
+      "apple_music_url": "https://music.apple.com/us/song/1705956948"
     },
     {
-      "title": "Get Back",
-      "artist": "YTB Fatt",
-      "catalog_id": "1711582826",
-      "query": "Get Back YTB Fatt",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1711582826"
+      "title": "Lagos Groove",
+      "artist": "ASAPtheDJ & DJ Yk Mule",
+      "catalog_id": "6767295986",
+      "query": "Lagos Groove ASAPtheDJ & DJ Yk Mule",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6767295986"
     },
     {
-      "title": "G.I.H.F.",
-      "artist": "Rylo Rodriguez",
-      "catalog_id": "1541734192",
-      "query": "G.I.H.F. Rylo Rodriguez",
+      "title": "Nakupenda - I Love You (N: Fostell Remix) [feat. Davido, Zlatan & Al Xapo]",
+      "artist": "TxC, N.Fostell, Scotts Maphuma & Shoday",
+      "catalog_id": "6788547690",
+      "query": "Nakupenda - I Love You (N: Fostell Remix) [feat. Davido, Zlatan & Al Xapo] TxC, N.Fostell, Scotts Maphuma & Shoday",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1541734192"
+      "apple_music_url": "https://music.apple.com/us/song/6788547690"
     },
     {
-      "title": "In 4",
-      "artist": "NoCap",
-      "catalog_id": "1487444563",
-      "query": "In 4 NoCap",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1487444563"
+      "title": "Oti Shele Bayi (DJ Mix)",
+      "artist": "Dj Swags & DJ Yk Mule",
+      "catalog_id": "1757721028",
+      "query": "Oti Shele Bayi (DJ Mix) Dj Swags & DJ Yk Mule",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1757721028"
     },
     {
-      "title": "Safe 2",
-      "artist": "Veeze",
-      "catalog_id": "1704413574",
-      "query": "Safe 2 Veeze",
+      "title": "Hey Jago",
+      "artist": "Poco Lee, Shoday & Rahman Jago",
+      "catalog_id": "1802620228",
+      "query": "Hey Jago Poco Lee, Shoday & Rahman Jago",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1704413574"
+      "apple_music_url": "https://music.apple.com/us/song/1802620228"
     },
     {
-      "title": "Baby Drake",
-      "artist": "NoCap",
-      "catalog_id": "1751364743",
-      "query": "Baby Drake NoCap",
+      "title": "Crocodile Teeth",
+      "artist": "Skillibeng",
+      "catalog_id": "1532786641",
+      "query": "Crocodile Teeth Skillibeng",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1751364743"
+      "apple_music_url": "https://music.apple.com/us/song/1532786641",
+      "passport_scene": "accra-dancehall",
+      "passport_label": "accra sound system",
+      "passport_region": "Ghana / Jamaica"
     },
     {
-      "title": "Everybody Shooters Too",
-      "artist": "42 Dugg & EST Gee",
-      "catalog_id": "1617332912",
-      "query": "Everybody Shooters Too 42 Dugg & EST Gee",
+      "title": "Gbemidebe",
+      "artist": "Magikid, Lagbaja & Poco Lee",
+      "catalog_id": "1803264885",
+      "query": "Gbemidebe Magikid, Lagbaja & Poco Lee",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1617332912"
+      "apple_music_url": "https://music.apple.com/us/song/1803264885"
     },
     {
-      "title": "Different Music",
-      "artist": "Rio Da Yung Og",
-      "catalog_id": "1821938149",
-      "query": "Different Music Rio Da Yung Og",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1821938149"
+      "title": "Zero Competition (Speed Up Version)",
+      "artist": "YMswag & DJ Yk Mule",
+      "catalog_id": "1759932250",
+      "query": "Zero Competition (Speed Up Version) YMswag & DJ Yk Mule",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1759932250"
     },
     {
-      "title": "Wadup Wadup",
-      "artist": "Real Boston Richey",
-      "catalog_id": "6835599957",
-      "query": "Wadup Wadup Real Boston Richey",
+      "title": "Nakupenda - I Love You (DJ Neptune & Lilgeebeatz Remix) [feat. Davido, Zlatan, Al Xapo & Scotts Maphuma]",
+      "artist": "TxC, DJ Neptune, Lilgeebeatz & Shoday",
+      "catalog_id": "6788804317",
+      "query": "Nakupenda - I Love You (DJ Neptune & Lilgeebeatz Remix) [feat. Davido, Zlatan, Al Xapo & Scotts Maphuma] TxC, DJ Neptune, Lilgeebeatz & Shoday",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6835599957"
+      "apple_music_url": "https://music.apple.com/us/song/6788804317"
+    },
+    {
+      "title": "Kilometer",
+      "artist": "Malikchuzy & DJ Yk Mule",
+      "catalog_id": "1817996689",
+      "query": "Kilometer Malikchuzy & DJ Yk Mule",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1817996689"
+    },
+    {
+      "title": "Gotta Believe (We All Try)",
+      "artist": "Kranium",
+      "catalog_id": "499341573",
+      "query": "Gotta Believe (We All Try) Kranium",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/499341573",
+      "passport_scene": "accra-dancehall",
+      "passport_label": "accra sound system",
+      "passport_region": "Ghana / Jamaica"
+    },
+    {
+      "title": "Turbulence",
+      "artist": "Wizkid & Asake",
+      "catalog_id": "1867908449",
+      "query": "Turbulence Wizkid & Asake",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1867908449"
+    },
+    {
+      "title": "ENJOYMENT",
+      "artist": "Poco Lee, Mavo & Diamond Boy",
+      "catalog_id": "1848237391",
+      "query": "ENJOYMENT Poco Lee, Mavo & Diamond Boy",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1848237391"
+    },
+    {
+      "title": "Wa",
+      "artist": "Asake",
+      "catalog_id": "1891869435",
+      "query": "Wa Asake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1891869435"
+    },
+    {
+      "title": "Malian Music",
+      "artist": "DJ Yk Mule",
+      "catalog_id": "1848366003",
+      "query": "Malian Music DJ Yk Mule",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1848366003"
+    },
+    {
+      "title": "Worldwide",
+      "artist": "Asake",
+      "catalog_id": "1760853706",
+      "query": "Worldwide Asake",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1760853706"
+    },
+    {
+      "title": "Joy Is Here",
+      "artist": "DJ Yk Mule",
+      "catalog_id": "1804399848",
+      "query": "Joy Is Here DJ Yk Mule",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1804399848"
+    },
+    {
+      "title": "IKEBE 3000",
+      "artist": "Blaqbonez & Asake",
+      "catalog_id": "6841686709",
+      "query": "IKEBE 3000 Blaqbonez & Asake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6841686709"
+    },
+    {
+      "title": "Joy Joy",
+      "artist": "DJ Yk Mule",
+      "catalog_id": "1887488693",
+      "query": "Joy Joy DJ Yk Mule",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1887488693"
+    },
+    {
+      "title": "Pepper Dem (feat. Edem & Amaarae)",
+      "artist": "Stonebwoy",
+      "catalog_id": "1853333161",
+      "query": "Pepper Dem (feat. Edem & Amaarae) Stonebwoy",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1853333161",
+      "passport_scene": "accra-dancehall",
+      "passport_label": "accra sound system",
+      "passport_region": "Ghana / Jamaica"
+    },
+    {
+      "title": "Oblelanalana",
+      "artist": "DJ Yk Mule",
+      "catalog_id": "1829984849",
+      "query": "Oblelanalana DJ Yk Mule",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1829984849"
+    },
+    {
+      "title": "Omo Ope (feat. Olamide)",
+      "artist": "Asake",
+      "catalog_id": "1605677969",
+      "query": "Omo Ope (feat. Olamide) Asake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1605677969"
+    },
+    {
+      "title": "34 Minutes Street",
+      "artist": "DJ Yk Mule",
+      "catalog_id": "1861542148",
+      "query": "34 Minutes Street DJ Yk Mule",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1861542148"
+    },
+    {
+      "title": "Oblee (Remix) [feat. Qdot]",
+      "artist": "DJ Yk Mule, Slimcase & Kashcoming",
+      "catalog_id": "1770585794",
+      "query": "Oblee (Remix) [feat. Qdot] DJ Yk Mule, Slimcase & Kashcoming",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1770585794"
     }
   ],
   "shortfall": 0,
   "catalog_verified": true,
   "engine_version": "5.6.2",
   "tempo_filter": "disabled_pending_reliable_source",
-  "favorites": 25,
-  "discoveries": 25,
-  "release_discoveries": 0,
-  "explicit_tracks": 48,
-  "naturally_nonexplicit_tracks": 2,
+  "favorites": 9,
+  "discoveries": 41,
+  "release_discoveries": 2,
+  "explicit_tracks": 30,
+  "naturally_nonexplicit_tracks": 20,
   "censored_tracks": 0,
-  "rotation_title": "still applying pressure sunlit hours",
-  "naming_mood": "pressure-season",
-  "context_title": "street rap afternoon",
+  "rotation_title": "bassline business nightfall",
+  "naming_mood": "outside-tonight",
+  "context_title": "afro dance evening",
   "passport_scenes": [
-    "ny-drill"
+    "accra-dancehall"
   ],
-  "passport_count": 6,
+  "passport_count": 7,
   "passport_target": 7,
   "passport_tagged_count": 0,
   "passport_genres": []
