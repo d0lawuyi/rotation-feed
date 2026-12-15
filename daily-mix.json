@@ -1,297 +1,52 @@
 {
-  "name": "After Dark",
-  "local_time": "2026-12-15T00:40:56.967969-05:00",
+  "name": "Morning Therapy",
+  "local_time": "2026-12-15T06:40:51.137171-05:00",
   "target": 50,
-  "mix_id": "2026-12-15-00",
-  "playlist_name": "one more song after dark",
-  "valid_from": "2026-12-15T00:00:00-05:00",
-  "expires_at": "2026-12-15T06:00:00-05:00",
+  "mix_id": "2026-12-15-06",
+  "playlist_name": "no alarm just vibes first light",
+  "valid_from": "2026-12-15T06:00:00-05:00",
+  "expires_at": "2026-12-15T12:00:00-05:00",
   "schema_version": 3,
   "tracks": [
     {
-      "title": "Yes Indeed",
-      "artist": "Lil Baby & Drake",
-      "catalog_id": "1384782182",
-      "query": "Yes Indeed Lil Baby & Drake",
+      "title": "So Far Gone / Fast Life Bluez",
+      "artist": "Brent Faiyaz",
+      "catalog_id": "1287758656",
+      "query": "So Far Gone / Fast Life Bluez Brent Faiyaz",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1384782182"
+      "apple_music_url": "https://music.apple.com/us/song/1287758656"
     },
     {
-      "title": "Stay Down",
-      "artist": "Lil Durk, 6LACK & Young Thug",
-      "catalog_id": "1574727085",
-      "query": "Stay Down Lil Durk, 6LACK & Young Thug",
+      "title": "Free Fall (feat. J. Cole)",
+      "artist": "Tems",
+      "catalog_id": "1750362205",
+      "query": "Free Fall (feat. J. Cole) Tems",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1574727085"
+      "apple_music_url": "https://music.apple.com/us/song/1750362205"
     },
     {
-      "title": "9AM In Dallas",
-      "artist": "Drake",
-      "catalog_id": "1445122328",
-      "query": "9AM In Dallas Drake",
+      "title": "Trap Queen",
+      "artist": "Odeal",
+      "catalog_id": "1764608640",
+      "query": "Trap Queen Odeal",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1445122328"
+      "apple_music_url": "https://music.apple.com/us/song/1764608640"
     },
     {
-      "title": "Run The World",
-      "artist": "Loe Shimmy & Brent Faiyaz",
-      "catalog_id": "6794140053",
-      "query": "Run The World Loe Shimmy & Brent Faiyaz",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6794140053"
-    },
-    {
-      "title": "0 To 100 / The Catch Up",
-      "artist": "Drake",
-      "catalog_id": "1445314162",
-      "query": "0 To 100 / The Catch Up Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1445314162"
-    },
-    {
-      "title": "4AM (feat. Love Renaissance (LVRN))",
-      "artist": "Manny Norté, 6LACK, Rema & Tion Wayne",
-      "catalog_id": "1502383826",
-      "query": "4AM (feat. Love Renaissance (LVRN)) Manny Norté, 6LACK, Rema & Tion Wayne",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1502383826"
-    },
-    {
-      "title": "Movin Backwards",
-      "artist": "A Tribe Called Quest",
-      "catalog_id": "1173106916",
-      "query": "Movin Backwards A Tribe Called Quest",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1173106916",
-      "passport_scene": "jazzy-beats",
-      "passport_label": "jazz in the verses",
-      "passport_region": "US / UK"
-    },
-    {
-      "title": "Fell In Love",
-      "artist": "Marshmello & Brent Faiyaz",
-      "catalog_id": "1683592671",
-      "query": "Fell In Love Marshmello & Brent Faiyaz",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1683592671"
-    },
-    {
-      "title": "Shut It Down (feat. The-Dream)",
-      "artist": "Drake",
-      "catalog_id": "1440762711",
-      "query": "Shut It Down (feat. The-Dream) Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440762711"
-    },
-    {
-      "title": "Number One",
-      "artist": "Summer Walker & Brent Faiyaz",
-      "catalog_id": "1853929084",
-      "query": "Number One Summer Walker & Brent Faiyaz",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1853929084"
-    },
-    {
-      "title": "Fear",
-      "artist": "Drake",
-      "catalog_id": "1452993653",
-      "query": "Fear Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1452993653"
-    },
-    {
-      "title": "All Mine (Jersey Club)",
-      "artist": "DJ Taj & Brent Faiyaz",
-      "catalog_id": "1667408404",
-      "query": "All Mine (Jersey Club) DJ Taj & Brent Faiyaz",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1667408404"
-    },
-    {
-      "title": "oblivion (feat. Common & Ayoni)",
-      "artist": "Noname",
-      "catalog_id": "1700971290",
-      "query": "oblivion (feat. Common & Ayoni) Noname",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1700971290",
-      "passport_scene": "jazzy-beats",
-      "passport_label": "jazz in the verses",
-      "passport_region": "US / UK"
-    },
-    {
-      "title": "Take Me",
-      "artist": "Nippa & Odeal",
-      "catalog_id": "1755777154",
-      "query": "Take Me Nippa & Odeal",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1755777154"
-    },
-    {
-      "title": "Furthest Thing",
-      "artist": "Drake",
-      "catalog_id": "1440824490",
-      "query": "Furthest Thing Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440824490"
-    },
-    {
-      "title": "DHL",
+      "title": "In My Room",
       "artist": "Frank Ocean",
-      "catalog_id": "1484224395",
-      "query": "DHL Frank Ocean",
+      "catalog_id": "1485957054",
+      "query": "In My Room Frank Ocean",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1484224395"
+      "apple_music_url": "https://music.apple.com/us/song/1485957054"
     },
     {
-      "title": "Passionfruit",
-      "artist": "Drake",
-      "catalog_id": "1440891494",
-      "query": "Passionfruit Drake",
+      "title": "Silent",
+      "artist": "Odeal",
+      "catalog_id": "1762679895",
+      "query": "Silent Odeal",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440891494"
-    },
-    {
-      "title": "Skyline (ChopNotSlop Remix)",
-      "artist": "Lost Kids, Brent Faiyaz & DJ Candlestick",
-      "catalog_id": "1499574885",
-      "query": "Skyline (ChopNotSlop Remix) Lost Kids, Brent Faiyaz & DJ Candlestick",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1499574885"
-    },
-    {
-      "title": "Summer Sixteen",
-      "artist": "Drake",
-      "catalog_id": "1445025608",
-      "query": "Summer Sixteen Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1445025608"
-    },
-    {
-      "title": "Forever (feat. Ravyn Lenae & Joseph Chilliams)",
-      "artist": "Noname",
-      "catalog_id": "1639163499",
-      "query": "Forever (feat. Ravyn Lenae & Joseph Chilliams) Noname",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1639163499",
-      "passport_scene": "jazzy-beats",
-      "passport_label": "jazz in the verses",
-      "passport_region": "US / UK"
-    },
-    {
-      "title": "A Night Off (feat. Lloyd)",
-      "artist": "Drake",
-      "catalog_id": "1452017950",
-      "query": "A Night Off (feat. Lloyd) Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1452017950"
-    },
-    {
-      "title": "Good Good",
-      "artist": "USHER, Summer Walker & 21 Savage",
-      "catalog_id": "1697411121",
-      "query": "Good Good USHER, Summer Walker & 21 Savage",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1697411121"
-    },
-    {
-      "title": "Star67",
-      "artist": "Drake",
-      "catalog_id": "1440840285",
-      "query": "Star67 Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440840285"
-    },
-    {
-      "title": "Michael Fredo",
-      "artist": "Wale",
-      "catalog_id": "1849571243",
-      "query": "Michael Fredo Wale",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1849571243"
-    },
-    {
-      "title": "Fear No Man",
-      "artist": "Little Simz",
-      "catalog_id": "1561184465",
-      "query": "Fear No Man Little Simz",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1561184465",
-      "passport_scene": "jazzy-beats",
-      "passport_label": "jazz in the verses",
-      "passport_region": "US / UK"
-    },
-    {
-      "title": "Nights In The Sun",
-      "artist": "Odeal & Wizkid",
-      "catalog_id": "1852308611",
-      "query": "Nights In The Sun Odeal & Wizkid",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1852308611"
-    },
-    {
-      "title": "Back To Back",
-      "artist": "Drake",
-      "catalog_id": "1444884171",
-      "query": "Back To Back Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1444884171"
-    },
-    {
-      "title": "For Me (Remix)",
-      "artist": "Loe Shimmy & Brent Faiyaz",
-      "catalog_id": "1777073320",
-      "query": "For Me (Remix) Loe Shimmy & Brent Faiyaz",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1777073320"
-    },
-    {
-      "title": "Show and Prove",
-      "artist": "Iomos Marad",
-      "catalog_id": "41775232",
-      "query": "Show and Prove Iomos Marad",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/41775232",
-      "passport_scene": "jazzy-beats",
-      "passport_label": "jazz in the verses",
-      "passport_region": "US / UK",
-      "passport_origin": "recording-tag",
-      "genre_tag": "jazz rap",
-      "genre_recording_id": "8befe730-8608-4726-8736-01cec3e85f63"
-    },
-    {
-      "title": "like it was. [bonus track]",
-      "artist": "Brent Faiyaz",
-      "catalog_id": "6797579877",
-      "query": "like it was. [bonus track] Brent Faiyaz",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6797579877"
-    },
-    {
-      "title": "Charged Up",
-      "artist": "Drake",
-      "catalog_id": "1445041645",
-      "query": "Charged Up Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1445041645"
-    },
-    {
-      "title": "ROLLING STONE",
-      "artist": "Brent Faiyaz",
-      "catalog_id": "1629943104",
-      "query": "ROLLING STONE Brent Faiyaz",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1629943104"
-    },
-    {
-      "title": "Therapy",
-      "artist": "Little Simz",
-      "catalog_id": "1444319053",
-      "query": "Therapy Little Simz",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1444319053",
-      "passport_scene": "jazzy-beats",
-      "passport_label": "jazz in the verses",
-      "passport_region": "US / UK"
+      "apple_music_url": "https://music.apple.com/us/song/1762679895"
     },
     {
       "title": "Best Time",
@@ -302,95 +57,31 @@
       "apple_music_url": "https://music.apple.com/us/song/1710673740"
     },
     {
-      "title": "SOMEBODY LOVES ME PT. 2",
-      "artist": "PARTYNEXTDOOR, Cash Cobain & Drake",
-      "catalog_id": "6827325987",
-      "query": "SOMEBODY LOVES ME PT. 2 PARTYNEXTDOOR, Cash Cobain & Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6827325987"
-    },
-    {
-      "title": "Burning",
-      "artist": "Tems",
-      "catalog_id": "1750361980",
-      "query": "Burning Tems",
+      "title": "Inspiração",
+      "artist": "Bebel Gilberto",
+      "catalog_id": "889947693",
+      "query": "Inspiração Bebel Gilberto",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1750361980"
+      "apple_music_url": "https://music.apple.com/us/song/889947693",
+      "passport_scene": "morning-bossa",
+      "passport_label": "sunlight and samba",
+      "passport_region": "Brazil / Global"
     },
     {
-      "title": "Jazz (We've Got)",
-      "artist": "A Tribe Called Quest",
-      "catalog_id": "266768713",
-      "query": "Jazz (We've Got) A Tribe Called Quest",
+      "title": "ROLLING STONE",
+      "artist": "Brent Faiyaz",
+      "catalog_id": "1629943104",
+      "query": "ROLLING STONE Brent Faiyaz",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/266768713",
-      "passport_scene": "jazzy-beats",
-      "passport_label": "jazz in the verses",
-      "passport_region": "US / UK"
+      "apple_music_url": "https://music.apple.com/us/song/1629943104"
     },
     {
-      "title": "Blame U",
-      "artist": "Odeal",
-      "catalog_id": "1777741395",
-      "query": "Blame U Odeal",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1777741395"
-    },
-    {
-      "title": "Which One",
-      "artist": "Drake & Central Cee",
-      "catalog_id": "6769557056",
-      "query": "Which One Drake & Central Cee",
+      "title": "24 Hours",
+      "artist": "Stormzy & Odeal",
+      "catalog_id": "6771060076",
+      "query": "24 Hours Stormzy & Odeal",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6769557056"
-    },
-    {
-      "title": "London Summers",
-      "artist": "Odeal",
-      "catalog_id": "1814004030",
-      "query": "London Summers Odeal",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1814004030"
-    },
-    {
-      "title": "Emotionless",
-      "artist": "Drake",
-      "catalog_id": "1418213268",
-      "query": "Emotionless Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1418213268"
-    },
-    {
-      "title": "Coming Home (feat. Jorja Smith)",
-      "artist": "Odeal & Jorja Smith",
-      "catalog_id": "6792506853",
-      "query": "Coming Home (feat. Jorja Smith) Odeal & Jorja Smith",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6792506853"
-    },
-    {
-      "title": "7969 Santa",
-      "artist": "Drake",
-      "catalog_id": "1716979126",
-      "query": "7969 Santa Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1716979126"
-    },
-    {
-      "title": "Pink + White",
-      "artist": "Frank Ocean",
-      "catalog_id": "1146195714",
-      "query": "Pink + White Frank Ocean",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1146195714"
-    },
-    {
-      "title": "Weston Road Flows",
-      "artist": "Drake",
-      "catalog_id": "1440841375",
-      "query": "Weston Road Flows Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440841375"
+      "apple_music_url": "https://music.apple.com/us/song/6771060076"
     },
     {
       "title": "Crack Rock",
@@ -401,28 +92,331 @@
       "apple_music_url": "https://music.apple.com/us/song/1440766579"
     },
     {
-      "title": "The Remorse",
-      "artist": "Drake",
-      "catalog_id": "1584282131",
-      "query": "The Remorse Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1584282131"
+      "title": "Na Cara",
+      "artist": "Bebel Gilberto",
+      "catalog_id": "1497949024",
+      "query": "Na Cara Bebel Gilberto",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1497949024",
+      "passport_scene": "morning-bossa",
+      "passport_label": "sunlight and samba",
+      "passport_region": "Brazil / Global"
     },
     {
-      "title": "Jumbotron Shit Poppin",
-      "artist": "Drake",
-      "catalog_id": "1652999570",
-      "query": "Jumbotron Shit Poppin Drake",
+      "title": "Fly Away Pt. 2",
+      "artist": "Wale & Summer Walker",
+      "catalog_id": "6845210278",
+      "query": "Fly Away Pt. 2 Wale & Summer Walker",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1652999570"
+      "apple_music_url": "https://music.apple.com/us/song/6845210278"
     },
     {
-      "title": "The Ride",
-      "artist": "Drake",
-      "catalog_id": "1440643128",
-      "query": "The Ride Drake",
+      "title": "iRRidescent",
+      "artist": "Smino",
+      "catalog_id": "6836766590",
+      "query": "iRRidescent Smino",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440643128"
+      "apple_music_url": "https://music.apple.com/us/song/6836766590"
+    },
+    {
+      "title": "WWYG (Where Would You Go)",
+      "artist": "6LACK",
+      "catalog_id": "6836082379",
+      "query": "WWYG (Where Would You Go) 6LACK",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6836082379"
+    },
+    {
+      "title": "WHAT YA NAME IS?",
+      "artist": "Eem Triplin & Smino",
+      "catalog_id": "6844188680",
+      "query": "WHAT YA NAME IS? Eem Triplin & Smino",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6844188680"
+    },
+    {
+      "title": "D4L",
+      "artist": "Future, Drake & Young Thug",
+      "catalog_id": "1511037735",
+      "query": "D4L Future, Drake & Young Thug",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1511037735"
+    },
+    {
+      "title": "On & On",
+      "artist": "Abra Cadabra & Odeal",
+      "catalog_id": "1826943153",
+      "query": "On & On Abra Cadabra & Odeal",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1826943153"
+    },
+    {
+      "title": "On The Radar Freestyle",
+      "artist": "Drake & Central Cee",
+      "catalog_id": "6814091262",
+      "query": "On The Radar Freestyle Drake & Central Cee",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6814091262"
+    },
+    {
+      "title": "Ashin' the Blunt",
+      "artist": "6LACK & Young Thug",
+      "catalog_id": "1884792300",
+      "query": "Ashin' the Blunt 6LACK & Young Thug",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1884792300"
+    },
+    {
+      "title": "Safely in Your Arms",
+      "artist": "Marcos Valle",
+      "catalog_id": "1434913448",
+      "query": "Safely in Your Arms Marcos Valle",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1434913448",
+      "passport_scene": "morning-bossa",
+      "passport_label": "sunlight and samba",
+      "passport_region": "Brazil / Global"
+    },
+    {
+      "title": "Started From the Bottom",
+      "artist": "Drake",
+      "catalog_id": "1440824492",
+      "query": "Started From the Bottom Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1440824492"
+    },
+    {
+      "title": "Preach (feat. PARTYNEXTDOOR)",
+      "artist": "Drake",
+      "catalog_id": "1440840291",
+      "query": "Preach (feat. PARTYNEXTDOOR) Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1440840291"
+    },
+    {
+      "title": "I'm Goin In (feat. Lil Wayne & Young Jeezy)",
+      "artist": "Drake",
+      "catalog_id": "1452991440",
+      "query": "I'm Goin In (feat. Lil Wayne & Young Jeezy) Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1452991440"
+    },
+    {
+      "title": "Miss Me (feat. Lil Wayne)",
+      "artist": "Drake",
+      "catalog_id": "1440762730",
+      "query": "Miss Me (feat. Lil Wayne) Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1440762730"
+    },
+    {
+      "title": "No Face",
+      "artist": "Drake",
+      "catalog_id": "1765842726",
+      "query": "No Face Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1765842726"
+    },
+    {
+      "title": "María Ninguém (2021 Remaster)",
+      "artist": "João Gilberto",
+      "catalog_id": "1620069239",
+      "query": "María Ninguém (2021 Remaster) João Gilberto",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1620069239",
+      "passport_scene": "morning-bossa",
+      "passport_label": "sunlight and samba",
+      "passport_region": "Brazil / Global"
+    },
+    {
+      "title": "Family Matters",
+      "artist": "Drake",
+      "catalog_id": "1744684622",
+      "query": "Family Matters Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1744684622"
+    },
+    {
+      "title": "Laugh Now Cry Later (feat. Lil Durk)",
+      "artist": "Drake",
+      "catalog_id": "1527584879",
+      "query": "Laugh Now Cry Later (feat. Lil Durk) Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1527584879"
+    },
+    {
+      "title": "Free Smoke",
+      "artist": "Drake",
+      "catalog_id": "1440891145",
+      "query": "Free Smoke Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1440891145"
+    },
+    {
+      "title": "Right Hand",
+      "artist": "Drake",
+      "catalog_id": "1445015478",
+      "query": "Right Hand Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1445015478"
+    },
+    {
+      "title": "Wants and Needs (feat. Lil Baby)",
+      "artist": "Drake",
+      "catalog_id": "1556670532",
+      "query": "Wants and Needs (feat. Lil Baby) Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1556670532"
+    },
+    {
+      "title": "Doralice (Ultimate Mix)",
+      "artist": "João Gilberto",
+      "catalog_id": "1631386024",
+      "query": "Doralice (Ultimate Mix) João Gilberto",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1631386024",
+      "passport_scene": "morning-bossa",
+      "passport_label": "sunlight and samba",
+      "passport_region": "Brazil / Global"
+    },
+    {
+      "title": "BackOutsideBoyz",
+      "artist": "Drake",
+      "catalog_id": "1652999431",
+      "query": "BackOutsideBoyz Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1652999431"
+    },
+    {
+      "title": "Sneakin' (feat. 21 Savage)",
+      "artist": "Drake",
+      "catalog_id": "1444898468",
+      "query": "Sneakin' (feat. 21 Savage) Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1444898468"
+    },
+    {
+      "title": "Best I Ever Had",
+      "artist": "Drake",
+      "catalog_id": "1452017954",
+      "query": "Best I Ever Had Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1452017954"
+    },
+    {
+      "title": "How Bout Now",
+      "artist": "Drake",
+      "catalog_id": "1475177819",
+      "query": "How Bout Now Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1475177819"
+    },
+    {
+      "title": "Champagne Poetry",
+      "artist": "Drake",
+      "catalog_id": "1584281470",
+      "query": "Champagne Poetry Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1584281470"
+    },
+    {
+      "title": "Não Pode Ser Qualquer Mulher",
+      "artist": "Marcos Valle",
+      "catalog_id": "379529946",
+      "query": "Não Pode Ser Qualquer Mulher Marcos Valle",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/379529946",
+      "passport_scene": "morning-bossa",
+      "passport_label": "sunlight and samba",
+      "passport_region": "Brazil / Global"
+    },
+    {
+      "title": "Faithful (feat. Pimp C & dvsn)",
+      "artist": "Drake",
+      "catalog_id": "1440841379",
+      "query": "Faithful (feat. Pimp C & dvsn) Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1440841379"
+    },
+    {
+      "title": "I'm Upset",
+      "artist": "Drake",
+      "catalog_id": "1418213270",
+      "query": "I'm Upset Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1418213270"
+    },
+    {
+      "title": "WNBA",
+      "artist": "Drake",
+      "catalog_id": "6769551471",
+      "query": "WNBA Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6769551471"
+    },
+    {
+      "title": "She Will",
+      "artist": "Lil Wayne & Drake",
+      "catalog_id": "1807884748",
+      "query": "She Will Lil Wayne & Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1807884748"
+    },
+    {
+      "title": "No Frauds",
+      "artist": "Nicki Minaj, Drake & Lil Wayne",
+      "catalog_id": "1444892195",
+      "query": "No Frauds Nicki Minaj, Drake & Lil Wayne",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1444892195"
+    },
+    {
+      "title": "act ii: date @ 8 (remix)",
+      "artist": "4batz & Drake",
+      "catalog_id": "1734678317",
+      "query": "act ii: date @ 8 (remix) 4batz & Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1734678317"
+    },
+    {
+      "title": "Only You Freestyle",
+      "artist": "Headie One & Drake",
+      "catalog_id": "1524296403",
+      "query": "Only You Freestyle Headie One & Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1524296403"
+    },
+    {
+      "title": "7969 Santa",
+      "artist": "Drake",
+      "catalog_id": "1716979126",
+      "query": "7969 Santa Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1716979126"
+    },
+    {
+      "title": "New Bestie",
+      "artist": "Drake",
+      "catalog_id": "6769557062",
+      "query": "New Bestie Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6769557062"
+    },
+    {
+      "title": "Circadian Rhythm",
+      "artist": "Drake",
+      "catalog_id": "1765800235",
+      "query": "Circadian Rhythm Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1765800235"
+    },
+    {
+      "title": "Look What You've Done",
+      "artist": "Drake",
+      "catalog_id": "1440642999",
+      "query": "Look What You've Done Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1440642999"
     },
     {
       "title": "DIE TRYING",
@@ -437,22 +431,20 @@
   "catalog_verified": true,
   "engine_version": "5.6.2",
   "tempo_filter": "disabled_pending_reliable_source",
-  "favorites": 19,
-  "discoveries": 31,
-  "release_discoveries": 0,
-  "explicit_tracks": 41,
-  "naturally_nonexplicit_tracks": 9,
+  "favorites": 8,
+  "discoveries": 42,
+  "release_discoveries": 4,
+  "explicit_tracks": 44,
+  "naturally_nonexplicit_tracks": 6,
   "censored_tracks": 0,
-  "rotation_title": "one more song after dark",
+  "rotation_title": "no alarm just vibes first light",
   "naming_mood": "after-hours",
-  "context_title": "smooth r&b late night",
+  "context_title": "smooth r&b morning",
   "passport_scenes": [
-    "jazzy-beats"
+    "morning-bossa"
   ],
-  "passport_count": 7,
+  "passport_count": 6,
   "passport_target": 7,
-  "passport_tagged_count": 1,
-  "passport_genres": [
-    "jazz rap"
-  ]
+  "passport_tagged_count": 0,
+  "passport_genres": []
 }
