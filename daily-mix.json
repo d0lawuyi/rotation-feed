@@ -1,384 +1,366 @@
 {
-  "name": "Midday Afro",
-  "local_time": "2026-12-15T12:41:15.507204-05:00",
+  "name": "Outside Hours",
+  "local_time": "2026-12-15T18:41:45.766202-05:00",
   "target": 50,
-  "mix_id": "2026-12-15-12",
-  "playlist_name": "palm trees and melodies sunlit hours",
-  "valid_from": "2026-12-15T12:00:00-05:00",
-  "expires_at": "2026-12-15T18:00:00-05:00",
+  "mix_id": "2026-12-15-18",
+  "playlist_name": "rhythm on repeat nightfall",
+  "valid_from": "2026-12-15T18:00:00-05:00",
+  "expires_at": "2026-12-16T00:00:00-05:00",
   "schema_version": 3,
   "tracks": [
     {
-      "title": "Mbiri",
-      "artist": "Olamide",
-      "catalog_id": "6823312368",
-      "query": "Mbiri Olamide",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6823312368"
+      "title": "Lagos Carnival (Mara Version)",
+      "artist": "DJ CORA",
+      "catalog_id": "6830848987",
+      "query": "Lagos Carnival (Mara Version) DJ CORA",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6830848987"
     },
     {
-      "title": "Baba God",
+      "title": "99 (feat. Daecolm) [Mixed]",
+      "artist": "Olamide, Young Jonn, Asake & Seyi Vibez",
+      "catalog_id": "1840952763",
+      "query": "99 (feat. Daecolm) [Mixed] Olamide, Young Jonn, Asake & Seyi Vibez",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1840952763"
+    },
+    {
+      "title": "2 Minutes Man",
+      "artist": "DJ Yk Mule",
+      "catalog_id": "1658289465",
+      "query": "2 Minutes Man DJ Yk Mule",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1658289465"
+    },
+    {
+      "title": "Skilful (Live in London)",
       "artist": "Asake",
-      "catalog_id": "1609532801",
-      "query": "Baba God Asake",
+      "catalog_id": "6793295639",
+      "query": "Skilful (Live in London) Asake",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1609532801"
+      "apple_music_url": "https://music.apple.com/us/song/6793295639"
     },
     {
-      "title": "Bounce",
-      "artist": "Bella Shmurda & Seyi Vibez",
-      "catalog_id": "1834805703",
-      "query": "Bounce Bella Shmurda & Seyi Vibez",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1834805703"
-    },
-    {
-      "title": "Ginger Me (feat. Bella Shmurda)",
-      "artist": "FOLA",
-      "catalog_id": "1612282288",
-      "query": "Ginger Me (feat. Bella Shmurda) FOLA",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1612282288"
-    },
-    {
-      "title": "No Caution (Gbemidebe)",
-      "artist": "Bella Shmurda & Seyi Vibez",
-      "catalog_id": "1600928604",
-      "query": "No Caution (Gbemidebe) Bella Shmurda & Seyi Vibez",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1600928604"
-    },
-    {
-      "title": "Anoti",
-      "artist": "Wizkid",
-      "catalog_id": "1581003915",
-      "query": "Anoti Wizkid",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1581003915"
-    },
-    {
-      "title": "RIFLE",
-      "artist": "Prince Swanny",
-      "catalog_id": "1836297336",
-      "query": "RIFLE Prince Swanny",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1836297336",
-      "passport_scene": "trinibad",
-      "passport_label": "island sound system",
-      "passport_region": "Trinidad and Tobago"
-    },
-    {
-      "title": "Oluwa Loni Glory",
-      "artist": "Olamide",
-      "catalog_id": "1373854623",
-      "query": "Oluwa Loni Glory Olamide",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1373854623"
-    },
-    {
-      "title": "Gold",
-      "artist": "J Hus & Asake",
-      "catalog_id": "1821304312",
-      "query": "Gold J Hus & Asake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1821304312"
-    },
-    {
-      "title": "Shooting Star",
-      "artist": "Zebee",
-      "catalog_id": "1620686995",
-      "query": "Shooting Star Zebee",
+      "title": "OPERA MINI",
+      "artist": "Poco Lee & Seyi Vibez",
+      "catalog_id": "6773292330",
+      "query": "OPERA MINI Poco Lee & Seyi Vibez",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1620686995",
-      "passport_scene": "trinibad",
-      "passport_label": "island sound system",
-      "passport_region": "Trinidad and Tobago"
+      "apple_music_url": "https://music.apple.com/us/song/6773292330"
     },
     {
-      "title": "365 Days",
-      "artist": "Tml Vibez",
-      "catalog_id": "1715907425",
-      "query": "365 Days Tml Vibez",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1715907425"
-    },
-    {
-      "title": "Facebook",
-      "artist": "Eyan latest & Seyi Vibez",
-      "catalog_id": "1590475645",
-      "query": "Facebook Eyan latest & Seyi Vibez",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1590475645"
-    },
-    {
-      "title": "Liff Up",
-      "artist": "Prince Swanny & Major Seven",
-      "catalog_id": "1825497320",
-      "query": "Liff Up Prince Swanny & Major Seven",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1825497320",
-      "passport_scene": "trinibad",
-      "passport_label": "island sound system",
-      "passport_region": "Trinidad and Tobago"
-    },
-    {
-      "title": "Coolest Kid in Africa (feat. Nasty C)",
-      "artist": "Davido",
-      "catalog_id": "1158182338",
-      "query": "Coolest Kid in Africa (feat. Nasty C) Davido",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1158182338"
-    },
-    {
-      "title": "Óculos 3d",
-      "artist": "TxC",
-      "catalog_id": "1610936886",
-      "query": "Óculos 3d TxC",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1610936886"
-    },
-    {
-      "title": "Pere (feat. Rae Sremmurd & Young Thug)",
-      "artist": "Davido",
-      "catalog_id": "1260651676",
-      "query": "Pere (feat. Rae Sremmurd & Young Thug) Davido",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1260651676"
-    },
-    {
-      "title": "LAST WEEK",
-      "artist": "Ayo Maff",
-      "catalog_id": "1756164964",
-      "query": "LAST WEEK Ayo Maff",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1756164964"
-    },
-    {
-      "title": "Sweet Reggae",
-      "artist": "Zebee & N.M.G Music",
-      "catalog_id": "1654024716",
-      "query": "Sweet Reggae Zebee & N.M.G Music",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1654024716",
-      "passport_scene": "trinibad",
-      "passport_label": "island sound system",
-      "passport_region": "Trinidad and Tobago"
-    },
-    {
-      "title": "MMS",
-      "artist": "Asake & Wizkid",
-      "catalog_id": "1760853692",
-      "query": "MMS Asake & Wizkid",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1760853692"
-    },
-    {
-      "title": "Busybiza",
-      "artist": "Mavo",
-      "catalog_id": "1753833087",
-      "query": "Busybiza Mavo",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1753833087"
-    },
-    {
-      "title": "Kai!",
-      "artist": "Olamide & Wizkid",
-      "catalog_id": "1811179605",
-      "query": "Kai! Olamide & Wizkid",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1811179605"
-    },
-    {
-      "title": "Asphalt 8",
-      "artist": "Mavo",
-      "catalog_id": "1718979916",
-      "query": "Asphalt 8 Mavo",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1718979916"
-    },
-    {
-      "title": "Skilful",
+      "title": "Trabaye",
       "artist": "Asake",
-      "catalog_id": "1891869620",
-      "query": "Skilful Asake",
+      "catalog_id": "1609532600",
+      "query": "Trabaye Asake",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1891869620"
+      "apple_music_url": "https://music.apple.com/us/song/1609532600"
     },
     {
-      "title": "Ukanigbe II",
-      "artist": "Mavo",
-      "catalog_id": "1736210925",
-      "query": "Ukanigbe II Mavo",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1736210925"
-    },
-    {
-      "title": "caricature",
-      "artist": "FOLA",
-      "catalog_id": "1831623707",
-      "query": "caricature FOLA",
+      "title": "Champagne (Ine Turn Up) - Single [feat. Dream Team & Donald]",
+      "artist": "DJ Tira & DJ Maphorisa",
+      "catalog_id": "988716444",
+      "query": "Champagne (Ine Turn Up) - Single [feat. Dream Team & Donald] DJ Tira & DJ Maphorisa",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1831623707"
+      "apple_music_url": "https://music.apple.com/us/song/988716444",
+      "passport_scene": "three-step",
+      "passport_label": "three steps outside",
+      "passport_region": "Southern Africa"
     },
     {
-      "title": "Azul (Remix)",
-      "artist": "G4 Boyz & Mavo",
-      "catalog_id": "1890840092",
-      "query": "Azul (Remix) G4 Boyz & Mavo",
+      "title": "Stubborn",
+      "artist": "Victony & Asake",
+      "catalog_id": "1818647316",
+      "query": "Stubborn Victony & Asake",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1890840092"
+      "apple_music_url": "https://music.apple.com/us/song/1818647316"
     },
     {
-      "title": "attention!",
-      "artist": "FOLA",
-      "catalog_id": "6810267354",
-      "query": "attention! FOLA",
+      "title": "Vibes to Oblee Mix (feat. Portable) [DJ Mix]",
+      "artist": "Dj Oluwani, DJ Yk Mule & Son of Ika",
+      "catalog_id": "1758178093",
+      "query": "Vibes to Oblee Mix (feat. Portable) [DJ Mix] Dj Oluwani, DJ Yk Mule & Son of Ika",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1758178093"
+    },
+    {
+      "title": "2Factor (Mixed)",
+      "artist": "Young Jonn, Asake & Focalistic",
+      "catalog_id": "6793975539",
+      "query": "2Factor (Mixed) Young Jonn, Asake & Focalistic",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6793975539"
+    },
+    {
+      "title": "Beat on Vibes Hype (feat. Hypeman Dinero) [DJ Mix]",
+      "artist": "Dj Vasquez & DJ Yk Mule",
+      "catalog_id": "1760225044",
+      "query": "Beat on Vibes Hype (feat. Hypeman Dinero) [DJ Mix] Dj Vasquez & DJ Yk Mule",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1760225044"
+    },
+    {
+      "title": "GEGETI",
+      "artist": "DJ Xclusive, Asake & Young Jonn",
+      "catalog_id": "1541218235",
+      "query": "GEGETI DJ Xclusive, Asake & Young Jonn",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1541218235"
+    },
+    {
+      "title": "As'buyeli (feat. Drumetic Boyz & MalumNator)",
+      "artist": "Heavy-K",
+      "catalog_id": "1598339786",
+      "query": "As'buyeli (feat. Drumetic Boyz & MalumNator) Heavy-K",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6810267354"
+      "apple_music_url": "https://music.apple.com/us/song/1598339786",
+      "passport_scene": "three-step",
+      "passport_label": "three steps outside",
+      "passport_region": "Southern Africa"
     },
     {
-      "title": "Mamba (with Bella Shmurda & Seyi Vibez)",
-      "artist": "larrylanes, Bella Shmurda & Seyi Vibez",
-      "catalog_id": "1817716477",
-      "query": "Mamba (with Bella Shmurda & Seyi Vibez) larrylanes, Bella Shmurda & Seyi Vibez",
+      "title": "Medusa",
+      "artist": "Oluwadamilola & Asake",
+      "catalog_id": "1545811821",
+      "query": "Medusa Oluwadamilola & Asake",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1817716477"
+      "apple_music_url": "https://music.apple.com/us/song/1545811821"
     },
     {
-      "title": "First Things First",
-      "artist": "FOLA",
-      "catalog_id": "1647214297",
-      "query": "First Things First FOLA",
+      "title": "Chop Up (feat. Wande Coal)",
+      "artist": "Poco Lee & Kashcoming",
+      "catalog_id": "1641508026",
+      "query": "Chop Up (feat. Wande Coal) Poco Lee & Kashcoming",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1647214297"
+      "apple_music_url": "https://music.apple.com/us/song/1641508026"
     },
     {
-      "title": "Frames (Who's Gonna Know)",
-      "artist": "Wizkid",
-      "catalog_id": "1651723704",
-      "query": "Frames (Who's Gonna Know) Wizkid",
+      "title": "Shanor",
+      "artist": "Tuzi, Asake & 1da Banton",
+      "catalog_id": "1540973165",
+      "query": "Shanor Tuzi, Asake & 1da Banton",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1651723704"
+      "apple_music_url": "https://music.apple.com/us/song/1540973165"
     },
     {
-      "title": "Love No Go Die",
-      "artist": "Olamide",
-      "catalog_id": "1368202672",
-      "query": "Love No Go Die Olamide",
+      "title": "MARA STREET VIBEZ",
+      "artist": "DJ Rado, Mr Mario, Mr Benson, DJ CORA, Fela 2 Baba ogba & Bolisco",
+      "catalog_id": "6824828368",
+      "query": "MARA STREET VIBEZ DJ Rado, Mr Mario, Mr Benson, DJ CORA, Fela 2 Baba ogba & Bolisco",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1368202672"
+      "apple_music_url": "https://music.apple.com/us/song/6824828368"
     },
     {
-      "title": "Pray",
-      "artist": "Wizkid",
-      "catalog_id": "1780459846",
-      "query": "Pray Wizkid",
+      "title": "Yebo (feat. Tony Duardo, Leemckrazy & Djy Biza) [Mixed]",
+      "artist": "TxC & Davido",
+      "catalog_id": "1862222815",
+      "query": "Yebo (feat. Tony Duardo, Leemckrazy & Djy Biza) [Mixed] TxC & Davido",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1780459846"
+      "apple_music_url": "https://music.apple.com/us/song/1862222815"
     },
     {
-      "title": "Anifowose",
-      "artist": "Olamide",
-      "catalog_id": "1368679341",
-      "query": "Anifowose Olamide",
+      "title": "Rich Way",
+      "artist": "Poco Lee & Balloranking",
+      "catalog_id": "1773789014",
+      "query": "Rich Way Poco Lee & Balloranking",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1773789014"
+    },
+    {
+      "title": "Dakiwe (feat. Bailey & JNR SA)",
+      "artist": "Heavy-K",
+      "catalog_id": "1656080855",
+      "query": "Dakiwe (feat. Bailey & JNR SA) Heavy-K",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1368679341"
+      "apple_music_url": "https://music.apple.com/us/song/1656080855",
+      "passport_scene": "three-step",
+      "passport_label": "three steps outside",
+      "passport_region": "Southern Africa"
     },
     {
-      "title": "Show You the Money",
-      "artist": "Wizkid",
-      "catalog_id": "1627800104",
-      "query": "Show You the Money Wizkid",
+      "title": "Busiswa (feat. Nevrr49 & PXB DJS)",
+      "artist": "2woBunnies, Uncool MC & Poco Lee",
+      "catalog_id": "1853619126",
+      "query": "Busiswa (feat. Nevrr49 & PXB DJS) 2woBunnies, Uncool MC & Poco Lee",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1627800104"
+      "apple_music_url": "https://music.apple.com/us/song/1853619126"
     },
     {
-      "title": "I Love Lagos",
-      "artist": "Olamide",
-      "catalog_id": "1368233010",
-      "query": "I Love Lagos Olamide",
+      "title": "Uzongenzani",
+      "artist": "Nkosazana Daughter, Kabza De Small & DJ Maphorisa",
+      "catalog_id": "1819161417",
+      "query": "Uzongenzani Nkosazana Daughter, Kabza De Small & DJ Maphorisa",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1368233010"
+      "apple_music_url": "https://music.apple.com/us/song/1819161417"
     },
     {
-      "title": "Pansa",
-      "artist": "Seyi Vibez",
-      "catalog_id": "6803950466",
-      "query": "Pansa Seyi Vibez",
+      "title": "Obirin (Ahh 2.0 Remix)",
+      "artist": "Poco Lee, Dj khalipha & MOVES x Cruise",
+      "catalog_id": "1660571039",
+      "query": "Obirin (Ahh 2.0 Remix) Poco Lee, Dj khalipha & MOVES x Cruise",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1660571039"
+    },
+    {
+      "title": "Nakupenda (Mixed)",
+      "artist": "TXC",
+      "catalog_id": "1881644562",
+      "query": "Nakupenda (Mixed) TXC",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1881644562"
+    },
+    {
+      "title": "15th Avenue",
+      "artist": "Kabza De Small",
+      "catalog_id": "1508309846",
+      "query": "15th Avenue Kabza De Small",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1508309846"
+    },
+    {
+      "title": "Dlala Sbhengane",
+      "artist": "DJ Tira, Dbn Shandiss & Irohn Dwgs",
+      "catalog_id": "6834615249",
+      "query": "Dlala Sbhengane DJ Tira, Dbn Shandiss & Irohn Dwgs",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6803950466"
+      "apple_music_url": "https://music.apple.com/us/song/6834615249",
+      "passport_scene": "three-step",
+      "passport_label": "three steps outside",
+      "passport_region": "Southern Africa"
     },
     {
-      "title": "Bobo",
-      "artist": "Olamide",
-      "catalog_id": "1368678998",
-      "query": "Bobo Olamide",
+      "title": "Sponono (feat. Wizkid, Burna Boy, Cassper Nyovest & Madumane)",
+      "artist": "Kabza De Small",
+      "catalog_id": "1680728759",
+      "query": "Sponono (feat. Wizkid, Burna Boy, Cassper Nyovest & Madumane) Kabza De Small",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1680728759"
+    },
+    {
+      "title": "Welele (Mixed)",
+      "artist": "TXC",
+      "catalog_id": "6790925835",
+      "query": "Welele (Mixed) TXC",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6790925835"
+    },
+    {
+      "title": "Makhosi (feat. Nokwazi)",
+      "artist": "MÖRDA & MK Productions",
+      "catalog_id": "1802662467",
+      "query": "Makhosi (feat. Nokwazi) MÖRDA & MK Productions",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1802662467",
+      "passport_scene": "three-step",
+      "passport_label": "three steps outside",
+      "passport_region": "Southern Africa"
+    },
+    {
+      "title": "Complicated (Extended Version)",
+      "artist": "TXC",
+      "catalog_id": "1631540285",
+      "query": "Complicated (Extended Version) TXC",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1631540285"
+    },
+    {
+      "title": "Heavenly Elements",
+      "artist": "V.Soul & Kabza De Small",
+      "catalog_id": "1021730958",
+      "query": "Heavenly Elements V.Soul & Kabza De Small",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1021730958"
+    },
+    {
+      "title": "Ntolingana (feat. Pex Africah & Uncle Didi)",
+      "artist": "MÖRDA",
+      "catalog_id": "6788013952",
+      "query": "Ntolingana (feat. Pex Africah & Uncle Didi) MÖRDA",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6788013952",
+      "passport_scene": "three-step",
+      "passport_label": "three steps outside",
+      "passport_region": "Southern Africa"
+    },
+    {
+      "title": "make up your mind (feat. Lia Butler & Mashudu)",
+      "artist": "The Big Hash, SLY & Kabza De Small",
+      "catalog_id": "6767217696",
+      "query": "make up your mind (feat. Lia Butler & Mashudu) The Big Hash, SLY & Kabza De Small",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1368678998"
+      "apple_music_url": "https://music.apple.com/us/song/6767217696"
     },
     {
-      "title": "Bullion Van",
-      "artist": "Seyi Vibez",
-      "catalog_id": "1819142335",
-      "query": "Bullion Van Seyi Vibez",
+      "title": "Palace",
+      "artist": "TXC",
+      "catalog_id": "1458927348",
+      "query": "Palace TXC",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1819142335"
+      "apple_music_url": "https://music.apple.com/us/song/1458927348"
     },
     {
-      "title": "Wavy",
-      "artist": "Tml Vibez & Dj 4kerty",
-      "catalog_id": "1790930847",
-      "query": "Wavy Tml Vibez & Dj 4kerty",
+      "title": "Payment",
+      "artist": "Dhriz & DJ CORA",
+      "catalog_id": "6841947235",
+      "query": "Payment Dhriz & DJ CORA",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6841947235"
+    },
+    {
+      "title": "Ma'Gumeda (Outro)",
+      "artist": "Babalwa M, Kelvin Momo & Sino Msolo",
+      "catalog_id": "6844235744",
+      "query": "Ma'Gumeda (Outro) Babalwa M, Kelvin Momo & Sino Msolo",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6844235744"
+    },
+    {
+      "title": "Fuji Vibe",
+      "artist": "Asake",
+      "catalog_id": "1760853932",
+      "query": "Fuji Vibe Asake",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1760853932"
+    },
+    {
+      "title": "Para Boy",
+      "artist": "DJ CORA",
+      "catalog_id": "1789040161",
+      "query": "Para Boy DJ CORA",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1789040161"
+    },
+    {
+      "title": "Asambe",
+      "artist": "Asake & Kabza De Small",
+      "catalog_id": "1891869613",
+      "query": "Asambe Asake & Kabza De Small",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1790930847"
+      "apple_music_url": "https://music.apple.com/us/song/1891869613"
     },
     {
-      "title": "Flakky",
-      "artist": "Seyi Vibez",
-      "catalog_id": "1710232231",
-      "query": "Flakky Seyi Vibez",
+      "title": "Eduro Joor",
+      "artist": "DJ CORA",
+      "catalog_id": "1835919741",
+      "query": "Eduro Joor DJ CORA",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1710232231"
+      "apple_music_url": "https://music.apple.com/us/song/1835919741"
     },
     {
-      "title": "MAGAA",
-      "artist": "L.A.X & Tml Vibez",
-      "catalog_id": "6771175935",
-      "query": "MAGAA L.A.X & Tml Vibez",
+      "title": "Wayyo Allah Nah Iiii",
+      "artist": "OG Abbah & DJ Yk Mule",
+      "catalog_id": "6838787608",
+      "query": "Wayyo Allah Nah Iiii OG Abbah & DJ Yk Mule",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6771175935"
+      "apple_music_url": "https://music.apple.com/us/song/6838787608"
     },
     {
-      "title": "FOR THE ROAD",
-      "artist": "Davido",
-      "catalog_id": "1675380066",
-      "query": "FOR THE ROAD Davido",
+      "title": "Hunter Boys Street Mix 2025 (DJ Mix)",
+      "artist": "DJ CORA",
+      "catalog_id": "1865557655",
+      "query": "Hunter Boys Street Mix 2025 (DJ Mix) DJ CORA",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1675380066"
-    },
-    {
-      "title": "IKEBE 3000",
-      "artist": "Blaqbonez & Asake",
-      "catalog_id": "6841686709",
-      "query": "IKEBE 3000 Blaqbonez & Asake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6841686709"
-    },
-    {
-      "title": "Nights In The Sun",
-      "artist": "Odeal & Wizkid",
-      "catalog_id": "1852308611",
-      "query": "Nights In The Sun Odeal & Wizkid",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1852308611"
-    },
-    {
-      "title": "ENJOYMENT",
-      "artist": "Poco Lee, Mavo & Diamond Boy",
-      "catalog_id": "1848237391",
-      "query": "ENJOYMENT Poco Lee, Mavo & Diamond Boy",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1848237391"
+      "apple_music_url": "https://music.apple.com/us/song/1865557655"
     },
     {
       "title": "Turbulence",
@@ -389,55 +371,79 @@
       "apple_music_url": "https://music.apple.com/us/song/1867908449"
     },
     {
-      "title": "Nakupenda - Live in London (feat. Zlatan & Al Xapo)",
-      "artist": "TxC, Davido, Shoday & Scotts Maphuma",
-      "catalog_id": "6825473147",
-      "query": "Nakupenda - Live in London (feat. Zlatan & Al Xapo) TxC, Davido, Shoday & Scotts Maphuma",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6825473147"
+      "title": "Group Collective Mara",
+      "artist": "DJ CORA",
+      "catalog_id": "6832800533",
+      "query": "Group Collective Mara DJ CORA",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6832800533"
     },
     {
-      "title": "Amapiano",
-      "artist": "Asake & Olamide",
-      "catalog_id": "1688641993",
-      "query": "Amapiano Asake & Olamide",
+      "title": "ENJOYMENT",
+      "artist": "Poco Lee, Mavo & Diamond Boy",
+      "catalog_id": "1848237391",
+      "query": "ENJOYMENT Poco Lee, Mavo & Diamond Boy",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1688641993"
+      "apple_music_url": "https://music.apple.com/us/song/1848237391"
     },
     {
-      "title": "Loaded",
-      "artist": "Tiwa Savage & Asake",
-      "catalog_id": "1650286859",
-      "query": "Loaded Tiwa Savage & Asake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1650286859"
+      "title": "Joy Joy",
+      "artist": "DJ Yk Mule",
+      "catalog_id": "1887488693",
+      "query": "Joy Joy DJ Yk Mule",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1887488693"
     },
     {
-      "title": "Blessings (Remix)",
-      "artist": "Fridayy & Asake",
-      "catalog_id": "1658655593",
-      "query": "Blessings (Remix) Fridayy & Asake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1658655593"
+      "title": "Malian Music",
+      "artist": "DJ Yk Mule",
+      "catalog_id": "1848366003",
+      "query": "Malian Music DJ Yk Mule",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1848366003"
+    },
+    {
+      "title": "Joy Is Here",
+      "artist": "DJ Yk Mule",
+      "catalog_id": "1804399848",
+      "query": "Joy Is Here DJ Yk Mule",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1804399848"
+    },
+    {
+      "title": "Oblelanalana",
+      "artist": "DJ Yk Mule",
+      "catalog_id": "1829984849",
+      "query": "Oblelanalana DJ Yk Mule",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1829984849"
+    },
+    {
+      "title": "34 Minutes Street",
+      "artist": "DJ Yk Mule",
+      "catalog_id": "1861542148",
+      "query": "34 Minutes Street DJ Yk Mule",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1861542148"
     }
   ],
   "shortfall": 0,
   "catalog_verified": true,
   "engine_version": "5.6.2",
   "tempo_filter": "disabled_pending_reliable_source",
-  "favorites": 27,
-  "discoveries": 23,
-  "release_discoveries": 2,
-  "explicit_tracks": 30,
-  "naturally_nonexplicit_tracks": 20,
+  "favorites": 12,
+  "discoveries": 38,
+  "release_discoveries": 6,
+  "explicit_tracks": 10,
+  "naturally_nonexplicit_tracks": 40,
   "censored_tracks": 0,
-  "rotation_title": "palm trees and melodies sunlit hours",
-  "naming_mood": "lagos-after-dark",
-  "context_title": "lagos street-pop afternoon",
+  "rotation_title": "rhythm on repeat nightfall",
+  "naming_mood": "outside-tonight",
+  "context_title": "afro dance evening",
   "passport_scenes": [
-    "trinibad"
+    "three-step"
   ],
-  "passport_count": 4,
+  "passport_count": 6,
   "passport_target": 7,
   "passport_tagged_count": 0,
   "passport_genres": []
