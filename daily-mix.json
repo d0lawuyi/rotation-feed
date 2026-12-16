@@ -1,452 +1,449 @@
 {
-  "name": "Morning Therapy",
-  "local_time": "2026-12-16T06:41:24.621670-05:00",
+  "name": "Midday Afro",
+  "local_time": "2026-12-16T12:41:23.152721-05:00",
   "target": 50,
-  "mix_id": "2026-12-16-06",
-  "playlist_name": "easy does it early hours",
-  "valid_from": "2026-12-16T06:00:00-05:00",
-  "expires_at": "2026-12-16T12:00:00-05:00",
+  "mix_id": "2026-12-16-12",
+  "playlist_name": "golden hour in lagos midday",
+  "valid_from": "2026-12-16T12:00:00-05:00",
+  "expires_at": "2026-12-16T18:00:00-05:00",
   "schema_version": 3,
   "tracks": [
     {
-      "title": "Skyline",
-      "artist": "Brent Faiyaz",
-      "catalog_id": "1488013864",
-      "query": "Skyline Brent Faiyaz",
+      "title": "Ako (Live in London)",
+      "artist": "Asake",
+      "catalog_id": "6793294882",
+      "query": "Ako (Live in London) Asake",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1488013864"
+      "apple_music_url": "https://music.apple.com/us/song/6793294882"
     },
     {
-      "title": "Gaslight 101",
-      "artist": "Odeal",
-      "catalog_id": "1736757003",
-      "query": "Gaslight 101 Odeal",
+      "title": "Gang",
+      "artist": "Ayo Maff & Seyi Vibez",
+      "catalog_id": "1796252687",
+      "query": "Gang Ayo Maff & Seyi Vibez",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1736757003"
+      "apple_music_url": "https://music.apple.com/us/song/1796252687"
     },
     {
-      "title": "tony soprano.",
-      "artist": "Brent Faiyaz",
-      "catalog_id": "1823873629",
-      "query": "tony soprano. Brent Faiyaz",
+      "title": "Energy (Stay Far Away)",
+      "artist": "Skepta & Wizkid",
+      "catalog_id": "1400761381",
+      "query": "Energy (Stay Far Away) Skepta & Wizkid",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1823873629"
+      "apple_music_url": "https://music.apple.com/us/song/1400761381"
     },
     {
-      "title": "Next Time",
-      "artist": "Odeal",
-      "catalog_id": "1764608360",
-      "query": "Next Time Odeal",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1764608360"
-    },
-    {
-      "title": "Trust",
-      "artist": "Brent Faiyaz",
-      "catalog_id": "1438193396",
-      "query": "Trust Brent Faiyaz",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1438193396"
-    },
-    {
-      "title": "You, The World Vs Me",
-      "artist": "Odeal",
-      "catalog_id": "1711395813",
-      "query": "You, The World Vs Me Odeal",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1711395813"
-    },
-    {
-      "title": "handmedowns (feat. Nanette)",
-      "artist": "lordkez",
-      "catalog_id": "1583759797",
-      "query": "handmedowns (feat. Nanette) lordkez",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1583759797",
-      "passport_scene": "mzansi-soul",
-      "passport_label": "southern velvet",
-      "passport_region": "South Africa"
-    },
-    {
-      "title": "Soh-Soh",
-      "artist": "Odeal",
-      "catalog_id": "1777332121",
-      "query": "Soh-Soh Odeal",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1777332121"
-    },
-    {
-      "title": "Circles (feat. Purr)",
-      "artist": "Brent Faiyaz",
-      "catalog_id": "1717688511",
-      "query": "Circles (feat. Purr) Brent Faiyaz",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1717688511"
-    },
-    {
-      "title": "Intentions (feat. CA7DO)",
-      "artist": "Odeal",
-      "catalog_id": "1764607896",
-      "query": "Intentions (feat. CA7DO) Odeal",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1764607896"
-    },
-    {
-      "title": "FYTB (Apple Music Live)",
-      "artist": "Brent Faiyaz",
-      "catalog_id": "1717111903",
-      "query": "FYTB (Apple Music Live) Brent Faiyaz",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1717111903"
-    },
-    {
-      "title": "Index",
-      "artist": "Odeal",
-      "catalog_id": "6821060506",
-      "query": "Index Odeal",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6821060506"
-    },
-    {
-      "title": "Invested",
-      "artist": "6LACK",
-      "catalog_id": "6836598664",
-      "query": "Invested 6LACK",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6836598664"
-    },
-    {
-      "title": "Rain (feat. Mars Baby)",
-      "artist": "lordkez",
-      "catalog_id": "1527059485",
-      "query": "Rain (feat. Mars Baby) lordkez",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1527059485",
-      "passport_scene": "mzansi-soul",
-      "passport_label": "southern velvet",
-      "passport_region": "South Africa"
-    },
-    {
-      "title": "Temptress",
-      "artist": "Odeal",
-      "catalog_id": "1777741388",
-      "query": "Temptress Odeal",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1777741388"
-    },
-    {
-      "title": "Teenage Fever",
-      "artist": "Drake",
-      "catalog_id": "1440891909",
-      "query": "Teenage Fever Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440891909"
-    },
-    {
-      "title": "Temptress (No Drums)",
-      "artist": "Odeal",
-      "catalog_id": "1790270061",
-      "query": "Temptress (No Drums) Odeal",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1790270061"
-    },
-    {
-      "title": "Housekeeping Knows (feat. Latto)",
-      "artist": "Drake",
-      "catalog_id": "1765800238",
-      "query": "Housekeeping Knows (feat. Latto) Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1765800238"
-    },
-    {
-      "title": "Vicious Cycle (Policeman)",
-      "artist": "Odeal",
-      "catalog_id": "1762690350",
-      "query": "Vicious Cycle (Policeman) Odeal",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1762690350"
-    },
-    {
-      "title": "Ek'seni",
-      "artist": "Sjava",
-      "catalog_id": "1580628325",
-      "query": "Ek'seni Sjava",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1580628325",
-      "passport_scene": "mzansi-soul",
-      "passport_label": "southern velvet",
-      "passport_region": "South Africa"
-    },
-    {
-      "title": "Cold World",
-      "artist": "Odeal",
-      "catalog_id": "1852308445",
-      "query": "Cold World Odeal",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1852308445"
-    },
-    {
-      "title": "Prioritizing",
-      "artist": "Drake",
-      "catalog_id": "6769551634",
-      "query": "Prioritizing Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6769551634"
-    },
-    {
-      "title": "Money In The Grave (feat. Rick Ross)",
-      "artist": "Drake",
-      "catalog_id": "1468618077",
-      "query": "Money In The Grave (feat. Rick Ross) Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1468618077"
-    },
-    {
-      "title": "Heat of the Moment",
-      "artist": "Drake",
-      "catalog_id": "1475177834",
-      "query": "Heat of the Moment Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1475177834"
-    },
-    {
-      "title": "The Resistance",
-      "artist": "Drake",
-      "catalog_id": "1440762512",
-      "query": "The Resistance Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440762512"
-    },
-    {
-      "title": "Panther (feat. Yanga Chief)",
-      "artist": "Langa Mavuso",
-      "catalog_id": "1529439235",
-      "query": "Panther (feat. Yanga Chief) Langa Mavuso",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1529439235",
-      "passport_scene": "mzansi-soul",
-      "passport_label": "southern velvet",
-      "passport_region": "South Africa"
-    },
-    {
-      "title": "Sooner Than Later",
-      "artist": "Drake",
-      "catalog_id": "1452018093",
-      "query": "Sooner Than Later Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1452018093"
-    },
-    {
-      "title": "When To Say When",
-      "artist": "Drake",
-      "catalog_id": "1511037376",
-      "query": "When To Say When Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1511037376"
-    },
-    {
-      "title": "Don’t Worry",
-      "artist": "Drake",
-      "catalog_id": "6769568614",
-      "query": "Don’t Worry Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6769568614"
-    },
-    {
-      "title": "Company (feat. Travi$ Scott)",
-      "artist": "Drake",
-      "catalog_id": "1440840548",
-      "query": "Company (feat. Travi$ Scott) Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440840548"
-    },
-    {
-      "title": "You Broke My Heart",
-      "artist": "Drake",
-      "catalog_id": "1716979421",
-      "query": "You Broke My Heart Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1716979421"
-    },
-    {
-      "title": "Slip Away",
-      "artist": "Elaine",
-      "catalog_id": "1459176541",
-      "query": "Slip Away Elaine",
+      "title": "Chérie coco (feat. Niska)",
+      "artist": "Fally Ipupa",
+      "catalog_id": "1608085178",
+      "query": "Chérie coco (feat. Niska) Fally Ipupa",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1459176541",
-      "passport_scene": "mzansi-soul",
-      "passport_label": "southern velvet",
-      "passport_region": "South Africa"
+      "apple_music_url": "https://music.apple.com/us/song/1608085178",
+      "passport_scene": "soukous-rumba",
+      "passport_label": "congo in motion",
+      "passport_region": "Central Africa"
     },
     {
-      "title": "Can’t Take A Joke",
-      "artist": "Drake",
-      "catalog_id": "1418213281",
-      "query": "Can’t Take A Joke Drake",
+      "title": "Bad Energy (Stay Far Away Remix)",
+      "artist": "J Spades & Wizkid",
+      "catalog_id": "1441150344",
+      "query": "Bad Energy (Stay Far Away Remix) J Spades & Wizkid",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1418213281"
+      "apple_music_url": "https://music.apple.com/us/song/1441150344"
     },
     {
-      "title": "Big Rings",
-      "artist": "Drake & Future",
-      "catalog_id": "1440842659",
-      "query": "Big Rings Drake & Future",
+      "title": "Bandana",
+      "artist": "Tml Vibez",
+      "catalog_id": "1715907090",
+      "query": "Bandana Tml Vibez",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440842659"
+      "apple_music_url": "https://music.apple.com/us/song/1715907090"
     },
     {
-      "title": "Forever",
-      "artist": "Drake, Kanye West, Lil Wayne & Eminem",
-      "catalog_id": "1445301019",
-      "query": "Forever Drake, Kanye West, Lil Wayne & Eminem",
+      "title": "Bizorbi",
+      "artist": "Ferre Gola",
+      "catalog_id": "6775053074",
+      "query": "Bizorbi Ferre Gola",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1445301019"
+      "apple_music_url": "https://music.apple.com/us/song/6775053074",
+      "passport_scene": "soukous-rumba",
+      "passport_label": "congo in motion",
+      "passport_region": "Central Africa"
     },
     {
-      "title": "New Bestie",
-      "artist": "Drake",
-      "catalog_id": "6769557062",
-      "query": "New Bestie Drake",
+      "title": "Bottles",
+      "artist": "Lasgiidi & Olamide",
+      "catalog_id": "1279988546",
+      "query": "Bottles Lasgiidi & Olamide",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6769557062"
+      "apple_music_url": "https://music.apple.com/us/song/1279988546"
     },
     {
-      "title": "The Remorse",
-      "artist": "Drake",
-      "catalog_id": "1584282131",
-      "query": "The Remorse Drake",
+      "title": "Jah (Remix)",
+      "artist": "Idowest & Seyi Vibez",
+      "catalog_id": "1617684075",
+      "query": "Jah (Remix) Idowest & Seyi Vibez",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1584282131"
+      "apple_music_url": "https://music.apple.com/us/song/1617684075"
     },
     {
-      "title": "Over My Dead Body",
-      "artist": "Drake",
-      "catalog_id": "1440642618",
-      "query": "Over My Dead Body Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440642618"
-    },
-    {
-      "title": "DIE TRYING",
-      "artist": "PARTYNEXTDOOR, Drake & Yebba",
-      "catalog_id": "6814096109",
-      "query": "DIE TRYING PARTYNEXTDOOR, Drake & Yebba",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6814096109"
-    },
-    {
-      "title": "painted skies",
-      "artist": "Elaine",
-      "catalog_id": "1764881501",
-      "query": "painted skies Elaine",
+      "title": "Bakanja",
+      "artist": "Fally Ipupa",
+      "catalog_id": "208302624",
+      "query": "Bakanja Fally Ipupa",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1764881501",
-      "passport_scene": "mzansi-soul",
-      "passport_label": "southern velvet",
-      "passport_region": "South Africa"
+      "apple_music_url": "https://music.apple.com/us/song/208302624",
+      "passport_scene": "soukous-rumba",
+      "passport_label": "congo in motion",
+      "passport_region": "Central Africa"
     },
     {
-      "title": "Skyline To",
-      "artist": "Frank Ocean",
-      "catalog_id": "1146195717",
-      "query": "Skyline To Frank Ocean",
+      "title": "Different Conversation Live 4",
+      "artist": "Lyta & Seyi Vibez",
+      "catalog_id": "1711701724",
+      "query": "Different Conversation Live 4 Lyta & Seyi Vibez",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1146195717"
+      "apple_music_url": "https://music.apple.com/us/song/1711701724"
     },
     {
-      "title": "Set Good",
-      "artist": "Odeal",
-      "catalog_id": "1764608385",
-      "query": "Set Good Odeal",
+      "title": "Shalaye",
+      "artist": "Kaestyle & Tml Vibez",
+      "catalog_id": "1801541152",
+      "query": "Shalaye Kaestyle & Tml Vibez",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1764608385"
+      "apple_music_url": "https://music.apple.com/us/song/1801541152"
     },
     {
-      "title": "Biking (Solo)",
-      "artist": "Frank Ocean",
-      "catalog_id": "1236971346",
-      "query": "Biking (Solo) Frank Ocean",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1236971346"
-    },
-    {
-      "title": "3:30",
-      "artist": "Odeal",
-      "catalog_id": "1764608045",
-      "query": "3:30 Odeal",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1764608045"
-    },
-    {
-      "title": "I Choose You",
-      "artist": "Langa Mavuso",
-      "catalog_id": "6808555233",
-      "query": "I Choose You Langa Mavuso",
+      "title": "Top Model",
+      "artist": "Innoss'B",
+      "catalog_id": "1253145014",
+      "query": "Top Model Innoss'B",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6808555233",
-      "passport_scene": "mzansi-soul",
-      "passport_label": "southern velvet",
-      "passport_region": "South Africa"
+      "apple_music_url": "https://music.apple.com/us/song/1253145014",
+      "passport_scene": "soukous-rumba",
+      "passport_label": "congo in motion",
+      "passport_region": "Central Africa"
     },
     {
-      "title": "Note to Self",
-      "artist": "Odeal",
-      "catalog_id": "1764608634",
-      "query": "Note to Self Odeal",
+      "title": "dlvr",
+      "artist": "Lasmid & Tml Vibez",
+      "catalog_id": "1819524604",
+      "query": "dlvr Lasmid & Tml Vibez",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1764608634"
+      "apple_music_url": "https://music.apple.com/us/song/1819524604"
     },
     {
-      "title": "ROLLING STONE",
-      "artist": "Brent Faiyaz",
-      "catalog_id": "1629943104",
-      "query": "ROLLING STONE Brent Faiyaz",
+      "title": "To the Max",
+      "artist": "Nana Rogues, Wizkid & Not3s",
+      "catalog_id": "1431764566",
+      "query": "To the Max Nana Rogues, Wizkid & Not3s",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1629943104"
+      "apple_music_url": "https://music.apple.com/us/song/1431764566"
     },
     {
-      "title": "Brandy",
-      "artist": "Gino J & Odeal",
-      "catalog_id": "1837963179",
-      "query": "Brandy Gino J & Odeal",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1837963179"
+      "title": "Avenir",
+      "artist": "Ferre Gola",
+      "catalog_id": "1240419152",
+      "query": "Avenir Ferre Gola",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1240419152",
+      "passport_scene": "soukous-rumba",
+      "passport_label": "congo in motion",
+      "passport_region": "Central Africa"
     },
     {
-      "title": "Best Time",
-      "artist": "Brent Faiyaz",
-      "catalog_id": "1710673740",
-      "query": "Best Time Brent Faiyaz",
+      "title": "Nwa Baby",
+      "artist": "Davido",
+      "catalog_id": "1423130869",
+      "query": "Nwa Baby Davido",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1710673740"
+      "apple_music_url": "https://music.apple.com/us/song/1423130869"
     },
     {
-      "title": "Crack Rock",
-      "artist": "Frank Ocean",
-      "catalog_id": "1440766579",
-      "query": "Crack Rock Frank Ocean",
+      "title": "Sisi",
+      "artist": "Reekado Banks & Tml Vibez",
+      "catalog_id": "6818307929",
+      "query": "Sisi Reekado Banks & Tml Vibez",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440766579"
+      "apple_music_url": "https://music.apple.com/us/song/6818307929"
+    },
+    {
+      "title": "BINA MALEMBE",
+      "artist": "Innoss'B",
+      "catalog_id": "6799973682",
+      "query": "BINA MALEMBE Innoss'B",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6799973682",
+      "passport_scene": "soukous-rumba",
+      "passport_label": "congo in motion",
+      "passport_region": "Central Africa"
+    },
+    {
+      "title": "Tumo Weto",
+      "artist": "Mavo",
+      "catalog_id": "1718979910",
+      "query": "Tumo Weto Mavo",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1718979910"
+    },
+    {
+      "title": "One Condition",
+      "artist": "DJ Tunez, Wizkid & FOLA",
+      "catalog_id": "1824417365",
+      "query": "One Condition DJ Tunez, Wizkid & FOLA",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1824417365"
+    },
+    {
+      "title": "Sleep in Balenci",
+      "artist": "Mavo",
+      "catalog_id": "1736211139",
+      "query": "Sleep in Balenci Mavo",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1736211139"
+    },
+    {
+      "title": "Uhh Yeahh",
+      "artist": "Asake",
+      "catalog_id": "1760853928",
+      "query": "Uhh Yeahh Asake",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1760853928"
+    },
+    {
+      "title": "Dangbana Riddim",
+      "artist": "Bella Shmurda & FOLA",
+      "catalog_id": "1806940484",
+      "query": "Dangbana Riddim Bella Shmurda & FOLA",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1806940484"
+    },
+    {
+      "title": "WHY LOVE",
+      "artist": "Asake",
+      "catalog_id": "1891869447",
+      "query": "WHY LOVE Asake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1891869447"
+    },
+    {
+      "title": "you",
+      "artist": "FOLA",
+      "catalog_id": "1831623498",
+      "query": "you FOLA",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1831623498"
+    },
+    {
+      "title": "Abule Sowo",
+      "artist": "Olamide",
+      "catalog_id": "1368232467",
+      "query": "Abule Sowo Olamide",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1368232467"
+    },
+    {
+      "title": "IKEBE 3000",
+      "artist": "Blaqbonez & Asake",
+      "catalog_id": "6841686709",
+      "query": "IKEBE 3000 Blaqbonez & Asake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6841686709"
+    },
+    {
+      "title": "Kai!",
+      "artist": "Olamide & Wizkid",
+      "catalog_id": "1811179605",
+      "query": "Kai! Olamide & Wizkid",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1811179605"
+    },
+    {
+      "title": "Busybiza",
+      "artist": "Mavo",
+      "catalog_id": "1753833087",
+      "query": "Busybiza Mavo",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1753833087"
+    },
+    {
+      "title": "Turbulence",
+      "artist": "Wizkid & Asake",
+      "catalog_id": "1867908449",
+      "query": "Turbulence Wizkid & Asake",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1867908449"
+    },
+    {
+      "title": "ENJOYMENT",
+      "artist": "Poco Lee, Mavo & Diamond Boy",
+      "catalog_id": "1848237391",
+      "query": "ENJOYMENT Poco Lee, Mavo & Diamond Boy",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1848237391"
+    },
+    {
+      "title": "Nights In The Sun",
+      "artist": "Odeal & Wizkid",
+      "catalog_id": "1852308611",
+      "query": "Nights In The Sun Odeal & Wizkid",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1852308611"
+    },
+    {
+      "title": "Azul (Remix)",
+      "artist": "G4 Boyz & Mavo",
+      "catalog_id": "1890840092",
+      "query": "Azul (Remix) G4 Boyz & Mavo",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1890840092"
+    },
+    {
+      "title": "attention!",
+      "artist": "FOLA",
+      "catalog_id": "6810267354",
+      "query": "attention! FOLA",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6810267354"
+    },
+    {
+      "title": "Mamba (with Bella Shmurda & Seyi Vibez)",
+      "artist": "larrylanes, Bella Shmurda & Seyi Vibez",
+      "catalog_id": "1817716477",
+      "query": "Mamba (with Bella Shmurda & Seyi Vibez) larrylanes, Bella Shmurda & Seyi Vibez",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1817716477"
+    },
+    {
+      "title": "First Things First",
+      "artist": "FOLA",
+      "catalog_id": "1647214297",
+      "query": "First Things First FOLA",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1647214297"
+    },
+    {
+      "title": "Show You the Money",
+      "artist": "Wizkid",
+      "catalog_id": "1627800104",
+      "query": "Show You the Money Wizkid",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1627800104"
+    },
+    {
+      "title": "I Love Lagos",
+      "artist": "Olamide",
+      "catalog_id": "1368233010",
+      "query": "I Love Lagos Olamide",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1368233010"
+    },
+    {
+      "title": "Pray",
+      "artist": "Wizkid",
+      "catalog_id": "1780459846",
+      "query": "Pray Wizkid",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1780459846"
+    },
+    {
+      "title": "Love No Go Die",
+      "artist": "Olamide",
+      "catalog_id": "1368202672",
+      "query": "Love No Go Die Olamide",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1368202672"
+    },
+    {
+      "title": "Frames (Who's Gonna Know)",
+      "artist": "Wizkid",
+      "catalog_id": "1651723704",
+      "query": "Frames (Who's Gonna Know) Wizkid",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1651723704"
+    },
+    {
+      "title": "Bobo",
+      "artist": "Olamide",
+      "catalog_id": "1368678998",
+      "query": "Bobo Olamide",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1368678998"
+    },
+    {
+      "title": "Flakky",
+      "artist": "Seyi Vibez",
+      "catalog_id": "1710232231",
+      "query": "Flakky Seyi Vibez",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1710232231"
+    },
+    {
+      "title": "Anifowose",
+      "artist": "Olamide",
+      "catalog_id": "1368679341",
+      "query": "Anifowose Olamide",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1368679341"
+    },
+    {
+      "title": "Pansa",
+      "artist": "Seyi Vibez",
+      "catalog_id": "6803950466",
+      "query": "Pansa Seyi Vibez",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6803950466"
+    },
+    {
+      "title": "Wavy",
+      "artist": "Tml Vibez & Dj 4kerty",
+      "catalog_id": "1790930847",
+      "query": "Wavy Tml Vibez & Dj 4kerty",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1790930847"
+    },
+    {
+      "title": "Bullion Van",
+      "artist": "Seyi Vibez",
+      "catalog_id": "1819142335",
+      "query": "Bullion Van Seyi Vibez",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1819142335"
+    },
+    {
+      "title": "MAGAA",
+      "artist": "L.A.X & Tml Vibez",
+      "catalog_id": "6771175935",
+      "query": "MAGAA L.A.X & Tml Vibez",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6771175935"
+    },
+    {
+      "title": "FOR THE ROAD",
+      "artist": "Davido",
+      "catalog_id": "1675380066",
+      "query": "FOR THE ROAD Davido",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1675380066"
     }
   ],
   "shortfall": 0,
   "catalog_verified": true,
   "engine_version": "5.6.2",
   "tempo_filter": "disabled_pending_reliable_source",
-  "favorites": 7,
-  "discoveries": 43,
+  "favorites": 30,
+  "discoveries": 20,
   "release_discoveries": 1,
-  "explicit_tracks": 47,
-  "naturally_nonexplicit_tracks": 3,
+  "explicit_tracks": 26,
+  "naturally_nonexplicit_tracks": 24,
   "censored_tracks": 0,
-  "rotation_title": "easy does it early hours",
-  "naming_mood": "after-hours",
-  "context_title": "smooth r&b morning",
+  "rotation_title": "golden hour in lagos midday",
+  "naming_mood": "lagos-after-dark",
+  "context_title": "lagos street-pop afternoon",
   "passport_scenes": [
-    "mzansi-soul"
+    "soukous-rumba"
   ],
-  "passport_count": 7,
+  "passport_count": 6,
   "passport_target": 7,
   "passport_tagged_count": 0,
   "passport_genres": []
