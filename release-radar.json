@@ -1,53 +1,17 @@
 {
   "name": "Friday Release Radar",
-  "playlist_name": "ROTATION | Release Radar | Dec 11",
-  "mix_id": "radar-2026-12-11",
-  "local_time": "2026-12-11T22:07:31.106193-05:00",
+  "playlist_name": "ROTATION | Release Radar | Dec 18",
+  "mix_id": "radar-2026-12-18",
+  "local_time": "2026-12-18T00:41:17.862249-05:00",
   "target": 20,
   "catalog_verified": true,
   "shortfall": 0,
   "tracks": [
     {
-      "title": "Glory",
-      "artist": "Wale & Smino",
-      "catalog_id": "6845219712",
-      "query": "Glory Wale & Smino"
-    },
-    {
-      "title": "Tomorrow Today",
-      "artist": "Wale & Kel-P",
-      "catalog_id": "6845209977",
-      "query": "Tomorrow Today Wale & Kel-P"
-    },
-    {
-      "title": "Michael Fredo (Intro)",
-      "artist": "Wale",
-      "catalog_id": "6845219437",
-      "query": "Michael Fredo (Intro) Wale"
-    },
-    {
-      "title": "Chalk It",
-      "artist": "Wale",
-      "catalog_id": "6845219715",
-      "query": "Chalk It Wale"
-    },
-    {
-      "title": "Fly Away Pt. 2",
-      "artist": "Wale & Summer Walker",
-      "catalog_id": "6845219718",
-      "query": "Fly Away Pt. 2 Wale & Summer Walker"
-    },
-    {
-      "title": "Michael Fredo",
-      "artist": "Wale",
-      "catalog_id": "6845219438",
-      "query": "Michael Fredo Wale"
-    },
-    {
-      "title": "Outcome",
-      "artist": "Limoblaze & LE:GEND",
-      "catalog_id": "6828593370",
-      "query": "Outcome Limoblaze & LE:GEND"
+      "title": "AROMANCIA",
+      "artist": "Teni & Seyi Vibez",
+      "catalog_id": "6843060668",
+      "query": "AROMANCIA Teni & Seyi Vibez"
     },
     {
       "title": "Ife",
@@ -56,28 +20,22 @@
       "query": "Ife Limoblaze & LE:GEND"
     },
     {
-      "title": "Fallen",
-      "artist": "Limoblaze & LE:GEND",
-      "catalog_id": "6828593382",
-      "query": "Fallen Limoblaze & LE:GEND"
-    },
-    {
       "title": "Moli",
       "artist": "Limoblaze, LE:GEND & Sunkey Daniel",
       "catalog_id": "6828593363",
       "query": "Moli Limoblaze, LE:GEND & Sunkey Daniel"
     },
     {
-      "title": "AROMANCIA",
-      "artist": "Teni & Seyi Vibez",
-      "catalog_id": "6843060668",
-      "query": "AROMANCIA Teni & Seyi Vibez"
+      "title": "Fallen",
+      "artist": "Limoblaze & LE:GEND",
+      "catalog_id": "6828593382",
+      "query": "Fallen Limoblaze & LE:GEND"
     },
     {
-      "title": "Payment",
-      "artist": "Dhriz & DJ CORA",
-      "catalog_id": "6841947235",
-      "query": "Payment Dhriz & DJ CORA"
+      "title": "Outcome",
+      "artist": "Limoblaze & LE:GEND",
+      "catalog_id": "6828593370",
+      "query": "Outcome Limoblaze & LE:GEND"
     },
     {
       "title": "Whisper",
@@ -86,16 +44,10 @@
       "query": "Whisper DJ CORA"
     },
     {
-      "title": "Makoti",
-      "artist": "Babalwa M & Kelvin Momo",
-      "catalog_id": "6844235743",
-      "query": "Makoti Babalwa M & Kelvin Momo"
-    },
-    {
-      "title": "Ku'Phelile (feat. Mashudu)",
-      "artist": "Babalwa M & Kelvin Momo",
-      "catalog_id": "6844235539",
-      "query": "Ku'Phelile (feat. Mashudu) Babalwa M & Kelvin Momo"
+      "title": "Besithi Siyayidlalela (feat. Stakev)",
+      "artist": "Kabza De Small, DJ Tira & Captain",
+      "catalog_id": "6843981025",
+      "query": "Besithi Siyayidlalela (feat. Stakev) Kabza De Small, DJ Tira & Captain"
     },
     {
       "title": "Ma'Gumeda (Outro)",
@@ -104,28 +56,76 @@
       "query": "Ma'Gumeda (Outro) Babalwa M, Kelvin Momo & Sino Msolo"
     },
     {
-      "title": "Tsamaya Zembe",
-      "artist": "Tumza D'Kota, Kabza De Small & El.Stephano",
-      "catalog_id": "6844431219",
-      "query": "Tsamaya Zembe Tumza D'Kota, Kabza De Small & El.Stephano"
-    },
-    {
-      "title": "Via Church",
-      "artist": "Tumza D'Kota, Kabza De Small, El.Stephano & Jacksman",
-      "catalog_id": "6844431233",
-      "query": "Via Church Tumza D'Kota, Kabza De Small, El.Stephano & Jacksman"
-    },
-    {
-      "title": "Rock it (feat. Rams De Violinist & Djy Mloshka)",
-      "artist": "Kabza De Small, Lerumo & PaRkz_The Dj",
-      "catalog_id": "6842934725",
-      "query": "Rock it (feat. Rams De Violinist & Djy Mloshka) Kabza De Small, Lerumo & PaRkz_The Dj"
-    },
-    {
       "title": "December No Mercy 2027 Mixtape",
       "artist": "Dj 4kerty",
       "catalog_id": "6845943859",
       "query": "December No Mercy 2027 Mixtape Dj 4kerty"
+    },
+    {
+      "title": "OGBA II",
+      "artist": "Jamie Black & Mavo",
+      "catalog_id": "6833471646",
+      "query": "OGBA II Jamie Black & Mavo"
+    },
+    {
+      "title": "Bottles on me",
+      "artist": "Zaylevelten",
+      "catalog_id": "6838872175",
+      "query": "Bottles on me Zaylevelten"
+    },
+    {
+      "title": "GO! GO! GO!",
+      "artist": "Forrest Frank, KB & Lecrae",
+      "catalog_id": "6830512592",
+      "query": "GO! GO! GO! Forrest Frank, KB & Lecrae"
+    },
+    {
+      "title": "Igbe Oshi",
+      "artist": "DJ CORA",
+      "catalog_id": "6832800102",
+      "query": "Igbe Oshi DJ CORA"
+    },
+    {
+      "title": "Custom",
+      "artist": "UNLIMITED SOUL, DJ Smallz, ZinedinexSguche, Uncle Waffles & Musical Jazz",
+      "catalog_id": "6834421910",
+      "query": "Custom UNLIMITED SOUL, DJ Smallz, ZinedinexSguche, Uncle Waffles & Musical Jazz"
+    },
+    {
+      "title": "This Time (We Gone Be)",
+      "artist": "Kirk Franklin",
+      "catalog_id": "6836200016",
+      "query": "This Time (We Gone Be) Kirk Franklin"
+    },
+    {
+      "title": "Kiss",
+      "artist": "2Baba & Mavo",
+      "catalog_id": "6832381371",
+      "query": "Kiss 2Baba & Mavo"
+    },
+    {
+      "title": "Whiskey",
+      "artist": "Darkoo & FOLA",
+      "catalog_id": "6831048356",
+      "query": "Whiskey Darkoo & FOLA"
+    },
+    {
+      "title": "Wayyo Allah Nah Iiii",
+      "artist": "OG Abbah & DJ Yk Mule",
+      "catalog_id": "6838787608",
+      "query": "Wayyo Allah Nah Iiii OG Abbah & DJ Yk Mule"
+    },
+    {
+      "title": "inbox",
+      "artist": "Minz & Mavo",
+      "catalog_id": "6840824291",
+      "query": "inbox Minz & Mavo"
+    },
+    {
+      "title": "Feel Alright",
+      "artist": "Rema & Wizkid",
+      "catalog_id": "6831560095",
+      "query": "Feel Alright Rema & Wizkid"
     }
   ],
   "schema_version": 3
