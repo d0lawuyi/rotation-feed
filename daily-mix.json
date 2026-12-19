@@ -1,440 +1,452 @@
 {
-  "name": "Outside Hours",
-  "local_time": "2026-12-18T20:30:56.387121-05:00",
+  "name": "After Dark",
+  "local_time": "2026-12-19T00:05:44.827787-05:00",
   "target": 50,
-  "mix_id": "2026-12-18-2024",
-  "playlist_name": "outside with intentions nightfall",
-  "valid_from": "2026-12-18T20:24:00-05:00",
-  "expires_at": "2026-12-19T00:00:00-05:00",
+  "mix_id": "2026-12-19-0000",
+  "playlist_name": "slow motion feelings before sunrise",
+  "valid_from": "2026-12-19T00:00:00-05:00",
+  "expires_at": "2026-12-19T03:24:00-05:00",
   "schema_version": 3,
   "tracks": [
     {
-      "title": "On The Low (Apple Music Live)",
-      "artist": "Burna Boy",
-      "catalog_id": "6845358801",
-      "query": "On The Low (Apple Music Live) Burna Boy",
+      "title": "UFO",
+      "artist": "Olivia Dean",
+      "catalog_id": "1676252822",
+      "query": "UFO Olivia Dean",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6845358801"
+      "apple_music_url": "https://music.apple.com/us/song/1676252822"
     },
     {
-      "title": "Amantobazane (feat. Sykes & EeQue)",
-      "artist": "Kabza De Small & SLY",
-      "catalog_id": "6837352782",
-      "query": "Amantobazane (feat. Sykes & EeQue) Kabza De Small & SLY",
+      "title": "Big Daddy",
+      "artist": "Tems",
+      "catalog_id": "1853635934",
+      "query": "Big Daddy Tems",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6837352782"
+      "apple_music_url": "https://music.apple.com/us/song/1853635934"
     },
     {
-      "title": "Nhliziyo Yam' (feat. Wesley Keys)",
-      "artist": "Babalwa M, Soa Mattrix & Mashudu",
-      "catalog_id": "6844235516",
-      "query": "Nhliziyo Yam' (feat. Wesley Keys) Babalwa M, Soa Mattrix & Mashudu",
+      "title": "Moon River",
+      "artist": "Frank Ocean",
+      "catalog_id": "1349524898",
+      "query": "Moon River Frank Ocean",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6844235516"
+      "apple_music_url": "https://music.apple.com/us/song/1349524898"
     },
     {
-      "title": "Forgiveness (Live in London)",
-      "artist": "Asake",
-      "catalog_id": "6793295615",
-      "query": "Forgiveness (Live in London) Asake",
+      "title": "Please Do Not Lean (feat. BADBADNOTGOOD)",
+      "artist": "Daniel Caesar",
+      "catalog_id": "1619858389",
+      "query": "Please Do Not Lean (feat. BADBADNOTGOOD) Daniel Caesar",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1619858389"
+    },
+    {
+      "title": "Morning Glory",
+      "artist": "Kehlani",
+      "catalog_id": "1452002226",
+      "query": "Morning Glory Kehlani",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1452002226"
+    },
+    {
+      "title": "Hate CD",
+      "artist": "Steve Lacy",
+      "catalog_id": "1464025239",
+      "query": "Hate CD Steve Lacy",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1464025239"
+    },
+    {
+      "title": "will i touch the sky",
+      "artist": "Musiq Soulchild & Hit Boy",
+      "catalog_id": "1671613401",
+      "query": "will i touch the sky Musiq Soulchild & Hit Boy",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6793295615"
+      "apple_music_url": "https://music.apple.com/us/song/1671613401",
+      "passport_scene": "quiet-storm",
+      "passport_label": "quiet storm radio",
+      "passport_region": "US / UK"
     },
     {
-      "title": "Dumebi",
-      "artist": "Rema",
-      "catalog_id": "1479694296",
-      "query": "Dumebi Rema",
+      "title": "Nothing Easy to Please",
+      "artist": "PARTYNEXTDOOR",
+      "catalog_id": "6800905848",
+      "query": "Nothing Easy to Please PARTYNEXTDOOR",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1479694296"
+      "apple_music_url": "https://music.apple.com/us/song/6800905848"
     },
     {
-      "title": "Up All Night (feat. Blaqnick & MasterBlaq)",
-      "artist": "Major League DJz & Zinoleesky",
-      "catalog_id": "1599750141",
-      "query": "Up All Night (feat. Blaqnick & MasterBlaq) Major League DJz & Zinoleesky",
+      "title": "Right Here (feat. Eric Bellinger)",
+      "artist": "Wale",
+      "catalog_id": "1435294340",
+      "query": "Right Here (feat. Eric Bellinger) Wale",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1599750141"
+      "apple_music_url": "https://music.apple.com/us/song/1435294340"
     },
     {
-      "title": "Gluk Gluk (feat. Ndoose_SA)",
-      "artist": "Bongza",
-      "catalog_id": "6830150584",
-      "query": "Gluk Gluk (feat. Ndoose_SA) Bongza",
+      "title": "Scars",
+      "artist": "Summer Walker",
+      "catalog_id": "1845569487",
+      "query": "Scars Summer Walker",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6830150584",
-      "passport_scene": "piano-underground",
-      "passport_label": "log drums and moonlight",
-      "passport_region": "South Africa"
+      "apple_music_url": "https://music.apple.com/us/song/1845569487"
     },
     {
-      "title": "Duro",
-      "artist": "Kizz Daniel",
-      "catalog_id": "1817530787",
-      "query": "Duro Kizz Daniel",
+      "title": "Coraline (Live From 525)",
+      "artist": "Elmiene",
+      "catalog_id": "1755728287",
+      "query": "Coraline (Live From 525) Elmiene",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1817530787"
+      "apple_music_url": "https://music.apple.com/us/song/1755728287"
     },
     {
-      "title": "Mademoiselle",
-      "artist": "Sarz, ODUMODUBLVCK, Shallipopi, Theodora & Zeina",
-      "catalog_id": "1840487440",
-      "query": "Mademoiselle Sarz, ODUMODUBLVCK, Shallipopi, Theodora & Zeina",
+      "title": "chasing feeling",
+      "artist": "6LACK",
+      "catalog_id": "1675613732",
+      "query": "chasing feeling 6LACK",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1840487440"
+      "apple_music_url": "https://music.apple.com/us/song/1675613732"
     },
     {
-      "title": "Ma Wake Up (feat. Focalistic, Optimist Music ZA & Madumane)",
-      "artist": "DJ Maphorisa & Xduppy",
-      "catalog_id": "6833867250",
-      "query": "Ma Wake Up (feat. Focalistic, Optimist Music ZA & Madumane) DJ Maphorisa & Xduppy",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6833867250"
-    },
-    {
-      "title": "Ke Star (feat. Virgo Deep) [Remix]",
-      "artist": "Focalistic & Davido",
-      "catalog_id": "1638444246",
-      "query": "Ke Star (feat. Virgo Deep) [Remix] Focalistic & Davido",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1638444246"
-    },
-    {
-      "title": "Margaret (Thakzin & Morda Remix)",
-      "artist": "Major League DJz & Victony",
-      "catalog_id": "1725379657",
-      "query": "Margaret (Thakzin & Morda Remix) Major League DJz & Victony",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1725379657"
-    },
-    {
-      "title": "Vula Mlomo (feat. Sir Trill & Nobantu Vilakazi) [Shimza Remix]",
-      "artist": "Musa Keys & Shimza",
-      "catalog_id": "1575448722",
-      "query": "Vula Mlomo (feat. Sir Trill & Nobantu Vilakazi) [Shimza Remix] Musa Keys & Shimza",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1575448722",
-      "passport_scene": "piano-underground",
-      "passport_label": "log drums and moonlight",
-      "passport_region": "South Africa"
-    },
-    {
-      "title": "My G",
-      "artist": "Kizz Daniel",
-      "catalog_id": "1698620503",
-      "query": "My G Kizz Daniel",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1698620503"
-    },
-    {
-      "title": "More Than That (feat. Bontle Smith, Lady Du & Zingah)",
-      "artist": "DJ Maphorisa",
-      "catalog_id": "1420407279",
-      "query": "More Than That (feat. Bontle Smith, Lady Du & Zingah) DJ Maphorisa",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1420407279"
-    },
-    {
-      "title": "We Back",
-      "artist": "TXC",
-      "catalog_id": "1720479194",
-      "query": "We Back TXC",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1720479194"
-    },
-    {
-      "title": "Cool Me Down (feat. Wizkid)",
-      "artist": "DJ Tunez",
-      "catalog_id": "1525107095",
-      "query": "Cool Me Down (feat. Wizkid) DJ Tunez",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1525107095"
-    },
-    {
-      "title": "34 Minutes Street",
-      "artist": "DJ Yk Mule",
-      "catalog_id": "1861542148",
-      "query": "34 Minutes Street DJ Yk Mule",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1861542148"
-    },
-    {
-      "title": "Daniella Whine",
-      "artist": "Patoranking",
-      "catalog_id": "993310364",
-      "query": "Daniella Whine Patoranking",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/993310364"
-    },
-    {
-      "title": "Mali Yephepha",
-      "artist": "Musa Keys",
-      "catalog_id": "1525647747",
-      "query": "Mali Yephepha Musa Keys",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1525647747",
-      "passport_scene": "piano-underground",
-      "passport_label": "log drums and moonlight",
-      "passport_region": "South Africa"
-    },
-    {
-      "title": "MMS",
-      "artist": "Asake & Wizkid",
-      "catalog_id": "1760853692",
-      "query": "MMS Asake & Wizkid",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1760853692"
-    },
-    {
-      "title": "Again (Remix)",
-      "artist": "Wande Coal & Wale",
-      "catalog_id": "1529692856",
-      "query": "Again (Remix) Wande Coal & Wale",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1529692856"
-    },
-    {
-      "title": "Only You (feat. Mbali Sindane)",
-      "artist": "Felo Le Tee",
-      "catalog_id": "1347152039",
-      "query": "Only You (feat. Mbali Sindane) Felo Le Tee",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1347152039"
-    },
-    {
-      "title": "Bawo (feat. Amanda Black)",
-      "artist": "Zakes Bantwini",
-      "catalog_id": "1582664225",
-      "query": "Bawo (feat. Amanda Black) Zakes Bantwini",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1582664225"
-    },
-    {
-      "title": "Yi Drada",
-      "artist": "Caiiro",
-      "catalog_id": "1816445308",
-      "query": "Yi Drada Caiiro",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1816445308"
-    },
-    {
-      "title": "Mnike (Remix) [feat. DJ Maphorisa, Shallipopi, Lojay, Ceeka RSA, Tyrone Dee & Nandipha808]",
-      "artist": "Tyler ICU & Tumelo.za",
-      "catalog_id": "1753260281",
-      "query": "Mnike (Remix) [feat. DJ Maphorisa, Shallipopi, Lojay, Ceeka RSA, Tyrone Dee & Nandipha808] Tyler ICU & Tumelo.za",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1753260281"
-    },
-    {
-      "title": "Getting Late (feat. Kooldrink)",
-      "artist": "Tyla",
-      "catalog_id": "1567106905",
-      "query": "Getting Late (feat. Kooldrink) Tyla",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1567106905"
-    },
-    {
-      "title": "Ginger Me (Alum)",
-      "artist": "Niniola",
-      "catalog_id": "1816381600",
-      "query": "Ginger Me (Alum) Niniola",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1816381600"
-    },
-    {
-      "title": "Mayonice (feat. Jobe London, Makhanj & the LowKeys)",
-      "artist": "DBN Gogo",
-      "catalog_id": "1490271638",
-      "query": "Mayonice (feat. Jobe London, Makhanj & the LowKeys) DBN Gogo",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1490271638"
-    },
-    {
-      "title": "Ku Shushu (feat. Babalwa M, Aymos, Soa mattrix, Kelvin Momo & Mas Musiq)",
-      "artist": "Musa Keys",
-      "catalog_id": "1582422553",
-      "query": "Ku Shushu (feat. Babalwa M, Aymos, Soa mattrix, Kelvin Momo & Mas Musiq) Musa Keys",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1582422553"
-    },
-    {
-      "title": "Moya (feat. Aymos)",
-      "artist": "Daliwonga",
-      "catalog_id": "1508312199",
-      "query": "Moya (feat. Aymos) Daliwonga",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1508312199"
-    },
-    {
-      "title": "Thula Thula",
-      "artist": "Kamo Mphela",
-      "catalog_id": "1571335750",
-      "query": "Thula Thula Kamo Mphela",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1571335750"
-    },
-    {
-      "title": "Drive (feat. Delilah Montagu)",
-      "artist": "Black Coffee & David Guetta",
-      "catalog_id": "1705899777",
-      "query": "Drive (feat. Delilah Montagu) Black Coffee & David Guetta",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1705899777"
-    },
-    {
-      "title": "Warning Signs (feat. Kali Mija)",
-      "artist": "Prince Kaybee",
-      "catalog_id": "1697972010",
-      "query": "Warning Signs (feat. Kali Mija) Prince Kaybee",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1697972010"
-    },
-    {
-      "title": "Blue skies Reloaded",
-      "artist": "Mr JazziQ & Vigro Deep",
-      "catalog_id": "1758749903",
-      "query": "Blue skies Reloaded Mr JazziQ & Vigro Deep",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1758749903"
-    },
-    {
-      "title": "Eduro Joor",
-      "artist": "DJ CORA",
-      "catalog_id": "1835919741",
-      "query": "Eduro Joor DJ CORA",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1835919741"
-    },
-    {
-      "title": "Portia's Chant",
-      "artist": "Sun-El Musician",
-      "catalog_id": "1574456133",
-      "query": "Portia's Chant Sun-El Musician",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1574456133"
-    },
-    {
-      "title": "What the Heck",
-      "artist": "SHA SHA",
-      "catalog_id": "1433891477",
-      "query": "What the Heck SHA SHA",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1433891477"
-    },
-    {
-      "title": "Uvalo",
-      "artist": "Felo Le Tee",
-      "catalog_id": "1436424802",
-      "query": "Uvalo Felo Le Tee",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1436424802"
-    },
-    {
-      "title": "Sgubu (feat. Murumba Pitch)",
-      "artist": "TxC",
-      "catalog_id": "1641410864",
-      "query": "Sgubu (feat. Murumba Pitch) TxC",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1641410864"
-    },
-    {
-      "title": "Para Boy",
-      "artist": "DJ CORA",
-      "catalog_id": "1789040161",
-      "query": "Para Boy DJ CORA",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1789040161"
-    },
-    {
-      "title": "Malian Music",
-      "artist": "DJ Yk Mule",
-      "catalog_id": "1848366003",
-      "query": "Malian Music DJ Yk Mule",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1848366003"
-    },
-    {
-      "title": "Show You the Money",
-      "artist": "Wizkid",
-      "catalog_id": "1627800104",
-      "query": "Show You the Money Wizkid",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1627800104"
-    },
-    {
-      "title": "Celebrate Me",
-      "artist": "Patoranking",
-      "catalog_id": "1571157660",
-      "query": "Celebrate Me Patoranking",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1571157660"
-    },
-    {
-      "title": "ENJOYMENT",
-      "artist": "Poco Lee, Mavo & Diamond Boy",
-      "catalog_id": "1848237391",
-      "query": "ENJOYMENT Poco Lee, Mavo & Diamond Boy",
+      "title": "Shit, Damn, M**********r",
+      "artist": "D'Angelo",
+      "catalog_id": "1440842308",
+      "query": "Shit, Damn, M**********r D'Angelo",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1848237391"
+      "apple_music_url": "https://music.apple.com/us/song/1440842308",
+      "passport_scene": "quiet-storm",
+      "passport_label": "quiet storm radio",
+      "passport_region": "US / UK"
     },
     {
-      "title": "Wa",
-      "artist": "Asake",
-      "catalog_id": "1891869435",
-      "query": "Wa Asake",
+      "title": "Juicy",
+      "artist": "Victoria Monét",
+      "catalog_id": "6791645418",
+      "query": "Juicy Victoria Monét",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6791645418"
+    },
+    {
+      "title": "Young Dumb & Broke",
+      "artist": "Khalid",
+      "catalog_id": "1200868874",
+      "query": "Young Dumb & Broke Khalid",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1200868874"
+    },
+    {
+      "title": "Didn't Cha Know",
+      "artist": "Erykah Badu",
+      "catalog_id": "1440756135",
+      "query": "Didn't Cha Know Erykah Badu",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1440756135"
+    },
+    {
+      "title": "Hear My Call",
+      "artist": "Jill Scott",
+      "catalog_id": "6806023980",
+      "query": "Hear My Call Jill Scott",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6806023980",
+      "passport_scene": "quiet-storm",
+      "passport_label": "quiet storm radio",
+      "passport_region": "US / UK"
+    },
+    {
+      "title": "The Perfect Remedy",
+      "artist": "SiR",
+      "catalog_id": "1018395920",
+      "query": "The Perfect Remedy SiR",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1018395920"
+    },
+    {
+      "title": "Facts",
+      "artist": "H.E.R.",
+      "catalog_id": "1294890780",
+      "query": "Facts H.E.R.",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1294890780"
+    },
+    {
+      "title": "Norf Side (feat. Tierra Whack)",
+      "artist": "Jill Scott",
+      "catalog_id": "1861386197",
+      "query": "Norf Side (feat. Tierra Whack) Jill Scott",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1891869435"
+      "apple_music_url": "https://music.apple.com/us/song/1861386197",
+      "passport_scene": "quiet-storm",
+      "passport_label": "quiet storm radio",
+      "passport_region": "US / UK"
     },
     {
-      "title": "Usizo (feat. Mpura, Thembii. N & Sje Konka)",
-      "artist": "Busta 929",
-      "catalog_id": "1590110081",
-      "query": "Usizo (feat. Mpura, Thembii. N & Sje Konka) Busta 929",
+      "title": "No Takebacks.",
+      "artist": "Kiana Ledé",
+      "catalog_id": "1501572807",
+      "query": "No Takebacks. Kiana Ledé",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1590110081"
+      "apple_music_url": "https://music.apple.com/us/song/1501572807"
     },
     {
-      "title": "Joy Joy",
-      "artist": "DJ Yk Mule",
-      "catalog_id": "1887488693",
-      "query": "Joy Joy DJ Yk Mule",
+      "title": "Beats 4 Da Streets (Intro)",
+      "artist": "Aaliyah",
+      "catalog_id": "1769721511",
+      "query": "Beats 4 Da Streets (Intro) Aaliyah",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1887488693"
+      "apple_music_url": "https://music.apple.com/us/song/1769721511"
     },
     {
-      "title": "Frames (Who's Gonna Know)",
-      "artist": "Wizkid",
-      "catalog_id": "1651723704",
-      "query": "Frames (Who's Gonna Know) Wizkid",
+      "title": "Skin",
+      "artist": "Sade",
+      "catalog_id": "349971720",
+      "query": "Skin Sade",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1651723704"
+      "apple_music_url": "https://music.apple.com/us/song/349971720",
+      "passport_scene": "quiet-storm",
+      "passport_label": "quiet storm radio",
+      "passport_region": "US / UK"
     },
     {
-      "title": "Ogbe Vibe",
-      "artist": "DJ CORA",
-      "catalog_id": "1756330661",
-      "query": "Ogbe Vibe DJ CORA",
+      "title": "Told You So",
+      "artist": "Miguel",
+      "catalog_id": "1305445677",
+      "query": "Told You So Miguel",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1305445677"
+    },
+    {
+      "title": "Treasure In The Hills (Live From NPR’s Tiny Desk)",
+      "artist": "Leon Thomas",
+      "catalog_id": "1833066564",
+      "query": "Treasure In The Hills (Live From NPR’s Tiny Desk) Leon Thomas",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1833066564"
+    },
+    {
+      "title": "Devil's Pie",
+      "artist": "D'Angelo",
+      "catalog_id": "1440841728",
+      "query": "Devil's Pie D'Angelo",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1756330661"
+      "apple_music_url": "https://music.apple.com/us/song/1440841728",
+      "passport_scene": "quiet-storm",
+      "passport_label": "quiet storm radio",
+      "passport_region": "US / UK"
+    },
+    {
+      "title": "MACHIKO",
+      "artist": "Joyce Wrice",
+      "catalog_id": "6804892828",
+      "query": "MACHIKO Joyce Wrice",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6804892828"
+    },
+    {
+      "title": "Whenever Wherever Whatever",
+      "artist": "Maxwell",
+      "catalog_id": "162887829",
+      "query": "Whenever Wherever Whatever Maxwell",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/162887829"
+    },
+    {
+      "title": "No Way",
+      "artist": "Syd",
+      "catalog_id": "1614393962",
+      "query": "No Way Syd",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1614393962"
+    },
+    {
+      "title": "Jumbotron Shit Poppin",
+      "artist": "Drake",
+      "catalog_id": "1652999570",
+      "query": "Jumbotron Shit Poppin Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1652999570"
+    },
+    {
+      "title": "Makeyouhappy",
+      "artist": "Musiq Soulchild",
+      "catalog_id": "303289660",
+      "query": "Makeyouhappy Musiq Soulchild",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/303289660",
+      "passport_scene": "quiet-storm",
+      "passport_label": "quiet storm radio",
+      "passport_region": "US / UK"
+    },
+    {
+      "title": "African Love Story (From Children of Blood and Bone)",
+      "artist": "Tems & Children of Blood and Bone (Original Motion Picture Soundtrack)",
+      "catalog_id": "6835658298",
+      "query": "African Love Story (From Children of Blood and Bone) Tems & Children of Blood and Bone (Original Motion Picture Soundtrack)",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6835658298"
+    },
+    {
+      "title": "iRRidescent",
+      "artist": "Smino",
+      "catalog_id": "6836766590",
+      "query": "iRRidescent Smino",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6836766590"
+    },
+    {
+      "title": "Blame U",
+      "artist": "Odeal",
+      "catalog_id": "1777741395",
+      "query": "Blame U Odeal",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1777741395"
+    },
+    {
+      "title": "Emotionless",
+      "artist": "Drake",
+      "catalog_id": "1418213268",
+      "query": "Emotionless Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1418213268"
+    },
+    {
+      "title": "Cuffin SZN",
+      "artist": "6LACK",
+      "catalog_id": "6836598669",
+      "query": "Cuffin SZN 6LACK",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6836598669"
+    },
+    {
+      "title": "Like a Tattoo",
+      "artist": "Sade",
+      "catalog_id": "158796590",
+      "query": "Like a Tattoo Sade",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/158796590"
+    },
+    {
+      "title": "Lady Lady",
+      "artist": "Olivia Dean",
+      "catalog_id": "1817609407",
+      "query": "Lady Lady Olivia Dean",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1817609407"
+    },
+    {
+      "title": "like it was. [bonus track]",
+      "artist": "Brent Faiyaz",
+      "catalog_id": "6797579877",
+      "query": "like it was. [bonus track] Brent Faiyaz",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6797579877"
+    },
+    {
+      "title": "Look What You've Done",
+      "artist": "Drake",
+      "catalog_id": "1440642999",
+      "query": "Look What You've Done Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1440642999"
+    },
+    {
+      "title": "Nights In The Sun",
+      "artist": "Odeal & Wizkid",
+      "catalog_id": "1852308611",
+      "query": "Nights In The Sun Odeal & Wizkid",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1852308611"
+    },
+    {
+      "title": "Crack Rock",
+      "artist": "Frank Ocean",
+      "catalog_id": "1440766579",
+      "query": "Crack Rock Frank Ocean",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1440766579"
+    },
+    {
+      "title": "Burning",
+      "artist": "Tems",
+      "catalog_id": "1750361980",
+      "query": "Burning Tems",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1750361980"
+    },
+    {
+      "title": "ROLLING STONE",
+      "artist": "Brent Faiyaz",
+      "catalog_id": "1629943104",
+      "query": "ROLLING STONE Brent Faiyaz",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1629943104"
+    },
+    {
+      "title": "A Couple Minutes (A COLORS SHOW)",
+      "artist": "Olivia Dean & COLORS",
+      "catalog_id": "1862443809",
+      "query": "A Couple Minutes (A COLORS SHOW) Olivia Dean & COLORS",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1862443809"
+    },
+    {
+      "title": "WWYG (Where Would You Go)",
+      "artist": "6LACK",
+      "catalog_id": "6836082379",
+      "query": "WWYG (Where Would You Go) 6LACK",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6836082379"
+    },
+    {
+      "title": "Pink + White",
+      "artist": "Frank Ocean",
+      "catalog_id": "1146195714",
+      "query": "Pink + White Frank Ocean",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1146195714"
+    },
+    {
+      "title": "London Summers",
+      "artist": "Odeal",
+      "catalog_id": "1814004030",
+      "query": "London Summers Odeal",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1814004030"
+    },
+    {
+      "title": "Best Time",
+      "artist": "Brent Faiyaz",
+      "catalog_id": "1710673740",
+      "query": "Best Time Brent Faiyaz",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1710673740"
+    },
+    {
+      "title": "Blessed",
+      "artist": "Daniel Caesar",
+      "catalog_id": "1799080786",
+      "query": "Blessed Daniel Caesar",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1799080786"
     }
   ],
   "shortfall": 0,
   "catalog_verified": true,
   "engine_version": "5.6.3",
   "tempo_filter": "disabled_pending_reliable_source",
-  "favorites": 11,
-  "discoveries": 39,
-  "release_discoveries": 3,
-  "explicit_tracks": 4,
-  "naturally_nonexplicit_tracks": 46,
+  "favorites": 15,
+  "discoveries": 35,
+  "release_discoveries": 4,
+  "explicit_tracks": 14,
+  "naturally_nonexplicit_tracks": 36,
   "censored_tracks": 0,
-  "rotation_title": "outside with intentions nightfall",
-  "naming_mood": "outside-tonight",
-  "context_title": "afro dance evening",
+  "rotation_title": "slow motion feelings before sunrise",
+  "naming_mood": "after-hours",
+  "context_title": "smooth r&b late night",
   "passport_scenes": [
-    "piano-underground"
+    "quiet-storm"
   ],
-  "passport_count": 3,
+  "passport_count": 7,
   "passport_target": 7,
   "passport_tagged_count": 0,
   "passport_genres": []
