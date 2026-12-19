@@ -1,458 +1,453 @@
 {
   "name": "Morning Therapy",
-  "local_time": "2026-12-19T06:55:41.420077-05:00",
+  "local_time": "2026-12-19T10:21:26.057171-05:00",
   "target": 50,
-  "mix_id": "2026-12-19-0648",
-  "playlist_name": "soft start no rush morning",
-  "valid_from": "2026-12-19T06:48:00-05:00",
-  "expires_at": "2026-12-19T10:12:00-05:00",
+  "mix_id": "2026-12-19-1012",
+  "playlist_name": "morning windows down early hours",
+  "valid_from": "2026-12-19T10:12:00-05:00",
+  "expires_at": "2026-12-19T13:36:00-05:00",
   "schema_version": 3,
   "tracks": [
     {
-      "title": "Dawged Em Skit (feat. TTM Dawg)",
+      "title": "L.A.",
       "artist": "Brent Faiyaz",
-      "catalog_id": "1710673748",
-      "query": "Dawged Em Skit (feat. TTM Dawg) Brent Faiyaz",
+      "catalog_id": "1287758653",
+      "query": "L.A. Brent Faiyaz",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1710673748"
+      "apple_music_url": "https://music.apple.com/us/song/1287758653"
     },
     {
-      "title": "Gangsta",
+      "title": "You in My Face",
       "artist": "Tems",
-      "catalog_id": "1750361987",
-      "query": "Gangsta Tems",
+      "catalog_id": "1750362211",
+      "query": "You in My Face Tems",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1750361987"
+      "apple_music_url": "https://music.apple.com/us/song/1750362211"
     },
     {
-      "title": "Provider",
-      "artist": "Frank Ocean",
-      "catalog_id": "1276055314",
-      "query": "Provider Frank Ocean",
+      "title": "Before I Take a While",
+      "artist": "Elmiene",
+      "catalog_id": "1674186998",
+      "query": "Before I Take a While Elmiene",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1276055314"
+      "apple_music_url": "https://music.apple.com/us/song/1674186998"
     },
     {
-      "title": "Gaslight 101 (Ocapella)",
+      "title": "One in a Million",
       "artist": "Odeal",
-      "catalog_id": "1736757290",
-      "query": "Gaslight 101 (Ocapella) Odeal",
+      "catalog_id": "1764608641",
+      "query": "One in a Million Odeal",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1736757290"
+      "apple_music_url": "https://music.apple.com/us/song/1764608641"
     },
     {
-      "title": "Light By The Window (feat. Raphael Saadiq)",
-      "artist": "Elmiene",
-      "catalog_id": "1860405769",
-      "query": "Light By The Window (feat. Raphael Saadiq) Elmiene",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1860405769"
-    },
-    {
-      "title": "LOOSE CHANGE",
-      "artist": "Brent Faiyaz",
-      "catalog_id": "1629943096",
-      "query": "LOOSE CHANGE Brent Faiyaz",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1629943096"
-    },
-    {
-      "title": "Sunday (feat. Priddy Ugly & J-Tek)",
-      "artist": "lordkez",
-      "catalog_id": "1527059489",
-      "query": "Sunday (feat. Priddy Ugly & J-Tek) lordkez",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1527059489",
-      "passport_scene": "mzansi-soul",
-      "passport_label": "southern velvet",
-      "passport_region": "South Africa"
-    },
-    {
-      "title": "Pink Matter (feat. André 3000)",
+      "title": "Solo",
       "artist": "Frank Ocean",
-      "catalog_id": "1440766949",
-      "query": "Pink Matter (feat. André 3000) Frank Ocean",
+      "catalog_id": "1146195716",
+      "query": "Solo Frank Ocean",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440766949"
+      "apple_music_url": "https://music.apple.com/us/song/1146195716"
     },
     {
-      "title": "What You Need - A COLORS SHOW",
-      "artist": "Tems & COLORS",
-      "catalog_id": "1870990925",
-      "query": "What You Need - A COLORS SHOW Tems & COLORS",
+      "title": "GHETTO GATSBY (feat. Alicia Keys)",
+      "artist": "Brent Faiyaz",
+      "catalog_id": "1629943102",
+      "query": "GHETTO GATSBY (feat. Alicia Keys) Brent Faiyaz",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1629943102"
+    },
+    {
+      "title": "Look to the Rainbow",
+      "artist": "Astrud Gilberto",
+      "catalog_id": "1445094350",
+      "query": "Look to the Rainbow Astrud Gilberto",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1870990925"
+      "apple_music_url": "https://music.apple.com/us/song/1445094350",
+      "passport_scene": "morning-bossa",
+      "passport_label": "sunlight and samba",
+      "passport_region": "Brazil / Global"
     },
     {
-      "title": "Reason",
-      "artist": "Cleo Sol",
-      "catalog_id": "1708971922",
-      "query": "Reason Cleo Sol",
+      "title": "Don’t Say Maybe",
+      "artist": "Elmiene",
+      "catalog_id": "1860405764",
+      "query": "Don’t Say Maybe Elmiene",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1708971922"
+      "apple_music_url": "https://music.apple.com/us/song/1860405764"
     },
     {
-      "title": "Nights In The Sun",
-      "artist": "Odeal & Wizkid",
-      "catalog_id": "1852308611",
-      "query": "Nights In The Sun Odeal & Wizkid",
+      "title": "Peace",
+      "artist": "Mannywellz & Tems",
+      "catalog_id": "1853839682",
+      "query": "Peace Mannywellz & Tems",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1852308611"
+      "apple_music_url": "https://music.apple.com/us/song/1853839682"
     },
     {
-      "title": "In Another Time",
+      "title": "Blame U",
+      "artist": "Odeal",
+      "catalog_id": "1777741395",
+      "query": "Blame U Odeal",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1777741395"
+    },
+    {
+      "title": "Love Is Stronger Than Pride",
       "artist": "Sade",
-      "catalog_id": "349971719",
-      "query": "In Another Time Sade",
+      "catalog_id": "604770777",
+      "query": "Love Is Stronger Than Pride Sade",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/349971719"
+      "apple_music_url": "https://music.apple.com/us/song/604770777"
     },
     {
-      "title": "The Blews",
-      "artist": "lordkez",
-      "catalog_id": "1583759798",
-      "query": "The Blews lordkez",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1583759798",
-      "passport_scene": "mzansi-soul",
-      "passport_label": "southern velvet",
-      "passport_region": "South Africa"
-    },
-    {
-      "title": "get me started (feat. Syd)",
-      "artist": "Kehlani",
-      "catalog_id": "1615644594",
-      "query": "get me started (feat. Syd) Kehlani",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1615644594"
-    },
-    {
-      "title": "Playground",
-      "artist": "Steve Lacy",
-      "catalog_id": "1464025020",
-      "query": "Playground Steve Lacy",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1464025020"
-    },
-    {
-      "title": "Repair",
-      "artist": "Snoh Aalegra",
-      "catalog_id": "6819862105",
-      "query": "Repair Snoh Aalegra",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6819862105"
-    },
-    {
-      "title": "Bounce",
-      "artist": "Masego & Medasin",
-      "catalog_id": "1099376354",
-      "query": "Bounce Masego & Medasin",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1099376354"
-    },
-    {
-      "title": "Extra Special (feat. Ant Clemons)",
-      "artist": "Wale",
-      "catalog_id": "1591309468",
-      "query": "Extra Special (feat. Ant Clemons) Wale",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1591309468"
-    },
-    {
-      "title": "Too Late",
-      "artist": "SZA",
-      "catalog_id": "1657869535",
-      "query": "Too Late SZA",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1657869535"
-    },
-    {
-      "title": "Valelise",
-      "artist": "Sjava",
-      "catalog_id": "1580628862",
-      "query": "Valelise Sjava",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1580628862",
-      "passport_scene": "mzansi-soul",
-      "passport_label": "southern velvet",
-      "passport_region": "South Africa"
-    },
-    {
-      "title": "Rain On Me (Intro)",
-      "artist": "Bryson Tiller",
-      "catalog_id": "1233821037",
-      "query": "Rain On Me (Intro) Bryson Tiller",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1233821037"
-    },
-    {
-      "title": "Cross My Mind",
-      "artist": "Jill Scott",
-      "catalog_id": "1416168562",
-      "query": "Cross My Mind Jill Scott",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1416168562"
-    },
-    {
-      "title": "Heaven",
-      "artist": "Khalid",
-      "catalog_id": "1455151664",
-      "query": "Heaven Khalid",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1455151664"
-    },
-    {
-      "title": "Read Between The Lines",
-      "artist": "Aaliyah",
-      "catalog_id": "1816084548",
-      "query": "Read Between The Lines Aaliyah",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1816084548"
-    },
-    {
-      "title": "BRB (Acoustic)",
-      "artist": "Mahalia",
-      "catalog_id": "1518025952",
-      "query": "BRB (Acoustic) Mahalia",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1518025952"
-    },
-    {
-      "title": "Calamities (feat. Zadok)",
-      "artist": "Langa Mavuso",
-      "catalog_id": "1529439228",
-      "query": "Calamities (feat. Zadok) Langa Mavuso",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1529439228",
-      "passport_scene": "mzansi-soul",
-      "passport_label": "southern velvet",
-      "passport_region": "South Africa"
-    },
-    {
-      "title": "Good Bye",
-      "artist": "Victoria Monét",
-      "catalog_id": "1689676744",
-      "query": "Good Bye Victoria Monét",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1689676744"
-    },
-    {
-      "title": "The Suite Theme (Remastered 2021)",
-      "artist": "Maxwell",
-      "catalog_id": "308873929",
-      "query": "The Suite Theme (Remastered 2021) Maxwell",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/308873929"
-    },
-    {
-      "title": "Falling In Love (feat. Joyce Wrice)",
-      "artist": "Lucky Daye",
-      "catalog_id": "1552788971",
-      "query": "Falling In Love (feat. Joyce Wrice) Lucky Daye",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1552788971"
-    },
-    {
-      "title": "So I Lie",
-      "artist": "Miguel",
-      "catalog_id": "1561005698",
-      "query": "So I Lie Miguel",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1561005698"
-    },
-    {
-      "title": "The Remorse",
-      "artist": "Drake",
-      "catalog_id": "1584282131",
-      "query": "The Remorse Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1584282131"
-    },
-    {
-      "title": "Runaway",
-      "artist": "DJ GIAA",
-      "catalog_id": "1593146021",
-      "query": "Runaway DJ GIAA",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1593146021",
-      "passport_scene": "mzansi-soul",
-      "passport_label": "southern velvet",
-      "passport_region": "South Africa",
-      "passport_origin": "recording-tag",
-      "genre_tag": "afro soul",
-      "genre_recording_id": "e8c3bcec-2c71-4b54-90ff-757f6fa33a92"
-    },
-    {
-      "title": "Rocket Science",
-      "artist": "Joyce Wrice, Kay Franklin",
-      "catalog_id": "1175084949",
-      "query": "Rocket Science Joyce Wrice, Kay Franklin",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1175084949"
-    },
-    {
-      "title": "Gone",
-      "artist": "SiR",
-      "catalog_id": "1320099106",
-      "query": "Gone SiR",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1320099106"
-    },
-    {
-      "title": "Heaven Must Be Like This",
-      "artist": "D'Angelo",
-      "catalog_id": "1442844493",
-      "query": "Heaven Must Be Like This D'Angelo",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1442844493"
-    },
-    {
-      "title": "Weston Road Flows",
-      "artist": "Drake",
-      "catalog_id": "1440841375",
-      "query": "Weston Road Flows Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440841375"
-    },
-    {
-      "title": "I DO",
-      "artist": "Leon Thomas",
-      "catalog_id": "1765022218",
-      "query": "I DO Leon Thomas",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1765022218"
-    },
-    {
-      "title": "Godspel",
-      "artist": "Langa Mavuso",
-      "catalog_id": "1840341627",
-      "query": "Godspel Langa Mavuso",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1840341627",
-      "passport_scene": "mzansi-soul",
-      "passport_label": "southern velvet",
-      "passport_region": "South Africa"
-    },
-    {
-      "title": "Man I Need",
-      "artist": "Olivia Dean",
-      "catalog_id": "1817609509",
-      "query": "Man I Need Olivia Dean",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1817609509"
-    },
-    {
-      "title": "Invested",
-      "artist": "6LACK",
-      "catalog_id": "6836598664",
-      "query": "Invested 6LACK",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6836598664"
-    },
-    {
-      "title": "Hurt Me So Good",
-      "artist": "Jazmine Sullivan",
-      "catalog_id": "1609166759",
-      "query": "Hurt Me So Good Jazmine Sullivan",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1609166759"
-    },
-    {
-      "title": "BMHWDY",
-      "artist": "Syd",
-      "catalog_id": "1614394148",
-      "query": "BMHWDY Syd",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1614394148"
-    },
-    {
-      "title": "In & Out",
-      "artist": "Ravyn Lenae",
-      "catalog_id": "6771922626",
-      "query": "In & Out Ravyn Lenae",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6771922626"
-    },
-    {
-      "title": "A Couple Minutes (A COLORS SHOW)",
-      "artist": "Olivia Dean & COLORS",
-      "catalog_id": "1862443809",
-      "query": "A Couple Minutes (A COLORS SHOW) Olivia Dean & COLORS",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1862443809"
-    },
-    {
-      "title": "New Bestie",
-      "artist": "Drake",
-      "catalog_id": "6769557062",
-      "query": "New Bestie Drake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6769557062"
-    },
-    {
-      "title": "Raindrops",
-      "artist": "Elaine",
-      "catalog_id": "1439055634",
-      "query": "Raindrops Elaine",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1439055634",
-      "passport_scene": "mzansi-soul",
-      "passport_label": "southern velvet",
-      "passport_region": "South Africa"
-    },
-    {
-      "title": "Dull Jewellery",
-      "artist": "Elmiene",
-      "catalog_id": "1832776984",
-      "query": "Dull Jewellery Elmiene",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1832776984"
-    },
-    {
-      "title": "like it was. [bonus track]",
+      "title": "Been Away",
       "artist": "Brent Faiyaz",
-      "catalog_id": "6797579877",
-      "query": "like it was. [bonus track] Brent Faiyaz",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6797579877"
+      "catalog_id": "1488014197",
+      "query": "Been Away Brent Faiyaz",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1488014197"
     },
     {
-      "title": "Coming Home (feat. Jorja Smith)",
-      "artist": "Odeal & Jorja Smith",
-      "catalog_id": "6792506853",
-      "query": "Coming Home (feat. Jorja Smith) Odeal & Jorja Smith",
+      "title": "It's Time to Sing",
+      "artist": "Marcos Valle",
+      "catalog_id": "1434913443",
+      "query": "It's Time to Sing Marcos Valle",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6792506853"
+      "apple_music_url": "https://music.apple.com/us/song/1434913443",
+      "passport_scene": "morning-bossa",
+      "passport_label": "sunlight and samba",
+      "passport_region": "Brazil / Global"
     },
     {
-      "title": "Pink + White",
-      "artist": "Frank Ocean",
-      "catalog_id": "1146195714",
-      "query": "Pink + White Frank Ocean",
+      "title": "No Man",
+      "artist": "Olivia Dean",
+      "catalog_id": "1676252830",
+      "query": "No Man Olivia Dean",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1146195714"
+      "apple_music_url": "https://music.apple.com/us/song/1676252830"
+    },
+    {
+      "title": "Best Part (feat. H.E.R.)",
+      "artist": "Daniel Caesar",
+      "catalog_id": "1799080776",
+      "query": "Best Part (feat. H.E.R.) Daniel Caesar",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1799080776"
+    },
+    {
+      "title": "WWYG (Where Would You Go)",
+      "artist": "6LACK",
+      "catalog_id": "6836082379",
+      "query": "WWYG (Where Would You Go) 6LACK",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6836082379"
+    },
+    {
+      "title": "Sax Fifth Avenue",
+      "artist": "Masego",
+      "catalog_id": "1674970702",
+      "query": "Sax Fifth Avenue Masego",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1674970702"
+    },
+    {
+      "title": "nothing",
+      "artist": "Steve Lacy",
+      "catalog_id": "6773775304",
+      "query": "nothing Steve Lacy",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6773775304"
+    },
+    {
+      "title": "Love Language",
+      "artist": "Kehlani",
+      "catalog_id": "1452002231",
+      "query": "Love Language Kehlani",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1452002231"
+    },
+    {
+      "title": "Vivo Sónhando",
+      "artist": "João Gilberto, Antônio Carlos Jobim & Stan Getz",
+      "catalog_id": "1422656595",
+      "query": "Vivo Sónhando João Gilberto, Antônio Carlos Jobim & Stan Getz",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1422656595",
+      "passport_scene": "morning-bossa",
+      "passport_label": "sunlight and samba",
+      "passport_region": "Brazil / Global"
+    },
+    {
+      "title": "Love Like That",
+      "artist": "Snoh Aalegra",
+      "catalog_id": "1473027323",
+      "query": "Love Like That Snoh Aalegra",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1473027323"
+    },
+    {
+      "title": "Lost & Found",
+      "artist": "Jorja Smith",
+      "catalog_id": "1373567756",
+      "query": "Lost & Found Jorja Smith",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1373567756"
+    },
+    {
+      "title": "Hate On Me",
+      "artist": "Jill Scott",
+      "catalog_id": "264572795",
+      "query": "Hate On Me Jill Scott",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/264572795"
+    },
+    {
+      "title": "10 Seconds",
+      "artist": "Jazmine Sullivan",
+      "catalog_id": "395108622",
+      "query": "10 Seconds Jazmine Sullivan",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/395108622"
+    },
+    {
+      "title": "Shattered Ring",
+      "artist": "SZA",
+      "catalog_id": "852345984",
+      "query": "Shattered Ring SZA",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/852345984"
+    },
+    {
+      "title": "Rosa Morena (LP Version)",
+      "artist": "João Gilberto",
+      "catalog_id": "83144716",
+      "query": "Rosa Morena (LP Version) João Gilberto",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/83144716",
+      "passport_scene": "morning-bossa",
+      "passport_label": "sunlight and samba",
+      "passport_region": "Brazil / Global"
+    },
+    {
+      "title": "Finally Over It",
+      "artist": "Summer Walker",
+      "catalog_id": "1845569636",
+      "query": "Finally Over It Summer Walker",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1845569636"
+    },
+    {
+      "title": "Temporary Nite (2021 Remaster)",
+      "artist": "Maxwell",
+      "catalog_id": "388149956",
+      "query": "Temporary Nite (2021 Remaster) Maxwell",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/388149956"
+    },
+    {
+      "title": "Could've Been (Remix) [feat. Tone Stith]",
+      "artist": "H.E.R.",
+      "catalog_id": "1450673232",
+      "query": "Could've Been (Remix) [feat. Tone Stith] H.E.R.",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1450673232"
+    },
+    {
+      "title": "Never No More",
+      "artist": "Aaliyah",
+      "catalog_id": "1816084531",
+      "query": "Never No More Aaliyah",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1816084531"
+    },
+    {
+      "title": "Cruisin' (Dallas Austin Remix)",
+      "artist": "D'Angelo",
+      "catalog_id": "1444221626",
+      "query": "Cruisin' (Dallas Austin Remix) D'Angelo",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1444221626"
+    },
+    {
+      "title": "And Roses and Roses",
+      "artist": "Astrud Gilberto",
+      "catalog_id": "1469584223",
+      "query": "And Roses and Roses Astrud Gilberto",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1469584223",
+      "passport_scene": "morning-bossa",
+      "passport_label": "sunlight and samba",
+      "passport_region": "Brazil / Global"
+    },
+    {
+      "title": "Woo",
+      "artist": "Erykah Badu",
+      "catalog_id": "1422627290",
+      "query": "Woo Erykah Badu",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1422627290"
+    },
+    {
+      "title": "Chocolate. (feat. Ari Lennox) [Remix]",
+      "artist": "Kiana Ledé",
+      "catalog_id": "1536814758",
+      "query": "Chocolate. (feat. Ari Lennox) [Remix] Kiana Ledé",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1536814758"
+    },
+    {
+      "title": "The Ride",
+      "artist": "Drake",
+      "catalog_id": "1440643128",
+      "query": "The Ride Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1440643128"
+    },
+    {
+      "title": "Don't Pretend (feat. SAFE)",
+      "artist": "Khalid",
+      "catalog_id": "1455151653",
+      "query": "Don't Pretend (feat. SAFE) Khalid",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1455151653"
+    },
+    {
+      "title": "Skin Tight (feat. Steve Lacy)",
+      "artist": "Ravyn Lenae",
+      "catalog_id": "1606793894",
+      "query": "Skin Tight (feat. Steve Lacy) Ravyn Lenae",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1606793894"
+    },
+    {
+      "title": "Bim Bom (feat. Daniel Jobim)",
+      "artist": "Bebel Gilberto",
+      "catalog_id": "1443460104",
+      "query": "Bim Bom (feat. Daniel Jobim) Bebel Gilberto",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1443460104",
+      "passport_scene": "morning-bossa",
+      "passport_label": "sunlight and samba",
+      "passport_region": "Brazil / Global"
+    },
+    {
+      "title": "Dark Side Of The Moon (Interlude)",
+      "artist": "Victoria Monét",
+      "catalog_id": "6791645420",
+      "query": "Dark Side Of The Moon (Interlude) Victoria Monét",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6791645420"
+    },
+    {
+      "title": "Circadian Rhythm",
+      "artist": "Drake",
+      "catalog_id": "1765800235",
+      "query": "Circadian Rhythm Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1765800235"
+    },
+    {
+      "title": "Por Causa de Você",
+      "artist": "Nara Leão",
+      "catalog_id": "1442928086",
+      "query": "Por Causa de Você Nara Leão",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1442928086",
+      "passport_scene": "morning-bossa",
+      "passport_label": "sunlight and samba",
+      "passport_region": "Brazil / Global"
+    },
+    {
+      "title": "Dangerously Easy (Live At Eventim Apollo)",
+      "artist": "Olivia Dean",
+      "catalog_id": "1781008607",
+      "query": "Dangerously Easy (Live At Eventim Apollo) Olivia Dean",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1781008607"
+    },
+    {
+      "title": "iRRidescent",
+      "artist": "Smino",
+      "catalog_id": "6836766590",
+      "query": "iRRidescent Smino",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6836766590"
+    },
+    {
+      "title": "Do Right By Me",
+      "artist": "6LACK & Trouble",
+      "catalog_id": "6836598671",
+      "query": "Do Right By Me 6LACK & Trouble",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6836598671"
+    },
+    {
+      "title": "Fade Away",
+      "artist": "Lucky Daye",
+      "catalog_id": "1515358274",
+      "query": "Fade Away Lucky Daye",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1515358274"
+    },
+    {
+      "title": "Consistency",
+      "artist": "Mahalia",
+      "catalog_id": "1467376908",
+      "query": "Consistency Mahalia",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1467376908"
+    },
+    {
+      "title": "A Couple Minutes",
+      "artist": "Olivia Dean",
+      "catalog_id": "1817609514",
+      "query": "A Couple Minutes Olivia Dean",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1817609514"
+    },
+    {
+      "title": "DIE TRYING",
+      "artist": "PARTYNEXTDOOR, Drake & Yebba",
+      "catalog_id": "6814096109",
+      "query": "DIE TRYING PARTYNEXTDOOR, Drake & Yebba",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6814096109"
+    },
+    {
+      "title": "Sweetness (feat. Leon Thomas)",
+      "artist": "Elmiene",
+      "catalog_id": "1743403058",
+      "query": "Sweetness (feat. Leon Thomas) Elmiene",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1743403058"
+    },
+    {
+      "title": "London Summers",
+      "artist": "Odeal",
+      "catalog_id": "1814004030",
+      "query": "London Summers Odeal",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1814004030"
     }
   ],
   "shortfall": 0,
   "catalog_verified": true,
   "engine_version": "5.6.3",
   "tempo_filter": "disabled_pending_reliable_source",
-  "favorites": 9,
-  "discoveries": 41,
-  "release_discoveries": 1,
-  "explicit_tracks": 10,
-  "naturally_nonexplicit_tracks": 40,
+  "favorites": 6,
+  "discoveries": 44,
+  "release_discoveries": 3,
+  "explicit_tracks": 11,
+  "naturally_nonexplicit_tracks": 39,
   "censored_tracks": 0,
-  "rotation_title": "soft start no rush morning",
+  "rotation_title": "morning windows down early hours",
   "naming_mood": "after-hours",
   "context_title": "smooth r&b morning",
   "passport_scenes": [
-    "mzansi-soul"
+    "morning-bossa"
   ],
   "passport_count": 7,
   "passport_target": 7,
-  "passport_tagged_count": 1,
-  "passport_genres": [
-    "afro soul"
-  ]
+  "passport_tagged_count": 0,
+  "passport_genres": []
 }
