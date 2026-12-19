@@ -1,203 +1,393 @@
 {
   "name": "Midday Motion",
-  "local_time": "2026-12-19T13:46:28.178532-05:00",
+  "local_time": "2026-12-19T17:06:29.616358-05:00",
   "target": 50,
-  "mix_id": "2026-12-19-1336",
-  "playlist_name": "from the trenches midday",
-  "valid_from": "2026-12-19T13:36:00-05:00",
-  "expires_at": "2026-12-19T17:00:00-05:00",
+  "mix_id": "2026-12-19-1700",
+  "playlist_name": "pressure makes diamonds sunlit hours",
+  "valid_from": "2026-12-19T17:00:00-05:00",
+  "expires_at": "2026-12-19T20:24:00-05:00",
   "schema_version": 3,
   "tracks": [
     {
-      "title": "Conspiracy V2",
-      "artist": "YTB Fatt & Lil Durk",
-      "catalog_id": "1788409474",
-      "query": "Conspiracy V2 YTB Fatt & Lil Durk",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1788409474"
-    },
-    {
-      "title": "STILL WAITING.",
-      "artist": "YFN Lucci & Young Thug",
-      "catalog_id": "1840502536",
-      "query": "STILL WAITING. YFN Lucci & Young Thug",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1840502536"
-    },
-    {
-      "title": "Swerve",
-      "artist": "Rob49 & G Herbo",
-      "catalog_id": "1814504213",
-      "query": "Swerve Rob49 & G Herbo",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1814504213"
-    },
-    {
-      "title": "Booga",
-      "artist": "Central Cee",
-      "catalog_id": "1856040638",
-      "query": "Booga Central Cee",
+      "title": "NEW LIFE (feat. Ye)",
+      "artist": "Don Toliver",
+      "catalog_id": "6842594056",
+      "query": "NEW LIFE (feat. Ye) Don Toliver",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1856040638"
+      "apple_music_url": "https://music.apple.com/us/song/6842594056"
     },
     {
-      "title": "Givin' Up (Not The One)",
-      "artist": "Don Toliver, 21 Savage & 2 Chainz",
-      "catalog_id": "1690685989",
-      "query": "Givin' Up (Not The One) Don Toliver, 21 Savage & 2 Chainz",
+      "title": "Who Want Smoke",
+      "artist": "Screwly G",
+      "catalog_id": "1853184942",
+      "query": "Who Want Smoke Screwly G",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1853184942"
+    },
+    {
+      "title": "Right",
+      "artist": "Rylo Rodriguez",
+      "catalog_id": "1694584969",
+      "query": "Right Rylo Rodriguez",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1694584969"
+    },
+    {
+      "title": "Go Yeezy",
+      "artist": "Babyfxce E",
+      "catalog_id": "1803489335",
+      "query": "Go Yeezy Babyfxce E",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1803489335"
+    },
+    {
+      "title": "Ion Apologize",
+      "artist": "YTB Fatt",
+      "catalog_id": "1711572026",
+      "query": "Ion Apologize YTB Fatt",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1711572026"
+    },
+    {
+      "title": "Broadway Girls (feat. Morgan Wallen)",
+      "artist": "Lil Durk",
+      "catalog_id": "1631420320",
+      "query": "Broadway Girls (feat. Morgan Wallen) Lil Durk",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1690685989"
+      "apple_music_url": "https://music.apple.com/us/song/1631420320"
     },
     {
-      "title": "100M's",
+      "title": "Rockstar (feat. NAV)",
+      "artist": "Lil Keed",
+      "catalog_id": "1467419940",
+      "query": "Rockstar (feat. NAV) Lil Keed",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1467419940",
+      "passport_scene": "atlanta-trap",
+      "passport_label": "atlanta pressure",
+      "passport_region": "US South"
+    },
+    {
+      "title": "85 Cutlass",
+      "artist": "Rylo Rodriguez",
+      "catalog_id": "1762908659",
+      "query": "85 Cutlass Rylo Rodriguez",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1762908659"
+    },
+    {
+      "title": "Homicide (feat. Rylo Rodriguez)",
+      "artist": "NoCap",
+      "catalog_id": "1414668224",
+      "query": "Homicide (feat. Rylo Rodriguez) NoCap",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1414668224"
+    },
+    {
+      "title": "Let's Get It",
+      "artist": "YTB Fatt",
+      "catalog_id": "1756680180",
+      "query": "Let's Get It YTB Fatt",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1756680180"
+    },
+    {
+      "title": "Lose A Loser",
+      "artist": "Real Boston Richey",
+      "catalog_id": "6790866235",
+      "query": "Lose A Loser Real Boston Richey",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6790866235"
+    },
+    {
+      "title": "Starlight",
       "artist": "Dave",
-      "catalog_id": "1239998644",
-      "query": "100M's Dave",
+      "catalog_id": "1839902050",
+      "query": "Starlight Dave",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1239998644"
+      "apple_music_url": "https://music.apple.com/us/song/1839902050"
     },
     {
-      "title": "Dope House (feat. Sino)",
-      "artist": "Icewear Vezzo",
-      "catalog_id": "668606802",
-      "query": "Dope House (feat. Sino) Icewear Vezzo",
+      "title": "Water By G",
+      "artist": "Lil Keed",
+      "catalog_id": "1446038156",
+      "query": "Water By G Lil Keed",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/668606802",
-      "passport_scene": "midwest-street",
-      "passport_label": "midwest motion",
-      "passport_region": "US Midwest"
+      "apple_music_url": "https://music.apple.com/us/song/1446038156",
+      "passport_scene": "atlanta-trap",
+      "passport_label": "atlanta pressure",
+      "passport_region": "US South"
     },
     {
-      "title": "Levels",
-      "artist": "BigXthaPlug",
-      "catalog_id": "1668396966",
-      "query": "Levels BigXthaPlug",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1668396966"
-    },
-    {
-      "title": "Big Kahuna",
-      "artist": "Knucks",
-      "catalog_id": "1195152328",
-      "query": "Big Kahuna Knucks",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1195152328"
-    },
-    {
-      "title": "A Million Off Fentanyl",
-      "artist": "RMC Mike",
-      "catalog_id": "1595221430",
-      "query": "A Million Off Fentanyl RMC Mike",
+      "title": "Fast Dudes",
+      "artist": "Babyfxce E",
+      "catalog_id": "1775560030",
+      "query": "Fast Dudes Babyfxce E",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1595221430",
-      "passport_scene": "midwest-street",
-      "passport_label": "midwest motion",
-      "passport_region": "US Midwest"
+      "apple_music_url": "https://music.apple.com/us/song/1775560030"
     },
     {
-      "title": "Put You On (feat. Blink Money)",
-      "artist": "Peezy",
-      "catalog_id": "811361453",
-      "query": "Put You On (feat. Blink Money) Peezy",
+      "title": "Biker (feat. Jdubb)",
+      "artist": "Bossman Dlow",
+      "catalog_id": "1688248729",
+      "query": "Biker (feat. Jdubb) Bossman Dlow",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/811361453"
+      "apple_music_url": "https://music.apple.com/us/song/1688248729"
     },
     {
-      "title": "Hard Work",
-      "artist": "Kevin Gates",
-      "catalog_id": "6804860906",
-      "query": "Hard Work Kevin Gates",
+      "title": "Mr. Brown",
+      "artist": "Sleepy Hallow",
+      "catalog_id": "6827331182",
+      "query": "Mr. Brown Sleepy Hallow",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6804860906"
+      "apple_music_url": "https://music.apple.com/us/song/6827331182"
     },
     {
-      "title": "Ghetto Boy",
-      "artist": "Icewear Vezzo",
-      "catalog_id": "883726050",
-      "query": "Ghetto Boy Icewear Vezzo",
+      "title": "Shutdown (Preditah Remix)",
+      "artist": "Skepta",
+      "catalog_id": "1168910565",
+      "query": "Shutdown (Preditah Remix) Skepta",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1168910565"
+    },
+    {
+      "title": "24/7",
+      "artist": "BigXthaPlug & Ink",
+      "catalog_id": "1831400131",
+      "query": "24/7 BigXthaPlug & Ink",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1831400131"
+    },
+    {
+      "title": "Destined 2 Win",
+      "artist": "Lil Tjay",
+      "catalog_id": "1559775741",
+      "query": "Destined 2 Win Lil Tjay",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1559775741"
+    },
+    {
+      "title": "Speed It Up",
+      "artist": "Gunna",
+      "catalog_id": "1452313874",
+      "query": "Speed It Up Gunna",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/883726050",
-      "passport_scene": "midwest-street",
-      "passport_label": "midwest motion",
-      "passport_region": "US Midwest"
+      "apple_music_url": "https://music.apple.com/us/song/1452313874",
+      "passport_scene": "atlanta-trap",
+      "passport_label": "atlanta pressure",
+      "passport_region": "US South"
     },
     {
-      "title": "LUNATIC INTERLUDE",
+      "title": "Reciprocity (feat. Ibeyi)",
+      "artist": "Saba & No ID",
+      "catalog_id": "1792986166",
+      "query": "Reciprocity (feat. Ibeyi) Saba & No ID",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1792986166"
+    },
+    {
+      "title": "AitcH2O Freestyle",
+      "artist": "Aitch",
+      "catalog_id": "1475630992",
+      "query": "AitcH2O Freestyle Aitch",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1475630992"
+    },
+    {
+      "title": "CHOOSE WISELY INTERMISSION",
       "artist": "Denzel Curry & Kingpin Skinny Pimp",
-      "catalog_id": "1746800750",
-      "query": "LUNATIC INTERLUDE Denzel Curry & Kingpin Skinny Pimp",
+      "catalog_id": "1746800762",
+      "query": "CHOOSE WISELY INTERMISSION Denzel Curry & Kingpin Skinny Pimp",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1746800750"
+      "apple_music_url": "https://music.apple.com/us/song/1746800762"
     },
     {
-      "title": "LOT OF ME",
-      "artist": "Lil Tecca",
-      "catalog_id": "1582497176",
-      "query": "LOT OF ME Lil Tecca",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1582497176"
-    },
-    {
-      "title": "Against Me",
-      "artist": "Lil Poppa",
-      "catalog_id": "1633308534",
-      "query": "Against Me Lil Poppa",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1633308534"
-    },
-    {
-      "title": "I'm Hungrier",
-      "artist": "Louie Ray",
-      "catalog_id": "1627369079",
-      "query": "I'm Hungrier Louie Ray",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1627369079",
-      "passport_scene": "midwest-street",
-      "passport_label": "midwest motion",
-      "passport_region": "US Midwest"
-    },
-    {
-      "title": "HEY TONY!",
-      "artist": "JID & Tony the Tiger",
-      "catalog_id": "1877236918",
-      "query": "HEY TONY! JID & Tony the Tiger",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1877236918"
-    },
-    {
-      "title": "Backstage Pass",
-      "artist": "Smino, monte booker & The Drums",
-      "catalog_id": "1527167435",
-      "query": "Backstage Pass Smino, monte booker & The Drums",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1527167435"
-    },
-    {
-      "title": "Movie Date (feat. Louie Ray & YN Jay)",
-      "artist": "RMC Mike",
-      "catalog_id": "1604292068",
-      "query": "Movie Date (feat. Louie Ray & YN Jay) RMC Mike",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1604292068",
-      "passport_scene": "midwest-street",
-      "passport_label": "midwest motion",
-      "passport_region": "US Midwest"
-    },
-    {
-      "title": "Symmetry",
-      "artist": "Saba",
-      "catalog_id": "1138653176",
-      "query": "Symmetry Saba",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1138653176"
-    },
-    {
-      "title": "Speed Dial",
+      "title": "Letter 2 My Fans",
       "artist": "Kevin Gates",
-      "catalog_id": "1715278403",
-      "query": "Speed Dial Kevin Gates",
+      "catalog_id": "1715278580",
+      "query": "Letter 2 My Fans Kevin Gates",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1715278403"
+      "apple_music_url": "https://music.apple.com/us/song/1715278580"
+    },
+    {
+      "title": "Loaded Baked Potato",
+      "artist": "Young Nudy",
+      "catalog_id": "1282013709",
+      "query": "Loaded Baked Potato Young Nudy",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1282013709",
+      "passport_scene": "atlanta-trap",
+      "passport_label": "atlanta pressure",
+      "passport_region": "US South"
+    },
+    {
+      "title": "Superman",
+      "artist": "Lil Baby & Young Thug",
+      "catalog_id": "1858158649",
+      "query": "Superman Lil Baby & Young Thug",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1858158649"
+    },
+    {
+      "title": "How You Coming",
+      "artist": "Real Boston Richey",
+      "catalog_id": "1640556229",
+      "query": "How You Coming Real Boston Richey",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1640556229"
+    },
+    {
+      "title": "Still Spinning",
+      "artist": "Screwly G",
+      "catalog_id": "1707582881",
+      "query": "Still Spinning Screwly G",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1707582881"
+    },
+    {
+      "title": "Six Paths",
+      "artist": "Dave",
+      "catalog_id": "1148158999",
+      "query": "Six Paths Dave",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1148158999"
+    },
+    {
+      "title": "Grenade",
+      "artist": "NoCap",
+      "catalog_id": "1614276334",
+      "query": "Grenade NoCap",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1614276334"
+    },
+    {
+      "title": "Cut The Block Off",
+      "artist": "Babyfxce E",
+      "catalog_id": "1860992077",
+      "query": "Cut The Block Off Babyfxce E",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1860992077"
+    },
+    {
+      "title": "Carti",
+      "artist": "Real Boston Richey",
+      "catalog_id": "1777458785",
+      "query": "Carti Real Boston Richey",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1777458785"
+    },
+    {
+      "title": "Can't B Trusted",
+      "artist": "LUCKI & Lil Baby",
+      "catalog_id": "6763173063",
+      "query": "Can't B Trusted LUCKI & Lil Baby",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6763173063"
+    },
+    {
+      "title": "Screwly This, Screwly That",
+      "artist": "Screwly G",
+      "catalog_id": "1760431307",
+      "query": "Screwly This, Screwly That Screwly G",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1760431307"
+    },
+    {
+      "title": "In to Win",
+      "artist": "Headie One",
+      "catalog_id": "1439095334",
+      "query": "In to Win Headie One",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1439095334"
+    },
+    {
+      "title": "REAL LOVE — VICTORIA GOTTI",
+      "artist": "YTB Fatt & YFN Lucci",
+      "catalog_id": "6800509562",
+      "query": "REAL LOVE — VICTORIA GOTTI YTB Fatt & YFN Lucci",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6800509562"
+    },
+    {
+      "title": "Low Top Vanz",
+      "artist": "Rylo Rodriguez",
+      "catalog_id": "6786552379",
+      "query": "Low Top Vanz Rylo Rodriguez",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6786552379"
+    },
+    {
+      "title": "back to the moon",
+      "artist": "Gunna",
+      "catalog_id": "1692838133",
+      "query": "back to the moon Gunna",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1692838133",
+      "passport_scene": "atlanta-trap",
+      "passport_label": "atlanta pressure",
+      "passport_region": "US South"
+    },
+    {
+      "title": "Therapy Session",
+      "artist": "Lil Durk & Alicia Keys",
+      "catalog_id": "1687215992",
+      "query": "Therapy Session Lil Durk & Alicia Keys",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1687215992"
+    },
+    {
+      "title": "FR",
+      "artist": "Lil Baby",
+      "catalog_id": "1648587833",
+      "query": "FR Lil Baby",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1648587833"
+    },
+    {
+      "title": "Gas Station",
+      "artist": "Young Nudy & Pi’erre Bourne",
+      "catalog_id": "1460607332",
+      "query": "Gas Station Young Nudy & Pi’erre Bourne",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1460607332",
+      "passport_scene": "atlanta-trap",
+      "passport_label": "atlanta pressure",
+      "passport_region": "US South"
+    },
+    {
+      "title": "Glory",
+      "artist": "JID",
+      "catalog_id": "1812517941",
+      "query": "Glory JID",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1812517941"
+    },
+    {
+      "title": "Detox",
+      "artist": "Polo G",
+      "catalog_id": "1702084903",
+      "query": "Detox Polo G",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1702084903"
+    },
+    {
+      "title": "Illegal",
+      "artist": "Headie One",
+      "catalog_id": "1641688642",
+      "query": "Illegal Headie One",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1641688642"
+    },
+    {
+      "title": "Jersey",
+      "artist": "Future",
+      "catalog_id": "1440843405",
+      "query": "Jersey Future",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1440843405",
+      "passport_scene": "atlanta-trap",
+      "passport_label": "atlanta pressure",
+      "passport_region": "US South"
     },
     {
       "title": "Tampering With Evidence",
@@ -216,177 +406,6 @@
       "apple_music_url": "https://music.apple.com/us/song/1441571630"
     },
     {
-      "title": "Help Me 2",
-      "artist": "Real Boston Richey",
-      "catalog_id": "1777458937",
-      "query": "Help Me 2 Real Boston Richey",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1777458937"
-    },
-    {
-      "title": "F the Opps",
-      "artist": "Screwly G",
-      "catalog_id": "1852837173",
-      "query": "F the Opps Screwly G",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1852837173"
-    },
-    {
-      "title": "Unfuckwitable",
-      "artist": "Rylo Rodriguez",
-      "catalog_id": "1694585220",
-      "query": "Unfuckwitable Rylo Rodriguez",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1694585220"
-    },
-    {
-      "title": "Fake Don",
-      "artist": "Babyfxce E",
-      "catalog_id": "6818634941",
-      "query": "Fake Don Babyfxce E",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6818634941"
-    },
-    {
-      "title": "Let’s Do It",
-      "artist": "Lil Baby, Playboi Carti & Skooly",
-      "catalog_id": "1858158546",
-      "query": "Let’s Do It Lil Baby, Playboi Carti & Skooly",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1858158546"
-    },
-    {
-      "title": "Played First",
-      "artist": "Real Boston Richey",
-      "catalog_id": "6790866231",
-      "query": "Played First Real Boston Richey",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6790866231"
-    },
-    {
-      "title": "I’m Him",
-      "artist": "Screwly G",
-      "catalog_id": "1760431539",
-      "query": "I’m Him Screwly G",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1760431539"
-    },
-    {
-      "title": "In 4",
-      "artist": "NoCap",
-      "catalog_id": "1487444563",
-      "query": "In 4 NoCap",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1487444563"
-    },
-    {
-      "title": "Too Real",
-      "artist": "Rylo Rodriguez",
-      "catalog_id": "6786552669",
-      "query": "Too Real Rylo Rodriguez",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6786552669"
-    },
-    {
-      "title": "Waterfall Flow",
-      "artist": "Lil Baby",
-      "catalog_id": "1648587334",
-      "query": "Waterfall Flow Lil Baby",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1648587334"
-    },
-    {
-      "title": "SPIN",
-      "artist": "YTB Fatt",
-      "catalog_id": "6796863775",
-      "query": "SPIN YTB Fatt",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6796863775"
-    },
-    {
-      "title": "Roundtripski",
-      "artist": "LUCKI",
-      "catalog_id": "6763173110",
-      "query": "Roundtripski LUCKI",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6763173110"
-    },
-    {
-      "title": "Palm Angels, Palms Itching",
-      "artist": "Babyface Ray",
-      "catalog_id": "1605882588",
-      "query": "Palm Angels, Palms Itching Babyface Ray",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1605882588"
-    },
-    {
-      "title": "Cash App",
-      "artist": "Louie Ray",
-      "catalog_id": "1621157445",
-      "query": "Cash App Louie Ray",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1621157445",
-      "passport_scene": "midwest-street",
-      "passport_label": "midwest motion",
-      "passport_region": "US Midwest"
-    },
-    {
-      "title": "Rotel",
-      "artist": "Babyfxce E",
-      "catalog_id": "1813017484",
-      "query": "Rotel Babyfxce E",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1813017484"
-    },
-    {
-      "title": "Told (Brian Eno Remix)",
-      "artist": "Headie One & Fred again..",
-      "catalog_id": "1506788921",
-      "query": "Told (Brian Eno Remix) Headie One & Fred again..",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1506788921"
-    },
-    {
-      "title": "I Was the One",
-      "artist": "Screwly G",
-      "catalog_id": "1857687266",
-      "query": "I Was the One Screwly G",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1857687266"
-    },
-    {
-      "title": "Krazy",
-      "artist": "Real Boston Richey",
-      "catalog_id": "1663083397",
-      "query": "Krazy Real Boston Richey",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1663083397"
-    },
-    {
-      "title": "Get Back",
-      "artist": "YTB Fatt",
-      "catalog_id": "1711582826",
-      "query": "Get Back YTB Fatt",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1711582826"
-    },
-    {
-      "title": "G.I.H.F.",
-      "artist": "Rylo Rodriguez",
-      "catalog_id": "1541734192",
-      "query": "G.I.H.F. Rylo Rodriguez",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1541734192"
-    },
-    {
-      "title": "Talk Expensive",
-      "artist": "Babyfxce E",
-      "catalog_id": "1860991797",
-      "query": "Talk Expensive Babyfxce E",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1860991797"
-    },
-    {
       "title": "Safe 2",
       "artist": "Veeze",
       "catalog_id": "1704413574",
@@ -395,28 +414,12 @@
       "apple_music_url": "https://music.apple.com/us/song/1704413574"
     },
     {
-      "title": "Leaked",
-      "artist": "Lil Baby",
-      "catalog_id": "1384782183",
-      "query": "Leaked Lil Baby",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1384782183"
-    },
-    {
       "title": "Everybody Shooters Too",
       "artist": "42 Dugg & EST Gee",
       "catalog_id": "1617332912",
       "query": "Everybody Shooters Too 42 Dugg & EST Gee",
       "explicitness": "explicit",
       "apple_music_url": "https://music.apple.com/us/song/1617332912"
-    },
-    {
-      "title": "Baby Drake",
-      "artist": "NoCap",
-      "catalog_id": "1751364743",
-      "query": "Baby Drake NoCap",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1751364743"
     },
     {
       "title": "Different Music",
@@ -431,19 +434,19 @@
   "catalog_verified": true,
   "engine_version": "5.6.3",
   "tempo_filter": "disabled_pending_reliable_source",
-  "favorites": 26,
-  "discoveries": 24,
-  "release_discoveries": 0,
-  "explicit_tracks": 35,
-  "naturally_nonexplicit_tracks": 15,
+  "favorites": 17,
+  "discoveries": 33,
+  "release_discoveries": 1,
+  "explicit_tracks": 32,
+  "naturally_nonexplicit_tracks": 18,
   "censored_tracks": 0,
-  "rotation_title": "from the trenches midday",
+  "rotation_title": "pressure makes diamonds sunlit hours",
   "naming_mood": "pressure-season",
   "context_title": "street rap afternoon",
   "passport_scenes": [
-    "midwest-street"
+    "atlanta-trap"
   ],
-  "passport_count": 6,
+  "passport_count": 7,
   "passport_target": 7,
   "passport_tagged_count": 0,
   "passport_genres": []
