@@ -1,450 +1,450 @@
 {
-  "name": "Outside Hours",
-  "local_time": "2026-12-19T20:30:53.201582-05:00",
+  "name": "Sunday Gospel",
+  "local_time": "2026-12-20T00:05:42.224614-05:00",
   "target": 50,
-  "mix_id": "2026-12-19-2024",
-  "playlist_name": "the streets are calling evening",
-  "valid_from": "2026-12-19T20:24:00-05:00",
-  "expires_at": "2026-12-20T00:00:00-05:00",
+  "mix_id": "2026-12-20-0000",
+  "playlist_name": "sunday grace over everything after dark",
+  "valid_from": "2026-12-20T00:00:00-05:00",
+  "expires_at": "2026-12-20T03:24:00-05:00",
   "schema_version": 3,
   "tracks": [
     {
-      "title": "Nothing to Loose",
-      "artist": "Kabza De Small & McKenzie",
-      "catalog_id": "6837352783",
-      "query": "Nothing to Loose Kabza De Small & McKenzie",
+      "title": "This Time (We Gone Be)",
+      "artist": "Kirk Franklin",
+      "catalog_id": "6836200016",
+      "query": "This Time (We Gone Be) Kirk Franklin",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6837352783"
+      "apple_music_url": "https://music.apple.com/us/song/6836200016"
     },
     {
-      "title": "uMongameli",
-      "artist": "Babalwa M",
-      "catalog_id": "6844235524",
-      "query": "uMongameli Babalwa M",
+      "title": "Ife",
+      "artist": "Limoblaze & LE:GEND",
+      "catalog_id": "6828593373",
+      "query": "Ife Limoblaze & LE:GEND",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6844235524"
+      "apple_music_url": "https://music.apple.com/us/song/6828593373"
     },
     {
-      "title": "Oba (Live in London)",
-      "artist": "Asake",
-      "catalog_id": "6793295629",
-      "query": "Oba (Live in London) Asake",
+      "title": "GO! GO! GO!",
+      "artist": "Forrest Frank, KB & Lecrae",
+      "catalog_id": "6830512592",
+      "query": "GO! GO! GO! Forrest Frank, KB & Lecrae",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6830512592"
+    },
+    {
+      "title": "Oluwa (feat. Sunmisola Agbebi)",
+      "artist": "Nathaniel Bassey",
+      "catalog_id": "1862497749",
+      "query": "Oluwa (feat. Sunmisola Agbebi) Nathaniel Bassey",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1862497749"
+    },
+    {
+      "title": "I Am",
+      "artist": "CeCe Winans",
+      "catalog_id": "716708890",
+      "query": "I Am CeCe Winans",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/716708890"
+    },
+    {
+      "title": "Never Gave Up (Live at The Ryman, Nashville, TN, 2020)",
+      "artist": "Tasha Cobbs Leonard",
+      "catalog_id": "1529204502",
+      "query": "Never Gave Up (Live at The Ryman, Nashville, TN, 2020) Tasha Cobbs Leonard",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1529204502"
+    },
+    {
+      "title": "Awesome Wonder",
+      "artist": "CalledOut Music",
+      "catalog_id": "1614837193",
+      "query": "Awesome Wonder CalledOut Music",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1614837193",
+      "passport_scene": "afro-gospel",
+      "passport_label": "praise across the waters",
+      "passport_region": "West Africa"
+    },
+    {
+      "title": "Bor Ekom",
+      "artist": "Mercy Chinwo",
+      "catalog_id": "1586169195",
+      "query": "Bor Ekom Mercy Chinwo",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1586169195"
+    },
+    {
+      "title": "Omemma (Live)",
+      "artist": "Chandler Moore",
+      "catalog_id": "1754265810",
+      "query": "Omemma (Live) Chandler Moore",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1754265810"
+    },
+    {
+      "title": "Na You",
+      "artist": "Dunsin Oyekan & Kim Burrell",
+      "catalog_id": "1082662060",
+      "query": "Na You Dunsin Oyekan & Kim Burrell",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6793295629"
+      "apple_music_url": "https://music.apple.com/us/song/1082662060"
     },
     {
-      "title": "Iron Man",
-      "artist": "Rema",
-      "catalog_id": "1521265052",
-      "query": "Iron Man Rema",
+      "title": "Jubilee (feat. Naomi Raine & Bryan & Katie Torwalt)",
+      "artist": "Maverick City Music",
+      "catalog_id": "1571978309",
+      "query": "Jubilee (feat. Naomi Raine & Bryan & Katie Torwalt) Maverick City Music",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1521265052"
+      "apple_music_url": "https://music.apple.com/us/song/1571978309"
     },
     {
-      "title": "Time Flies (feat. Sauti Sol)",
-      "artist": "Burna Boy",
-      "catalog_id": "1527515467",
-      "query": "Time Flies (feat. Sauti Sol) Burna Boy",
+      "title": "Morning Devotion (Live)",
+      "artist": "Tim Godfrey",
+      "catalog_id": "1670601688",
+      "query": "Morning Devotion (Live) Tim Godfrey",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1527515467"
+      "apple_music_url": "https://music.apple.com/us/song/1670601688"
     },
     {
-      "title": "Ngibolekeni (feat. Sean 1401, Leemckrazy, Blxckie & Pcee) [Mixed]",
-      "artist": "DJ Maphorisa, Xduppy & Scotts Maphuma",
-      "catalog_id": "1862222797",
-      "query": "Ngibolekeni (feat. Sean 1401, Leemckrazy, Blxckie & Pcee) [Mixed] DJ Maphorisa, Xduppy & Scotts Maphuma",
+      "title": "I Am Free",
+      "artist": "CalledOut Music",
+      "catalog_id": "1617805284",
+      "query": "I Am Free CalledOut Music",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1862222797"
+      "apple_music_url": "https://music.apple.com/us/song/1617805284",
+      "passport_scene": "afro-gospel",
+      "passport_label": "praise across the waters",
+      "passport_region": "West Africa"
     },
     {
-      "title": "On va samizé",
-      "artist": "MAGIC SYSTEM",
-      "catalog_id": "6774658697",
-      "query": "On va samizé MAGIC SYSTEM",
+      "title": "I Celebrate (feat. Assent Tweed) [Live]",
+      "artist": "Sinach",
+      "catalog_id": "1710593681",
+      "query": "I Celebrate (feat. Assent Tweed) [Live] Sinach",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1710593681"
+    },
+    {
+      "title": "L.R.F. (Move That Over) [feat. Travis Greene, Anthony Brown, & Brian Courtney Wilson]",
+      "artist": "Jonathan McReynolds",
+      "catalog_id": "1334222270",
+      "query": "L.R.F. (Move That Over) [feat. Travis Greene, Anthony Brown, & Brian Courtney Wilson] Jonathan McReynolds",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1334222270"
+    },
+    {
+      "title": "Made a Way (Live)",
+      "artist": "Travis Greene",
+      "catalog_id": "1475788919",
+      "query": "Made a Way (Live) Travis Greene",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1475788919"
+    },
+    {
+      "title": "Mmamma",
+      "artist": "Tim Godfrey & Fearless Community",
+      "catalog_id": "1851693442",
+      "query": "Mmamma Tim Godfrey & Fearless Community",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1851693442"
+    },
+    {
+      "title": "You Know My Name (Intro) [Live]",
+      "artist": "Tasha Cobbs Leonard",
+      "catalog_id": "1438803043",
+      "query": "You Know My Name (Intro) [Live] Tasha Cobbs Leonard",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1438803043"
+    },
+    {
+      "title": "Alleluia (Live)",
+      "artist": "Elevation Worship, Chandler Moore & Chris Brown",
+      "catalog_id": "1870678483",
+      "query": "Alleluia (Live) Elevation Worship, Chandler Moore & Chris Brown",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1870678483"
+    },
+    {
+      "title": "Believe Us (feat. Baron jay & Dj Ernesty)",
+      "artist": "A Mose",
+      "catalog_id": "1693389853",
+      "query": "Believe Us (feat. Baron jay & Dj Ernesty) A Mose",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1693389853",
+      "passport_scene": "afro-gospel",
+      "passport_label": "praise across the waters",
+      "passport_region": "West Africa"
+    },
+    {
+      "title": "Blessings on Blessings (Another Thing) (with Tasha Cobbs Leonard) [feat. Tasha Cobbs Leonard] [Live]",
+      "artist": "Naomi Raine",
+      "catalog_id": "1834510501",
+      "query": "Blessings on Blessings (Another Thing) (with Tasha Cobbs Leonard) [feat. Tasha Cobbs Leonard] [Live] Naomi Raine",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1834510501"
+    },
+    {
+      "title": "Church People (Reprise) [feat. Pastor Mike Todd & the Walls Group]",
+      "artist": "Jonathan McReynolds",
+      "catalog_id": "1503524885",
+      "query": "Church People (Reprise) [feat. Pastor Mike Todd & the Walls Group] Jonathan McReynolds",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1503524885"
+    },
+    {
+      "title": "Come and Get Me",
+      "artist": "Lecrae",
+      "catalog_id": "1812456836",
+      "query": "Come and Get Me Lecrae",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1812456836"
+    },
+    {
+      "title": "Everything",
+      "artist": "Hulvey",
+      "catalog_id": "1498482751",
+      "query": "Everything Hulvey",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1498482751"
+    },
+    {
+      "title": "When (feat. Kim Burrell & Lalah Hathaway)",
+      "artist": "Kirk Franklin",
+      "catalog_id": "1143346953",
+      "query": "When (feat. Kim Burrell & Lalah Hathaway) Kirk Franklin",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1143346953"
+    },
+    {
+      "title": "HEAVENLY MAN",
+      "artist": "Greatman Takit & Oba Reengy",
+      "catalog_id": "6793461676",
+      "query": "HEAVENLY MAN Greatman Takit & Oba Reengy",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6793461676",
+      "passport_scene": "afro-gospel",
+      "passport_label": "praise across the waters",
+      "passport_region": "West Africa"
+    },
+    {
+      "title": "Rejoice (Live)",
+      "artist": "Sinach",
+      "catalog_id": "1570132007",
+      "query": "Rejoice (Live) Sinach",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1570132007"
+    },
+    {
+      "title": "Maintain (feat. Chantae Cann)",
+      "artist": "Jonathan McReynolds",
+      "catalog_id": "1015477652",
+      "query": "Maintain (feat. Chantae Cann) Jonathan McReynolds",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1015477652"
+    },
+    {
+      "title": "Because He Is, I Am",
+      "artist": "Dunsin Oyekan",
+      "catalog_id": "1665883680",
+      "query": "Because He Is, I Am Dunsin Oyekan",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1665883680"
+    },
+    {
+      "title": "Nara Testimony",
+      "artist": "Tim Godfrey",
+      "catalog_id": "1475227458",
+      "query": "Nara Testimony Tim Godfrey",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1475227458"
+    },
+    {
+      "title": "This God Is Too Good (feat. Micah Stampley)",
+      "artist": "Nathaniel Bassey",
+      "catalog_id": "1875597092",
+      "query": "This God Is Too Good (feat. Micah Stampley) Nathaniel Bassey",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1875597092"
+    },
+    {
+      "title": "Kkia Outro",
+      "artist": "A Mose",
+      "catalog_id": "1539798338",
+      "query": "Kkia Outro A Mose",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1539798338",
+      "passport_scene": "afro-gospel",
+      "passport_label": "praise across the waters",
+      "passport_region": "West Africa"
+    },
+    {
+      "title": "Used By You",
+      "artist": "Hulvey",
+      "catalog_id": "1689063822",
+      "query": "Used By You Hulvey",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1689063822"
+    },
+    {
+      "title": "Hosanna (Live at Lakewood Church, Houston, TX - June 16, 2000)",
+      "artist": "Kirk Franklin",
+      "catalog_id": "1694526617",
+      "query": "Hosanna (Live at Lakewood Church, Houston, TX - June 16, 2000) Kirk Franklin",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1694526617"
+    },
+    {
+      "title": "Gracefully Broken",
+      "artist": "Tasha Cobbs Leonard",
+      "catalog_id": "1440881566",
+      "query": "Gracefully Broken Tasha Cobbs Leonard",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1440881566"
+    },
+    {
+      "title": "Confidence",
+      "artist": "Mercy Chinwo",
+      "catalog_id": "1673668931",
+      "query": "Confidence Mercy Chinwo",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1673668931"
+    },
+    {
+      "title": "Away",
+      "artist": "Limoblaze",
+      "catalog_id": "1572657553",
+      "query": "Away Limoblaze",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1572657553"
+    },
+    {
+      "title": "Amen Amen (feat. Grace Nelson)",
+      "artist": "Greatman Takit",
+      "catalog_id": "1720463556",
+      "query": "Amen Amen (feat. Grace Nelson) Greatman Takit",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1720463556",
+      "passport_scene": "afro-gospel",
+      "passport_label": "praise across the waters",
+      "passport_region": "West Africa"
+    },
+    {
+      "title": "Never Lost (Live)",
+      "artist": "CeCe Winans",
+      "catalog_id": "1550189728",
+      "query": "Never Lost (Live) CeCe Winans",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1550189728"
+    },
+    {
+      "title": "End in Praise",
+      "artist": "Sinach",
+      "catalog_id": "1539275750",
+      "query": "End in Praise Sinach",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6774658697",
-      "passport_scene": "francophone-afro",
-      "passport_label": "rhythm without borders",
-      "passport_region": "West Africa / France"
+      "apple_music_url": "https://music.apple.com/us/song/1539275750"
     },
     {
-      "title": "Up",
-      "artist": "Sarz & Victony",
-      "catalog_id": "1840487447",
-      "query": "Up Sarz & Victony",
+      "title": "In The Room (feat. Annatoria) [Afro Beat Version]",
+      "artist": "Maverick City Music",
+      "catalog_id": "1745203118",
+      "query": "In The Room (feat. Annatoria) [Afro Beat Version] Maverick City Music",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1840487447"
+      "apple_music_url": "https://music.apple.com/us/song/1745203118"
     },
     {
-      "title": "Aaree Ika",
-      "artist": "DJ CORA",
-      "catalog_id": "1849475857",
-      "query": "Aaree Ika DJ CORA",
+      "title": "Absolutely Nothing",
+      "artist": "Dunsin Oyekan",
+      "catalog_id": "1485499504",
+      "query": "Absolutely Nothing Dunsin Oyekan",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1849475857"
+      "apple_music_url": "https://music.apple.com/us/song/1485499504"
     },
     {
-      "title": "Amorawa (feat. Burna Boy)",
-      "artist": "Wande Coal",
-      "catalog_id": "1716999388",
-      "query": "Amorawa (feat. Burna Boy) Wande Coal",
+      "title": "On Time",
+      "artist": "Lecrae & Miles Minnick",
+      "catalog_id": "1810780732",
+      "query": "On Time Lecrae & Miles Minnick",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1716999388"
+      "apple_music_url": "https://music.apple.com/us/song/1810780732"
     },
     {
-      "title": "Burn",
-      "artist": "Kizz Daniel",
-      "catalog_id": "1592758097",
-      "query": "Burn Kizz Daniel",
+      "title": "Daddy's Home (feat. Hailey Kiteley) [Live]",
+      "artist": "Travis Greene",
+      "catalog_id": "1263219236",
+      "query": "Daddy's Home (feat. Hailey Kiteley) [Live] Travis Greene",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1592758097"
+      "apple_music_url": "https://music.apple.com/us/song/1263219236"
     },
     {
-      "title": "Archie Gwegwe (feat. Benzoo, Vulela Maweekend, Optimist Music ZA & Mark Khoza)",
-      "artist": "DJ Maphorisa, Xduppy & Mluusician",
-      "catalog_id": "6833867243",
-      "query": "Archie Gwegwe (feat. Benzoo, Vulela Maweekend, Optimist Music ZA & Mark Khoza) DJ Maphorisa, Xduppy & Mluusician",
+      "title": "Particularly",
+      "artist": "Gaise Baba & Tope Alabi",
+      "catalog_id": "1743065424",
+      "query": "Particularly Gaise Baba & Tope Alabi",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6833867243"
+      "apple_music_url": "https://music.apple.com/us/song/1743065424",
+      "passport_scene": "afro-gospel",
+      "passport_label": "praise across the waters",
+      "passport_region": "West Africa"
     },
     {
-      "title": "Coup De Gueule",
-      "artist": "Josey",
-      "catalog_id": "1649575653",
-      "query": "Coup De Gueule Josey",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1649575653",
-      "passport_scene": "francophone-afro",
-      "passport_label": "rhythm without borders",
-      "passport_region": "West Africa / France"
-    },
-    {
-      "title": "Joy Is Here",
-      "artist": "DJ Yk Mule",
-      "catalog_id": "1804399848",
-      "query": "Joy Is Here DJ Yk Mule",
+      "title": "Everything",
+      "artist": "Koryn Hawthorne",
+      "catalog_id": "1712136085",
+      "query": "Everything Koryn Hawthorne",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1804399848"
+      "apple_music_url": "https://music.apple.com/us/song/1712136085"
     },
     {
-      "title": "Margaret (Mas Musiq & Aymos Remix)",
-      "artist": "Major League DJz & Victony",
-      "catalog_id": "1725379654",
-      "query": "Margaret (Mas Musiq & Aymos Remix) Major League DJz & Victony",
+      "title": "Show Me Your Face",
+      "artist": "Fred Hammond",
+      "catalog_id": "304783195",
+      "query": "Show Me Your Face Fred Hammond",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1725379654"
+      "apple_music_url": "https://music.apple.com/us/song/304783195"
     },
     {
-      "title": "Kolo Kolo",
-      "artist": "Patoranking & Diamond Platnumz",
-      "catalog_id": "1640536696",
-      "query": "Kolo Kolo Patoranking & Diamond Platnumz",
+      "title": "Great I Am (feat. Danny Gokey)",
+      "artist": "Paul Wilbur",
+      "catalog_id": "1795079640",
+      "query": "Great I Am (feat. Danny Gokey) Paul Wilbur",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1640536696"
+      "apple_music_url": "https://music.apple.com/us/song/1795079640"
     },
     {
-      "title": "So Mi So",
-      "artist": "Wande Coal",
-      "catalog_id": "1380950885",
-      "query": "So Mi So Wande Coal",
+      "title": "Show Me",
+      "artist": "Yolanda Adams",
+      "catalog_id": "79018898",
+      "query": "Show Me Yolanda Adams",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1380950885"
+      "apple_music_url": "https://music.apple.com/us/song/79018898"
     },
     {
-      "title": "Jumbo",
-      "artist": "DJ Tunez, Alpha P & Legendury Beatz",
-      "catalog_id": "6825989115",
-      "query": "Jumbo DJ Tunez, Alpha P & Legendury Beatz",
+      "title": "Hallelujah Challenge Worship Medley",
+      "artist": "Nathaniel Bassey",
+      "catalog_id": "1875413777",
+      "query": "Hallelujah Challenge Worship Medley Nathaniel Bassey",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6825989115"
-    },
-    {
-      "title": "Mnike (Shimza Remix) [feat. DJ Maphorisa, Nandipha808, Ceeka RSA & Tyron Dee]",
-      "artist": "Tyler ICU, Tumelo.za & Shimza",
-      "catalog_id": "1747778455",
-      "query": "Mnike (Shimza Remix) [feat. DJ Maphorisa, Nandipha808, Ceeka RSA & Tyron Dee] Tyler ICU, Tumelo.za & Shimza",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1747778455"
-    },
-    {
-      "title": "Makila : Wablé",
-      "artist": "Dadju & Tayc",
-      "catalog_id": "1744020080",
-      "query": "Makila : Wablé Dadju & Tayc",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1744020080",
-      "passport_scene": "francophone-afro",
-      "passport_label": "rhythm without borders",
-      "passport_region": "West Africa / France"
-    },
-    {
-      "title": "Ululate",
-      "artist": "Sun-El Musician",
-      "catalog_id": "1587887078",
-      "query": "Ululate Sun-El Musician",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1587887078"
-    },
-    {
-      "title": "Yuri Boyka (feat. Mgiftoz SA & Mpura)",
-      "artist": "Busta 929",
-      "catalog_id": "1577357882",
-      "query": "Yuri Boyka (feat. Mgiftoz SA & Mpura) Busta 929",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1577357882"
-    },
-    {
-      "title": "Themba Lami (feat. Ami Faku)",
-      "artist": "Sha Sha",
-      "catalog_id": "1832713766",
-      "query": "Themba Lami (feat. Ami Faku) Sha Sha",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1832713766"
-    },
-    {
-      "title": "In Your Mind (feat. DJ Venom, DJ Maphorisa & Tyler ICU)",
-      "artist": "Focalistic",
-      "catalog_id": "1543032164",
-      "query": "In Your Mind (feat. DJ Venom, DJ Maphorisa & Tyler ICU) Focalistic",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1543032164"
-    },
-    {
-      "title": "Ngin'mele Nonke (feat. Drega)",
-      "artist": "Zakes Bantwini",
-      "catalog_id": "1719351398",
-      "query": "Ngin'mele Nonke (feat. Drega) Zakes Bantwini",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1719351398"
-    },
-    {
-      "title": "Sous contrôle (feat. Niska)",
-      "artist": "Dadju",
-      "catalog_id": "1440904219",
-      "query": "Sous contrôle (feat. Niska) Dadju",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440904219",
-      "passport_scene": "francophone-afro",
-      "passport_label": "rhythm without borders",
-      "passport_region": "West Africa / France"
-    },
-    {
-      "title": "Thin Cali Cloud",
-      "artist": "Da Capo",
-      "catalog_id": "1638455151",
-      "query": "Thin Cali Cloud Da Capo",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1638455151"
-    },
-    {
-      "title": "HANNAH MONTANA (feat. BoiBizza, Chley, Nobantu Vilakazi, Bontle Smith, Visca, Shaun MusiQ, Ftears, Mellow & Sleazy)",
-      "artist": "Kamo Mphela",
-      "catalog_id": "1817877318",
-      "query": "HANNAH MONTANA (feat. BoiBizza, Chley, Nobantu Vilakazi, Bontle Smith, Visca, Shaun MusiQ, Ftears, Mellow & Sleazy) Kamo Mphela",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1817877318"
-    },
-    {
-      "title": "SHAKE AH (feat. Tony Duardo, Optimist Music ZA & Ez Maestro)",
-      "artist": "Tyla",
-      "catalog_id": "1772394616",
-      "query": "SHAKE AH (feat. Tony Duardo, Optimist Music ZA & Ez Maestro) Tyla",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1772394616"
-    },
-    {
-      "title": "Drive (feat. Delilah Montagu) [Edit]",
-      "artist": "Black Coffee & David Guetta",
-      "catalog_id": "1425338280",
-      "query": "Drive (feat. Delilah Montagu) [Edit] Black Coffee & David Guetta",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1425338280"
-    },
-    {
-      "title": "Wena (feat. Sino Msolo)",
-      "artist": "Musa Keys & Lebza TheVillain",
-      "catalog_id": "1582422551",
-      "query": "Wena (feat. Sino Msolo) Musa Keys & Lebza TheVillain",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1582422551"
-    },
-    {
-      "title": "D'EN HAUT.",
-      "artist": "Tayc",
-      "catalog_id": "1783385041",
-      "query": "D'EN HAUT. Tayc",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1783385041",
-      "passport_scene": "francophone-afro",
-      "passport_label": "rhythm without borders",
-      "passport_region": "West Africa / France"
-    },
-    {
-      "title": "Around Pyramids",
-      "artist": "Caiiro",
-      "catalog_id": "1816442435",
-      "query": "Around Pyramids Caiiro",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1816442435"
-    },
-    {
-      "title": "Tester (feat. King Monada)",
-      "artist": "Daliwonga",
-      "catalog_id": "1508312197",
-      "query": "Tester (feat. King Monada) Daliwonga",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1508312197"
-    },
-    {
-      "title": "PWTE (feat. Soul Revolver & Mellow & Sleazy)",
-      "artist": "Mr JazziQ",
-      "catalog_id": "1562356043",
-      "query": "PWTE (feat. Soul Revolver & Mellow & Sleazy) Mr JazziQ",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1562356043"
-    },
-    {
-      "title": "Indoda",
-      "artist": "Prince Kaybee & Thembisile Q",
-      "catalog_id": "1534168457",
-      "query": "Indoda Prince Kaybee & Thembisile Q",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1534168457"
-    },
-    {
-      "title": "Nelly",
-      "artist": "Tayc",
-      "catalog_id": "1415253442",
-      "query": "Nelly Tayc",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1415253442",
-      "passport_scene": "francophone-afro",
-      "passport_label": "rhythm without borders",
-      "passport_region": "West Africa / France"
-    },
-    {
-      "title": "WHY LOVE",
-      "artist": "Asake",
-      "catalog_id": "1891869447",
-      "query": "WHY LOVE Asake",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1891869447"
-    },
-    {
-      "title": "Belinda (Remix) [feat. Davido, Aka & C4 Pedro]",
-      "artist": "DJ Maphorisa",
-      "catalog_id": "1028825665",
-      "query": "Belinda (Remix) [feat. Davido, Aka & C4 Pedro] DJ Maphorisa",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1028825665"
-    },
-    {
-      "title": "Show You the Money",
-      "artist": "Wizkid",
-      "catalog_id": "1627800104",
-      "query": "Show You the Money Wizkid",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1627800104"
-    },
-    {
-      "title": "Oblelanalana",
-      "artist": "DJ Yk Mule",
-      "catalog_id": "1829984849",
-      "query": "Oblelanalana DJ Yk Mule",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1829984849"
-    },
-    {
-      "title": "Nakupenda - I Love You (Fully Focus Remix) [feat. Davido, Zlatan & Al Xapo]",
-      "artist": "TxC, Fully Focus, Scotts Maphuma & Shoday",
-      "catalog_id": "6788547685",
-      "query": "Nakupenda - I Love You (Fully Focus Remix) [feat. Davido, Zlatan & Al Xapo] TxC, Fully Focus, Scotts Maphuma & Shoday",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6788547685"
-    },
-    {
-      "title": "Pookie",
-      "artist": "Aya Nakamura",
-      "catalog_id": "1530950421",
-      "query": "Pookie Aya Nakamura",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1530950421",
-      "passport_scene": "francophone-afro",
-      "passport_label": "rhythm without borders",
-      "passport_region": "West Africa / France"
-    },
-    {
-      "title": "Hunter Boys Street Mix 2025 (DJ Mix)",
-      "artist": "DJ CORA",
-      "catalog_id": "1865557655",
-      "query": "Hunter Boys Street Mix 2025 (DJ Mix) DJ CORA",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1865557655"
-    },
-    {
-      "title": "Frames (Who's Gonna Know)",
-      "artist": "Wizkid",
-      "catalog_id": "1651723704",
-      "query": "Frames (Who's Gonna Know) Wizkid",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1651723704"
-    },
-    {
-      "title": "ENJOYMENT",
-      "artist": "Poco Lee, Mavo & Diamond Boy",
-      "catalog_id": "1848237391",
-      "query": "ENJOYMENT Poco Lee, Mavo & Diamond Boy",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1848237391"
-    },
-    {
-      "title": "Malian Music",
-      "artist": "DJ Yk Mule",
-      "catalog_id": "1848366003",
-      "query": "Malian Music DJ Yk Mule",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1848366003"
-    },
-    {
-      "title": "Worldwide",
-      "artist": "Asake",
-      "catalog_id": "1760853706",
-      "query": "Worldwide Asake",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1760853706"
-    },
-    {
-      "title": "Ogbe Vibe",
-      "artist": "DJ CORA",
-      "catalog_id": "1756330661",
-      "query": "Ogbe Vibe DJ CORA",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1756330661"
-    },
-    {
-      "title": "Pray",
-      "artist": "Wizkid",
-      "catalog_id": "1780459846",
-      "query": "Pray Wizkid",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1780459846"
+      "apple_music_url": "https://music.apple.com/us/song/1875413777"
     }
   ],
   "shortfall": 0,
   "catalog_verified": true,
   "engine_version": "5.6.3",
   "tempo_filter": "disabled_pending_reliable_source",
-  "favorites": 12,
-  "discoveries": 38,
-  "release_discoveries": 2,
-  "explicit_tracks": 10,
-  "naturally_nonexplicit_tracks": 40,
+  "favorites": 1,
+  "discoveries": 49,
+  "release_discoveries": 3,
+  "explicit_tracks": 2,
+  "naturally_nonexplicit_tracks": 48,
   "censored_tracks": 0,
-  "rotation_title": "the streets are calling evening",
-  "naming_mood": "outside-tonight",
-  "context_title": "afro dance evening",
+  "rotation_title": "sunday grace over everything after dark",
+  "naming_mood": "sunday-gospel",
+  "context_title": "sunday gospel worship late night",
   "passport_scenes": [
-    "francophone-afro"
+    "afro-gospel"
   ],
   "passport_count": 7,
   "passport_target": 7,
