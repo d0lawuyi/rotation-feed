@@ -1,450 +1,450 @@
 {
-  "name": "Morning Therapy",
-  "local_time": "2026-12-20T10:20:56.559312-05:00",
+  "name": "Midday Motion",
+  "local_time": "2026-12-20T13:45:57.170410-05:00",
   "target": 50,
-  "mix_id": "2026-12-20-1012",
-  "playlist_name": "sunday jollof and good vibrations morning",
-  "valid_from": "2026-12-20T10:12:00-05:00",
-  "expires_at": "2026-12-20T13:36:00-05:00",
+  "mix_id": "2026-12-20-1336",
+  "playlist_name": "sunday built under pressure sunlit hours",
+  "valid_from": "2026-12-20T13:36:00-05:00",
+  "expires_at": "2026-12-20T17:00:00-05:00",
   "schema_version": 3,
   "tracks": [
     {
-      "title": "Memories",
-      "artist": "Niniola",
-      "catalog_id": "1817877927",
-      "query": "Memories Niniola",
+      "title": "Leave This Moment (feat. Malcolm Todd)",
+      "artist": "Don Toliver",
+      "catalog_id": "6842594076",
+      "query": "Leave This Moment (feat. Malcolm Todd) Don Toliver",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1817877927"
+      "apple_music_url": "https://music.apple.com/us/song/6842594076"
     },
     {
-      "title": "Tears",
-      "artist": "Tyla",
-      "catalog_id": "1779147871",
-      "query": "Tears Tyla",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1779147871"
-    },
-    {
-      "title": "King",
-      "artist": "Fireboy DML",
-      "catalog_id": "1486438118",
-      "query": "King Fireboy DML",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1486438118"
-    },
-    {
-      "title": "woman",
-      "artist": "OMAH LAY",
-      "catalog_id": "1624954187",
-      "query": "woman OMAH LAY",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1624954187"
-    },
-    {
-      "title": "Ghana Jollof (Mixed)",
-      "artist": "Lasmid & Tml Vibez",
-      "catalog_id": "6849105179",
-      "query": "Ghana Jollof (Mixed) Lasmid & Tml Vibez",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6849105179"
-    },
-    {
-      "title": "One Touch",
-      "artist": "Bella Shmurda & Zlatan",
-      "catalog_id": "1606103175",
-      "query": "One Touch Bella Shmurda & Zlatan",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1606103175"
-    },
-    {
-      "title": "Dondosa",
-      "artist": "Bensoul & Bayanni",
-      "catalog_id": "1817924344",
-      "query": "Dondosa Bensoul & Bayanni",
+      "title": "WTHELLY (Remix)",
+      "artist": "Rob49 & G Herbo",
+      "catalog_id": "1822864904",
+      "query": "WTHELLY (Remix) Rob49 & G Herbo",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1817924344",
-      "passport_scene": "morning-folk-afro",
-      "passport_label": "warm strings and sunlight",
-      "passport_region": "Africa"
+      "apple_music_url": "https://music.apple.com/us/song/1822864904"
     },
     {
-      "title": "Party No Dey Stop",
-      "artist": "Adekunle Gold & Zinoleesky",
-      "catalog_id": "1674282622",
-      "query": "Party No Dey Stop Adekunle Gold & Zinoleesky",
+      "title": "Picture Me",
+      "artist": "Dave",
+      "catalog_id": "1148159000",
+      "query": "Picture Me Dave",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1674282622"
+      "apple_music_url": "https://music.apple.com/us/song/1148159000"
     },
     {
-      "title": "Highlife interlude (feat. Phyno)",
-      "artist": "Seyi Vibez",
-      "catalog_id": "1710232222",
-      "query": "Highlife interlude (feat. Phyno) Seyi Vibez",
+      "title": "When I Wanna",
+      "artist": "Louie Ray",
+      "catalog_id": "1716950604",
+      "query": "When I Wanna Louie Ray",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1716950604",
+      "passport_scene": "midwest-street",
+      "passport_label": "midwest motion",
+      "passport_region": "US Midwest"
+    },
+    {
+      "title": "Rush Hour",
+      "artist": "BigXthaPlug",
+      "catalog_id": "1684290333",
+      "query": "Rush Hour BigXthaPlug",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1684290333"
+    },
+    {
+      "title": "Skepta",
+      "artist": "Skepta",
+      "catalog_id": "1291632550",
+      "query": "Skepta Skepta",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1291632550"
+    },
+    {
+      "title": "Hottest Unsigned Artist Out",
+      "artist": "Louie Ray",
+      "catalog_id": "1627369691",
+      "query": "Hottest Unsigned Artist Out Louie Ray",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1710232222"
+      "apple_music_url": "https://music.apple.com/us/song/1627369691",
+      "passport_scene": "midwest-street",
+      "passport_label": "midwest motion",
+      "passport_region": "US Midwest"
     },
     {
-      "title": "Hallelujah",
-      "artist": "Cazulee & Tml Vibez",
-      "catalog_id": "1843439757",
-      "query": "Hallelujah Cazulee & Tml Vibez",
+      "title": "Where Ideas Sing (feat. Daoud)",
+      "artist": "Saba",
+      "catalog_id": "1285362154",
+      "query": "Where Ideas Sing (feat. Daoud) Saba",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1843439757"
+      "apple_music_url": "https://music.apple.com/us/song/1285362154"
     },
     {
-      "title": "Jagele",
-      "artist": "Burna Boy",
-      "catalog_id": "1623677800",
-      "query": "Jagele Burna Boy",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1623677800"
-    },
-    {
-      "title": "Electricity (Remix)",
-      "artist": "DJ SPIRIT OKOOKU & Dj 4kerty",
-      "catalog_id": "1669779442",
-      "query": "Electricity (Remix) DJ SPIRIT OKOOKU & Dj 4kerty",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1669779442"
-    },
-    {
-      "title": "All I Ever Wanted (feat. Amaarae)",
-      "artist": "Aṣa",
-      "catalog_id": "1606768683",
-      "query": "All I Ever Wanted (feat. Amaarae) Aṣa",
+      "title": "What She Like",
+      "artist": "Lil Baby",
+      "catalog_id": "1858158643",
+      "query": "What She Like Lil Baby",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1606768683",
-      "passport_scene": "morning-folk-afro",
-      "passport_label": "warm strings and sunlight",
-      "passport_region": "Africa"
+      "apple_music_url": "https://music.apple.com/us/song/1858158643"
     },
     {
-      "title": "Chana",
-      "artist": "Kizz Daniel",
-      "catalog_id": "1517692375",
-      "query": "Chana Kizz Daniel",
+      "title": "Factory Reset",
+      "artist": "Kevin Gates",
+      "catalog_id": "6804860567",
+      "query": "Factory Reset Kevin Gates",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1517692375"
+      "apple_music_url": "https://music.apple.com/us/song/6804860567"
     },
     {
-      "title": "Ashimapeyin",
-      "artist": "Wande Coal",
-      "catalog_id": "1052502304",
-      "query": "Ashimapeyin Wande Coal",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1052502304"
-    },
-    {
-      "title": "Soldier Boy",
-      "artist": "Mayorkun",
-      "catalog_id": "1591645233",
-      "query": "Soldier Boy Mayorkun",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1591645233"
-    },
-    {
-      "title": "Zosi",
-      "artist": "Sauti Sol",
-      "catalog_id": "1721627664",
-      "query": "Zosi Sauti Sol",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1721627664",
-      "passport_scene": "morning-folk-afro",
-      "passport_label": "warm strings and sunlight",
-      "passport_region": "Africa"
-    },
-    {
-      "title": "wande's bop (feat. SPINALL)",
-      "artist": "Fireboy DML",
-      "catalog_id": "1763688877",
-      "query": "wande's bop (feat. SPINALL) Fireboy DML",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1763688877"
-    },
-    {
-      "title": "LV N ATTN (feat. Wizkid)",
-      "artist": "Lojay & Sarz",
-      "catalog_id": "1564964281",
-      "query": "LV N ATTN (feat. Wizkid) Lojay & Sarz",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1564964281"
-    },
-    {
-      "title": "Mossayua",
-      "artist": "Fatoumata Diawara",
-      "catalog_id": "1678060736",
-      "query": "Mossayua Fatoumata Diawara",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1678060736",
-      "passport_scene": "morning-folk-afro",
-      "passport_label": "warm strings and sunlight",
-      "passport_region": "Africa"
-    },
-    {
-      "title": "Isolate",
-      "artist": "Teni",
-      "catalog_id": "1507370808",
-      "query": "Isolate Teni",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1507370808"
-    },
-    {
-      "title": "Hot Body",
-      "artist": "Ayra Starr",
-      "catalog_id": "1827385189",
-      "query": "Hot Body Ayra Starr",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1827385189"
-    },
-    {
-      "title": "Peddi",
-      "artist": "Bensoul",
-      "catalog_id": "1583975307",
-      "query": "Peddi Bensoul",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1583975307",
-      "passport_scene": "morning-folk-afro",
-      "passport_label": "warm strings and sunlight",
-      "passport_region": "Africa"
-    },
-    {
-      "title": "02",
-      "artist": "Oxlade",
-      "catalog_id": "1801553904",
-      "query": "02 Oxlade",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1801553904"
-    },
-    {
-      "title": "ROTATE",
-      "artist": "Pheelz",
-      "catalog_id": "1753149258",
-      "query": "ROTATE Pheelz",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1753149258"
-    },
-    {
-      "title": "Feel My Love",
-      "artist": "Sauti Sol",
-      "catalog_id": "1515392333",
-      "query": "Feel My Love Sauti Sol",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1515392333",
-      "passport_scene": "morning-folk-afro",
-      "passport_label": "warm strings and sunlight",
-      "passport_region": "Africa"
-    },
-    {
-      "title": "in order",
-      "artist": "FOLA",
-      "catalog_id": "6810267048",
-      "query": "in order FOLA",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6810267048"
-    },
-    {
-      "title": "Fantasy",
-      "artist": "Mayorkun",
-      "catalog_id": "1500691307",
-      "query": "Fantasy Mayorkun",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1500691307"
-    },
-    {
-      "title": "Open & Close",
-      "artist": "Mr Eazi & Diplo",
-      "catalog_id": "1618096927",
-      "query": "Open & Close Mr Eazi & Diplo",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1618096927"
-    },
-    {
-      "title": "Medicine",
-      "artist": "The Cavemen.",
-      "catalog_id": "1781947093",
-      "query": "Medicine The Cavemen.",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1781947093",
-      "passport_scene": "morning-folk-afro",
-      "passport_label": "warm strings and sunlight",
-      "passport_region": "Africa"
-    },
-    {
-      "title": "Mofe",
-      "artist": "Mavo",
-      "catalog_id": "6787949756",
-      "query": "Mofe Mavo",
+      "title": "Icy",
+      "artist": "Icewear Vezzo",
+      "catalog_id": "668606668",
+      "query": "Icy Icewear Vezzo",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6787949756"
+      "apple_music_url": "https://music.apple.com/us/song/668606668",
+      "passport_scene": "midwest-street",
+      "passport_label": "midwest motion",
+      "passport_region": "US Midwest"
     },
     {
-      "title": "Get Better",
-      "artist": "Zlatan & FOLA",
-      "catalog_id": "1800217342",
-      "query": "Get Better Zlatan & FOLA",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1800217342"
-    },
-    {
-      "title": "I Love Lagos",
-      "artist": "Olamide",
-      "catalog_id": "1368233010",
-      "query": "I Love Lagos Olamide",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1368233010"
-    },
-    {
-      "title": "Gyal Dem Sugar",
-      "artist": "KiDi",
-      "catalog_id": "6797264043",
-      "query": "Gyal Dem Sugar KiDi",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6797264043"
-    },
-    {
-      "title": "365 Days (Remix)",
-      "artist": "Tml Vibez, Dj 4kerty & Balloranking",
-      "catalog_id": "1779779371",
-      "query": "365 Days (Remix) Tml Vibez, Dj 4kerty & Balloranking",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1779779371"
-    },
-    {
-      "title": "Asphalt 8",
-      "artist": "Mavo",
-      "catalog_id": "1718354467",
-      "query": "Asphalt 8 Mavo",
+      "title": "Broad Day",
+      "artist": "Babyfxce E",
+      "catalog_id": "6799147402",
+      "query": "Broad Day Babyfxce E",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1718354467"
+      "apple_music_url": "https://music.apple.com/us/song/6799147402"
     },
     {
-      "title": "Turbulence",
-      "artist": "Wizkid & Asake",
-      "catalog_id": "1867908449",
-      "query": "Turbulence Wizkid & Asake",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1867908449"
-    },
-    {
-      "title": "disco",
-      "artist": "FOLA & Young Jonn",
-      "catalog_id": "1831623716",
-      "query": "disco FOLA & Young Jonn",
+      "title": "Excuse Me",
+      "artist": "Rylo Rodriguez & NoCap",
+      "catalog_id": "6786552668",
+      "query": "Excuse Me Rylo Rodriguez & NoCap",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1831623716"
+      "apple_music_url": "https://music.apple.com/us/song/6786552668"
     },
     {
-      "title": "Formation",
-      "artist": "Adekunle Gold & Olamide",
-      "catalog_id": "1882714068",
-      "query": "Formation Adekunle Gold & Olamide",
+      "title": "No Peace",
+      "artist": "Real Boston Richey",
+      "catalog_id": "1777458795",
+      "query": "No Peace Real Boston Richey",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1882714068"
+      "apple_music_url": "https://music.apple.com/us/song/1777458795"
     },
     {
-      "title": "Back 2 U",
-      "artist": "Seyi Vibez",
-      "catalog_id": "6841713591",
-      "query": "Back 2 U Seyi Vibez",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6841713591"
-    },
-    {
-      "title": "Sleep in Balenci",
-      "artist": "Mavo",
-      "catalog_id": "1736211139",
-      "query": "Sleep in Balenci Mavo",
+      "title": "Dead Fresh",
+      "artist": "Lil Baby",
+      "catalog_id": "6790569133",
+      "query": "Dead Fresh Lil Baby",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1736211139"
+      "apple_music_url": "https://music.apple.com/us/song/6790569133"
     },
     {
-      "title": "Wa",
-      "artist": "Asake",
-      "catalog_id": "1891869435",
-      "query": "Wa Asake",
+      "title": "F the Opps",
+      "artist": "Screwly G",
+      "catalog_id": "1852837173",
+      "query": "F the Opps Screwly G",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1891869435"
+      "apple_music_url": "https://music.apple.com/us/song/1852837173"
     },
     {
-      "title": "Pray",
-      "artist": "Wizkid",
-      "catalog_id": "1780459846",
-      "query": "Pray Wizkid",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1780459846"
-    },
-    {
-      "title": "Abule Sowo",
-      "artist": "Olamide",
-      "catalog_id": "1368232467",
-      "query": "Abule Sowo Olamide",
+      "title": "SERIOUS - THE COMMISSION",
+      "artist": "YTB Fatt & Moneybagg Yo",
+      "catalog_id": "6800509561",
+      "query": "SERIOUS - THE COMMISSION YTB Fatt & Moneybagg Yo",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1368232467"
+      "apple_music_url": "https://music.apple.com/us/song/6800509561"
     },
     {
-      "title": "Kun Faya Kun (Be and it is)",
-      "artist": "Seyi Vibez",
-      "catalog_id": "1818005995",
-      "query": "Kun Faya Kun (Be and it is) Seyi Vibez",
+      "title": "Legacy",
+      "artist": "Lil Tjay",
+      "catalog_id": "1775984409",
+      "query": "Legacy Lil Tjay",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1818005995"
+      "apple_music_url": "https://music.apple.com/us/song/1775984409"
     },
     {
-      "title": "So Lovely",
-      "artist": "BNXN",
-      "catalog_id": "1541402777",
-      "query": "So Lovely BNXN",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1541402777"
-    },
-    {
-      "title": "Fuji Vibe",
-      "artist": "Asake",
-      "catalog_id": "1760853932",
-      "query": "Fuji Vibe Asake",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1760853932"
-    },
-    {
-      "title": "Loner",
-      "artist": "Bella Shmurda",
-      "catalog_id": "1733495820",
-      "query": "Loner Bella Shmurda",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1733495820"
-    },
-    {
-      "title": "FRE$H",
-      "artist": "Victony",
-      "catalog_id": "6773882512",
-      "query": "FRE$H Victony",
+      "title": "Pay For It",
+      "artist": "Real Boston Richey",
+      "catalog_id": "1663083404",
+      "query": "Pay For It Real Boston Richey",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6773882512"
+      "apple_music_url": "https://music.apple.com/us/song/1663083404"
     },
     {
-      "title": "FOR THE ROAD",
-      "artist": "Davido",
-      "catalog_id": "1675380066",
-      "query": "FOR THE ROAD Davido",
+      "title": "Hot Outside",
+      "artist": "Babyfxce E",
+      "catalog_id": "1710308533",
+      "query": "Hot Outside Babyfxce E",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1710308533"
+    },
+    {
+      "title": "Bet Not Lack",
+      "artist": "Screwly G",
+      "catalog_id": "1760431795",
+      "query": "Bet Not Lack Screwly G",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1760431795"
+    },
+    {
+      "title": "Real Spill",
+      "artist": "Lil Baby",
+      "catalog_id": "1648587140",
+      "query": "Real Spill Lil Baby",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1648587140"
+    },
+    {
+      "title": "Bruddas",
+      "artist": "Rylo Rodriguez",
+      "catalog_id": "6773936642",
+      "query": "Bruddas Rylo Rodriguez",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6773936642"
+    },
+    {
+      "title": "Carnivore",
+      "artist": "Real Boston Richey",
+      "catalog_id": "6790866230",
+      "query": "Carnivore Real Boston Richey",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6790866230"
+    },
+    {
+      "title": "LIVING UP",
+      "artist": "Hurricane Wisdom",
+      "catalog_id": "1891470284",
+      "query": "LIVING UP Hurricane Wisdom",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1675380066"
+      "apple_music_url": "https://music.apple.com/us/song/1891470284"
+    },
+    {
+      "title": "Foxes & Boppas",
+      "artist": "YTB Fatt & FTO Sett",
+      "catalog_id": "1717525402",
+      "query": "Foxes & Boppas YTB Fatt & FTO Sett",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1717525402"
+    },
+    {
+      "title": "Project Gurb (feat. Rob Vicious)",
+      "artist": "BandGang Lonnie Bands",
+      "catalog_id": "1459713220",
+      "query": "Project Gurb (feat. Rob Vicious) BandGang Lonnie Bands",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1459713220",
+      "passport_scene": "midwest-street",
+      "passport_label": "midwest motion",
+      "passport_region": "US Midwest"
+    },
+    {
+      "title": "Cookie Jar",
+      "artist": "Bossman Dlow",
+      "catalog_id": "1681294988",
+      "query": "Cookie Jar Bossman Dlow",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1681294988"
+    },
+    {
+      "title": "Better Than Us",
+      "artist": "Sleepy Hallow",
+      "catalog_id": "1435960468",
+      "query": "Better Than Us Sleepy Hallow",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1435960468"
+    },
+    {
+      "title": "Before My Eyes Close (feat. Gt & Hnic Pesh)",
+      "artist": "Icewear Vezzo",
+      "catalog_id": "883726078",
+      "query": "Before My Eyes Close (feat. Gt & Hnic Pesh) Icewear Vezzo",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/883726078",
+      "passport_scene": "midwest-street",
+      "passport_label": "midwest motion",
+      "passport_region": "US Midwest"
+    },
+    {
+      "title": "22 Carats (recorded at Les Studios de la Seine, Paris)",
+      "artist": "Headie One & Gazo",
+      "catalog_id": "1653664884",
+      "query": "22 Carats (recorded at Les Studios de la Seine, Paris) Headie One & Gazo",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1653664884"
+    },
+    {
+      "title": "Level Up",
+      "artist": "Lil Tecca",
+      "catalog_id": "1531786787",
+      "query": "Level Up Lil Tecca",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1531786787"
+    },
+    {
+      "title": "Tampering With Evidence",
+      "artist": "Moneybagg Yo & YoungBoy Never Broke Again",
+      "catalog_id": "1440899885",
+      "query": "Tampering With Evidence Moneybagg Yo & YoungBoy Never Broke Again",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1440899885"
+    },
+    {
+      "title": "PTP",
+      "artist": "Babyfxce E",
+      "catalog_id": "1775560198",
+      "query": "PTP Babyfxce E",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1775560198"
+    },
+    {
+      "title": "Unfuckwitable",
+      "artist": "Rylo Rodriguez",
+      "catalog_id": "1694585220",
+      "query": "Unfuckwitable Rylo Rodriguez",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1694585220"
+    },
+    {
+      "title": "I Was the One",
+      "artist": "Screwly G",
+      "catalog_id": "1857687266",
+      "query": "I Was the One Screwly G",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1857687266"
+    },
+    {
+      "title": "Get Back",
+      "artist": "YTB Fatt",
+      "catalog_id": "1711582826",
+      "query": "Get Back YTB Fatt",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1711582826"
+    },
+    {
+      "title": "Point Guard",
+      "artist": "NoCap",
+      "catalog_id": "1441571630",
+      "query": "Point Guard NoCap",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1441571630"
+    },
+    {
+      "title": "Safe 2",
+      "artist": "Veeze",
+      "catalog_id": "1704413574",
+      "query": "Safe 2 Veeze",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1704413574"
+    },
+    {
+      "title": "HEY TONY!",
+      "artist": "JID & Tony the Tiger",
+      "catalog_id": "1877236918",
+      "query": "HEY TONY! JID & Tony the Tiger",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1877236918"
+    },
+    {
+      "title": "Roundtripski",
+      "artist": "LUCKI",
+      "catalog_id": "6763173110",
+      "query": "Roundtripski LUCKI",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6763173110"
+    },
+    {
+      "title": "Everybody Shooters Too",
+      "artist": "42 Dugg & EST Gee",
+      "catalog_id": "1617332912",
+      "query": "Everybody Shooters Too 42 Dugg & EST Gee",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1617332912"
+    },
+    {
+      "title": "Different Music",
+      "artist": "Rio Da Yung Og",
+      "catalog_id": "1821938149",
+      "query": "Different Music Rio Da Yung Og",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1821938149"
+    },
+    {
+      "title": "Palm Angels, Palms Itching",
+      "artist": "Babyface Ray",
+      "catalog_id": "1605882588",
+      "query": "Palm Angels, Palms Itching Babyface Ray",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1605882588"
+    },
+    {
+      "title": "Money Counter (feat. Rio Da Yung Og)",
+      "artist": "RMC Mike",
+      "catalog_id": "1604292260",
+      "query": "Money Counter (feat. Rio Da Yung Og) RMC Mike",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1604292260",
+      "passport_scene": "midwest-street",
+      "passport_label": "midwest motion",
+      "passport_region": "US Midwest"
+    },
+    {
+      "title": "Detox",
+      "artist": "Polo G",
+      "catalog_id": "1702084903",
+      "query": "Detox Polo G",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1702084903"
+    },
+    {
+      "title": "In 4",
+      "artist": "NoCap",
+      "catalog_id": "1487444563",
+      "query": "In 4 NoCap",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1487444563"
+    },
+    {
+      "title": "Wrong With Me (feat. Shredgang Mone, HP Jrock & TTO Javi)",
+      "artist": "BandGang Lonnie Bands & Bandgang Javar",
+      "catalog_id": "1516942681",
+      "query": "Wrong With Me (feat. Shredgang Mone, HP Jrock & TTO Javi) BandGang Lonnie Bands & Bandgang Javar",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1516942681",
+      "passport_scene": "midwest-street",
+      "passport_label": "midwest motion",
+      "passport_region": "US Midwest"
+    },
+    {
+      "title": "Backstage Pass",
+      "artist": "Smino, monte booker & The Drums",
+      "catalog_id": "1527167435",
+      "query": "Backstage Pass Smino, monte booker & The Drums",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1527167435"
+    },
+    {
+      "title": "Glory",
+      "artist": "JID",
+      "catalog_id": "1812517941",
+      "query": "Glory JID",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1812517941"
     }
   ],
   "shortfall": 0,
   "catalog_verified": true,
   "engine_version": "5.6.3",
   "tempo_filter": "disabled_pending_reliable_source",
-  "favorites": 21,
-  "discoveries": 29,
+  "favorites": 27,
+  "discoveries": 23,
   "release_discoveries": 1,
-  "explicit_tracks": 11,
-  "naturally_nonexplicit_tracks": 39,
+  "explicit_tracks": 33,
+  "naturally_nonexplicit_tracks": 17,
   "censored_tracks": 0,
-  "rotation_title": "sunday jollof and good vibrations morning",
-  "naming_mood": "lagos-after-dark",
-  "context_title": "sunday lagos street-pop morning",
+  "rotation_title": "sunday built under pressure sunlit hours",
+  "naming_mood": "pressure-season",
+  "context_title": "sunday street rap afternoon",
   "passport_scenes": [
-    "morning-folk-afro"
+    "midwest-street"
   ],
   "passport_count": 7,
   "passport_target": 7,
