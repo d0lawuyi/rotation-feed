@@ -1,452 +1,446 @@
 {
-  "name": "Sunday Gospel",
-  "local_time": "2026-12-20T03:31:49.222302-05:00",
+  "name": "Morning Therapy",
+  "local_time": "2026-12-20T06:55:52.038053-05:00",
   "target": 50,
-  "mix_id": "2026-12-20-0324",
-  "playlist_name": "sunday covered in grace after dark",
-  "valid_from": "2026-12-20T03:24:00-05:00",
-  "expires_at": "2026-12-20T06:48:00-05:00",
+  "mix_id": "2026-12-20-0648",
+  "playlist_name": "sunday morning windows down first light",
+  "valid_from": "2026-12-20T06:48:00-05:00",
+  "expires_at": "2026-12-20T10:12:00-05:00",
   "schema_version": 3,
   "tracks": [
     {
-      "title": "Moli",
-      "artist": "Limoblaze, LE:GEND & Sunkey Daniel",
-      "catalog_id": "6828593363",
-      "query": "Moli Limoblaze, LE:GEND & Sunkey Daniel",
+      "title": "Normally",
+      "artist": "Young Jonn",
+      "catalog_id": "1729563969",
+      "query": "Normally Young Jonn",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6828593363"
+      "apple_music_url": "https://music.apple.com/us/song/1729563969"
     },
     {
-      "title": "The Blood",
-      "artist": "Nathaniel Bassey",
-      "catalog_id": "1139270740",
-      "query": "The Blood Nathaniel Bassey",
+      "title": "December No Mercy 2027 Mixtape",
+      "artist": "Dj 4kerty",
+      "catalog_id": "6845943859",
+      "query": "December No Mercy 2027 Mixtape Dj 4kerty",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1139270740"
+      "apple_music_url": "https://music.apple.com/us/song/6845943859"
     },
     {
-      "title": "Altar (Remix)",
-      "artist": "Hulvey & Ciara",
-      "catalog_id": "1751005361",
-      "query": "Altar (Remix) Hulvey & Ciara",
+      "title": "Alostro",
+      "artist": "Sfarzo Rtee",
+      "catalog_id": "1641409490",
+      "query": "Alostro Sfarzo Rtee",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1751005361"
+      "apple_music_url": "https://music.apple.com/us/song/1641409490",
+      "passport_scene": "morning-piano",
+      "passport_label": "soft log drums",
+      "passport_region": "South Africa"
     },
     {
-      "title": "Communion (feat. Steffany Gretzinger & Brandon Lake)",
-      "artist": "Maverick City Music",
-      "catalog_id": "1571799685",
-      "query": "Communion (feat. Steffany Gretzinger & Brandon Lake) Maverick City Music",
+      "title": "Hiphop Hurray",
+      "artist": "Simi",
+      "catalog_id": "1708808715",
+      "query": "Hiphop Hurray Simi",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1571799685"
+      "apple_music_url": "https://music.apple.com/us/song/1708808715"
     },
     {
-      "title": "This Time",
-      "artist": "Kirk Franklin & GloRilla",
-      "catalog_id": "6813692595",
-      "query": "This Time Kirk Franklin & GloRilla",
+      "title": "woman",
+      "artist": "OMAH LAY",
+      "catalog_id": "1624954187",
+      "query": "woman OMAH LAY",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6813692595"
+      "apple_music_url": "https://music.apple.com/us/song/1624954187"
     },
     {
-      "title": "A Christmas Song",
-      "artist": "Travis Greene",
-      "catalog_id": "1850993411",
-      "query": "A Christmas Song Travis Greene",
+      "title": "2027 Party Hard Mixtape",
+      "artist": "Dj 4kerty",
+      "catalog_id": "6839924784",
+      "query": "2027 Party Hard Mixtape Dj 4kerty",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1850993411"
+      "apple_music_url": "https://music.apple.com/us/song/6839924784"
     },
     {
-      "title": "All I Want Is You (Spoken Word) [feat. Selasi Mensah]",
-      "artist": "Joe Mettle",
-      "catalog_id": "1791836128",
-      "query": "All I Want Is You (Spoken Word) [feat. Selasi Mensah] Joe Mettle",
+      "title": "Ire (Mixed)",
+      "artist": "Abefe & Muyeez",
+      "catalog_id": "6849105168",
+      "query": "Ire (Mixed) Abefe & Muyeez",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1791836128",
-      "passport_scene": "choir-worship",
-      "passport_label": "voices before sunrise",
-      "passport_region": "US / Africa"
+      "apple_music_url": "https://music.apple.com/us/song/6849105168"
     },
     {
-      "title": "Great Is the Lord (feat. Tonya Baker & Corey Barksdale)",
-      "artist": "Jonathan McReynolds",
-      "catalog_id": "1334222261",
-      "query": "Great Is the Lord (feat. Tonya Baker & Corey Barksdale) Jonathan McReynolds",
+      "title": "Ngijabulile (feat. Noxolo Ngema, Visca, DJ Maphorisa)",
+      "artist": "MaWhoo",
+      "catalog_id": "1817883407",
+      "query": "Ngijabulile (feat. Noxolo Ngema, Visca, DJ Maphorisa) MaWhoo",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1334222261"
+      "apple_music_url": "https://music.apple.com/us/song/1817883407",
+      "passport_scene": "morning-piano",
+      "passport_label": "soft log drums",
+      "passport_region": "South Africa"
     },
     {
-      "title": "Mamma's Kitchen",
-      "artist": "CeCe Winans",
-      "catalog_id": "1251711851",
-      "query": "Mamma's Kitchen CeCe Winans",
+      "title": "Fi Kan We Kan",
+      "artist": "BNXN & Rema",
+      "catalog_id": "1817243851",
+      "query": "Fi Kan We Kan BNXN & Rema",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1251711851"
+      "apple_music_url": "https://music.apple.com/us/song/1817243851"
     },
     {
-      "title": "Great Jehovah, Great I Am",
-      "artist": "Nathaniel Bassey",
-      "catalog_id": "1875413800",
-      "query": "Great Jehovah, Great I Am Nathaniel Bassey",
+      "title": "Odogwu",
+      "artist": "Burna Boy",
+      "catalog_id": "1500402549",
+      "query": "Odogwu Burna Boy",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1875413800"
+      "apple_music_url": "https://music.apple.com/us/song/1500402549"
     },
     {
-      "title": "Blessings (feat. Ty Dolla $ign)",
-      "artist": "Lecrae",
-      "catalog_id": "1812456832",
-      "query": "Blessings (feat. Ty Dolla $ign) Lecrae",
+      "title": "Pipa",
+      "artist": "Kizz Daniel",
+      "catalog_id": "1517692376",
+      "query": "Pipa Kizz Daniel",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1812456832"
+      "apple_music_url": "https://music.apple.com/us/song/1517692376"
     },
     {
-      "title": "Testify (feat. Dante Bowe & Naomi Raine)",
-      "artist": "Maverick City Music",
-      "catalog_id": "1571978630",
-      "query": "Testify (feat. Dante Bowe & Naomi Raine) Maverick City Music",
+      "title": "Zanzibar (Alubarika) [feat. Balloranking]",
+      "artist": "Lasmid",
+      "catalog_id": "1769437806",
+      "query": "Zanzibar (Alubarika) [feat. Balloranking] Lasmid",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1571978630"
+      "apple_music_url": "https://music.apple.com/us/song/1769437806"
     },
     {
-      "title": "They That Wait (feat. MOG)",
-      "artist": "Joe Mettle",
-      "catalog_id": "1811997264",
-      "query": "They That Wait (feat. MOG) Joe Mettle",
+      "title": "Kedi Jazz (Intro)",
+      "artist": "Kelvin Momo",
+      "catalog_id": "1817985874",
+      "query": "Kedi Jazz (Intro) Kelvin Momo",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1811997264",
-      "passport_scene": "choir-worship",
-      "passport_label": "voices before sunrise",
-      "passport_region": "US / Africa"
+      "apple_music_url": "https://music.apple.com/us/song/1817985874",
+      "passport_scene": "morning-piano",
+      "passport_label": "soft log drums",
+      "passport_region": "South Africa"
     },
     {
-      "title": "Oh!",
-      "artist": "Jonathan McReynolds",
-      "catalog_id": "1015477887",
-      "query": "Oh! Jonathan McReynolds",
+      "title": "Kpalanga",
+      "artist": "Mr Eazi",
+      "catalog_id": "1493187224",
+      "query": "Kpalanga Mr Eazi",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1015477887"
+      "apple_music_url": "https://music.apple.com/us/song/1493187224"
     },
     {
-      "title": "If All I Say Is Jesus (Revamped) [feat. Tasha Page-Lockhart]",
-      "artist": "Dunsin Oyekan",
-      "catalog_id": "1442322487",
-      "query": "If All I Say Is Jesus (Revamped) [feat. Tasha Page-Lockhart] Dunsin Oyekan",
+      "title": "Your Body",
+      "artist": "Mayorkun",
+      "catalog_id": "1800498626",
+      "query": "Your Body Mayorkun",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1442322487"
+      "apple_music_url": "https://music.apple.com/us/song/1800498626"
     },
     {
-      "title": "Put a Praise On It (Intro) [Live]",
-      "artist": "Tasha Cobbs Leonard",
-      "catalog_id": "1438802676",
-      "query": "Put a Praise On It (Intro) [Live] Tasha Cobbs Leonard",
+      "title": "Crazy World",
+      "artist": "KiDi",
+      "catalog_id": "6801367473",
+      "query": "Crazy World KiDi",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1438802676"
+      "apple_music_url": "https://music.apple.com/us/song/6801367473"
     },
     {
-      "title": "Winning",
-      "artist": "Sinach",
-      "catalog_id": "1642226513",
-      "query": "Winning Sinach",
+      "title": "Intro (feat. Xolani Guitars & Kelvin Momo)",
+      "artist": "Babalwa M",
+      "catalog_id": "1803471941",
+      "query": "Intro (feat. Xolani Guitars & Kelvin Momo) Babalwa M",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1642226513"
+      "apple_music_url": "https://music.apple.com/us/song/1803471941",
+      "passport_scene": "morning-piano",
+      "passport_label": "soft log drums",
+      "passport_region": "South Africa"
     },
     {
-      "title": "Great I Am (feat. Tasha Cobbs Leonard) [Live]",
-      "artist": "Chandler Moore",
-      "catalog_id": "1754265809",
-      "query": "Great I Am (feat. Tasha Cobbs Leonard) [Live] Chandler Moore",
+      "title": "Jogodo",
+      "artist": "Tekno",
+      "catalog_id": "1604100574",
+      "query": "Jogodo Tekno",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1754265809"
+      "apple_music_url": "https://music.apple.com/us/song/1604100574"
     },
     {
-      "title": "What A God (Live)",
-      "artist": "Roosevelt Stewart & Naomi Raine",
-      "catalog_id": "6774396424",
-      "query": "What A God (Live) Roosevelt Stewart & Naomi Raine",
+      "title": "Midnight in New York",
+      "artist": "Ayra Starr",
+      "catalog_id": "6796539198",
+      "query": "Midnight in New York Ayra Starr",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6774396424"
+      "apple_music_url": "https://music.apple.com/us/song/6796539198"
     },
     {
-      "title": "Have Your Way",
-      "artist": "Judikay",
-      "catalog_id": "1641377289",
-      "query": "Have Your Way Judikay",
+      "title": "290B",
+      "artist": "Kelvin Momo",
+      "catalog_id": "1817504547",
+      "query": "290B Kelvin Momo",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1641377289",
-      "passport_scene": "choir-worship",
-      "passport_label": "voices before sunrise",
-      "passport_region": "US / Africa"
+      "apple_music_url": "https://music.apple.com/us/song/1817504547",
+      "passport_scene": "morning-piano",
+      "passport_label": "soft log drums",
+      "passport_region": "South Africa"
     },
     {
-      "title": "We Worship You",
-      "artist": "Dunsin Oyekan",
-      "catalog_id": "1438572166",
-      "query": "We Worship You Dunsin Oyekan",
+      "title": "Call",
+      "artist": "Joeboy",
+      "catalog_id": "1499699375",
+      "query": "Call Joeboy",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1438572166"
+      "apple_music_url": "https://music.apple.com/us/song/1499699375"
     },
     {
-      "title": "Worship Chant",
-      "artist": "Tim Godfrey",
-      "catalog_id": "1655716832",
-      "query": "Worship Chant Tim Godfrey",
+      "title": "Many People",
+      "artist": "Adekunle Gold",
+      "catalog_id": "1834594873",
+      "query": "Many People Adekunle Gold",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1655716832"
+      "apple_music_url": "https://music.apple.com/us/song/1834594873"
     },
     {
-      "title": "Regular (feat. Fiokee)",
-      "artist": "Mercy Chinwo",
-      "catalog_id": "1586169467",
-      "query": "Regular (feat. Fiokee) Mercy Chinwo",
+      "title": "First Things First",
+      "artist": "FOLA",
+      "catalog_id": "1647214297",
+      "query": "First Things First FOLA",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1586169467"
+      "apple_music_url": "https://music.apple.com/us/song/1647214297"
     },
     {
-      "title": "Rejoice (Live in Concert)",
-      "artist": "Sinach",
-      "catalog_id": "1709216049",
-      "query": "Rejoice (Live in Concert) Sinach",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1709216049"
+      "title": "Kilobizzy",
+      "artist": "Mavo",
+      "catalog_id": "1736211140",
+      "query": "Kilobizzy Mavo",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1736211140"
     },
     {
-      "title": "Best Thing",
-      "artist": "Jonathan McReynolds",
-      "catalog_id": "1503524882",
-      "query": "Best Thing Jonathan McReynolds",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1503524882"
+      "title": "FRE$H",
+      "artist": "Victony",
+      "catalog_id": "6773882512",
+      "query": "FRE$H Victony",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6773882512"
     },
     {
-      "title": "Hey You (feat. Jonathan McReynolds)",
-      "artist": "DOE",
-      "catalog_id": "1609684341",
-      "query": "Hey You (feat. Jonathan McReynolds) DOE",
+      "title": "Shonba",
+      "artist": "Bella Shmurda",
+      "catalog_id": "6837790596",
+      "query": "Shonba Bella Shmurda",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1609684341",
-      "passport_scene": "choir-worship",
-      "passport_label": "voices before sunrise",
-      "passport_region": "US / Africa"
+      "apple_music_url": "https://music.apple.com/us/song/6837790596"
     },
     {
-      "title": "Breathe (feat. Chandler Moore, Jonathan McReynolds, DOE & Mav City Gospel Choir) [Studio Version]",
-      "artist": "Maverick City Music",
-      "catalog_id": "1608101781",
-      "query": "Breathe (feat. Chandler Moore, Jonathan McReynolds, DOE & Mav City Gospel Choir) [Studio Version] Maverick City Music",
+      "title": "Money In A Wheelbarrow",
+      "artist": "Adekunle Gold & Blaqbonez",
+      "catalog_id": "6832566906",
+      "query": "Money In A Wheelbarrow Adekunle Gold & Blaqbonez",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1608101781"
+      "apple_music_url": "https://music.apple.com/us/song/6832566906"
     },
     {
-      "title": "Just You and Me",
-      "artist": "Dunsin Oyekan",
-      "catalog_id": "1183265396",
-      "query": "Just You and Me Dunsin Oyekan",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1183265396"
+      "title": "Kai!",
+      "artist": "Olamide & Wizkid",
+      "catalog_id": "1811179605",
+      "query": "Kai! Olamide & Wizkid",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1811179605"
     },
     {
-      "title": "Attention",
-      "artist": "Limoblaze",
-      "catalog_id": "1572657424",
-      "query": "Attention Limoblaze",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1572657424"
+      "title": "Shakabulizzy",
+      "artist": "Mavo",
+      "catalog_id": "1837292382",
+      "query": "Shakabulizzy Mavo",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1837292382"
     },
     {
-      "title": "You Are a Wonder (Live)",
-      "artist": "Sinach",
-      "catalog_id": "1700710460",
-      "query": "You Are a Wonder (Live) Sinach",
+      "title": "Worldwide",
+      "artist": "Asake",
+      "catalog_id": "1760853706",
+      "query": "Worldwide Asake",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1700710460"
+      "apple_music_url": "https://music.apple.com/us/song/1760853706"
     },
     {
-      "title": "Forever Amen (Live)",
-      "artist": "Travis Greene",
-      "catalog_id": "1263219491",
-      "query": "Forever Amen (Live) Travis Greene",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1263219491"
+      "title": "attention!",
+      "artist": "FOLA",
+      "catalog_id": "6810267354",
+      "query": "attention! FOLA",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6810267354"
     },
     {
-      "title": "Holy Hands",
-      "artist": "DOE",
-      "catalog_id": "1704222477",
-      "query": "Holy Hands DOE",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1704222477",
-      "passport_scene": "choir-worship",
-      "passport_label": "voices before sunrise",
-      "passport_region": "US / Africa"
+      "title": "Pansa",
+      "artist": "Seyi Vibez",
+      "catalog_id": "6803950466",
+      "query": "Pansa Seyi Vibez",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6803950466"
     },
     {
-      "title": "True",
-      "artist": "Hulvey",
-      "catalog_id": "1760467478",
-      "query": "True Hulvey",
+      "title": "Show You the Money",
+      "artist": "Wizkid",
+      "catalog_id": "1627800104",
+      "query": "Show You the Money Wizkid",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1760467478"
+      "apple_music_url": "https://music.apple.com/us/song/1627800104"
     },
     {
-      "title": "Victory (feat. IBK)",
-      "artist": "Tim Godfrey",
-      "catalog_id": "1459904805",
-      "query": "Victory (feat. IBK) Tim Godfrey",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1459904805"
+      "title": "Bobo",
+      "artist": "Olamide",
+      "catalog_id": "1368678998",
+      "query": "Bobo Olamide",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1368678998"
     },
     {
-      "title": "Grace (Live)",
-      "artist": "Tasha Cobbs Leonard",
-      "catalog_id": "715748746",
-      "query": "Grace (Live) Tasha Cobbs Leonard",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/715748746"
+      "title": "Wavy",
+      "artist": "Tml Vibez & Dj 4kerty",
+      "catalog_id": "1790930847",
+      "query": "Wavy Tml Vibez & Dj 4kerty",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1790930847"
     },
     {
-      "title": "Better",
-      "artist": "Kirk Franklin",
-      "catalog_id": "303096386",
-      "query": "Better Kirk Franklin",
+      "title": "My Friend",
+      "artist": "Bella Shmurda",
+      "catalog_id": "1605597297",
+      "query": "My Friend Bella Shmurda",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/303096386"
+      "apple_music_url": "https://music.apple.com/us/song/1605597297"
     },
     {
-      "title": "Ready or Not",
-      "artist": "Lecrae & 1K Phew",
-      "catalog_id": "1594939666",
-      "query": "Ready or Not Lecrae & 1K Phew",
+      "title": "Flakky",
+      "artist": "Seyi Vibez",
+      "catalog_id": "1710232231",
+      "query": "Flakky Seyi Vibez",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1594939666"
+      "apple_music_url": "https://music.apple.com/us/song/1710232231"
     },
     {
-      "title": "Only Jesus (feat. Kirby Kaple, Chandler Moore & DOE)",
-      "artist": "Housefires",
-      "catalog_id": "1650620993",
-      "query": "Only Jesus (feat. Kirby Kaple, Chandler Moore & DOE) Housefires",
+      "title": "Frames (Who's Gonna Know)",
+      "artist": "Wizkid",
+      "catalog_id": "1651723704",
+      "query": "Frames (Who's Gonna Know) Wizkid",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1650620993",
-      "passport_scene": "choir-worship",
-      "passport_label": "voices before sunrise",
-      "passport_region": "US / Africa"
+      "apple_music_url": "https://music.apple.com/us/song/1651723704"
     },
     {
-      "title": "His Strength Is Perfect",
-      "artist": "Cece Winans",
-      "catalog_id": "723627026",
-      "query": "His Strength Is Perfect Cece Winans",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/723627026"
+      "title": "WHY LOVE",
+      "artist": "Asake",
+      "catalog_id": "1891869447",
+      "query": "WHY LOVE Asake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1891869447"
     },
     {
-      "title": "So Good",
-      "artist": "Tim Godfrey",
-      "catalog_id": "1498270377",
-      "query": "So Good Tim Godfrey",
+      "title": "MAGAA",
+      "artist": "L.A.X & Tml Vibez",
+      "catalog_id": "6771175935",
+      "query": "MAGAA L.A.X & Tml Vibez",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1498270377"
+      "apple_music_url": "https://music.apple.com/us/song/6771175935"
     },
     {
-      "title": "Motions",
-      "artist": "Hulvey",
-      "catalog_id": "1498482748",
-      "query": "Motions Hulvey",
+      "title": "So Lovely",
+      "artist": "BNXN",
+      "catalog_id": "1541402777",
+      "query": "So Lovely BNXN",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1498482748"
+      "apple_music_url": "https://music.apple.com/us/song/1541402777"
     },
     {
-      "title": "Try Love",
-      "artist": "Kirk Franklin",
-      "catalog_id": "1702579222",
-      "query": "Try Love Kirk Franklin",
+      "title": "Bullion Van",
+      "artist": "Seyi Vibez",
+      "catalog_id": "1819142335",
+      "query": "Bullion Van Seyi Vibez",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1702579222"
+      "apple_music_url": "https://music.apple.com/us/song/1819142335"
     },
     {
-      "title": "More Than Gold",
-      "artist": "Judikay",
-      "catalog_id": "1440050396",
-      "query": "More Than Gold Judikay",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440050396"
+      "title": "Anifowose",
+      "artist": "Olamide",
+      "catalog_id": "1368679341",
+      "query": "Anifowose Olamide",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1368679341"
     },
     {
-      "title": "I'll Trust You, Lord (Live)",
-      "artist": "Donnie McClurkin",
-      "catalog_id": "307496319",
-      "query": "I'll Trust You, Lord (Live) Donnie McClurkin",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/307496319"
+      "title": "Letter To My Baby",
+      "artist": "Mavo",
+      "catalog_id": "6787949584",
+      "query": "Letter To My Baby Mavo",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6787949584"
     },
     {
-      "title": "Be Still And Know (feat. DOE)",
-      "artist": "Housefires",
-      "catalog_id": "1681023203",
-      "query": "Be Still And Know (feat. DOE) Housefires",
+      "title": "Loner",
+      "artist": "Bella Shmurda",
+      "catalog_id": "1733495820",
+      "query": "Loner Bella Shmurda",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1681023203",
-      "passport_scene": "choir-worship",
-      "passport_label": "voices before sunrise",
-      "passport_region": "US / Africa"
+      "apple_music_url": "https://music.apple.com/us/song/1733495820"
     },
     {
-      "title": "Friend of God",
-      "artist": "Israel Houghton",
-      "catalog_id": "1794765318",
-      "query": "Friend of God Israel Houghton",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1794765318"
+      "title": "caricature",
+      "artist": "FOLA",
+      "catalog_id": "1831623707",
+      "query": "caricature FOLA",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1831623707"
     },
     {
-      "title": "Oluwa Nbe Funmi",
-      "artist": "Tope Alabi & Iseoluwa",
-      "catalog_id": "1456623964",
-      "query": "Oluwa Nbe Funmi Tope Alabi & Iseoluwa",
+      "title": "Pick Up",
+      "artist": "Adekunle Gold",
+      "catalog_id": "1604102882",
+      "query": "Pick Up Adekunle Gold",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1456623964"
+      "apple_music_url": "https://music.apple.com/us/song/1604102882"
     },
     {
-      "title": "When You Praise",
-      "artist": "Fred Hammond & Radical for Christ",
-      "catalog_id": "254356531",
-      "query": "When You Praise Fred Hammond & Radical for Christ",
+      "title": "Sunday School",
+      "artist": "Victony",
+      "catalog_id": "1818647326",
+      "query": "Sunday School Victony",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/254356531"
+      "apple_music_url": "https://music.apple.com/us/song/1818647326"
     },
     {
-      "title": "GO! GO! GO!",
-      "artist": "Forrest Frank, KB & Lecrae",
-      "catalog_id": "6830512592",
-      "query": "GO! GO! GO! Forrest Frank, KB & Lecrae",
+      "title": "FOR THE ROAD",
+      "artist": "Davido",
+      "catalog_id": "1675380066",
+      "query": "FOR THE ROAD Davido",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6830512592"
+      "apple_music_url": "https://music.apple.com/us/song/1675380066"
     },
     {
-      "title": "Hallelujah Challenge Worship Medley",
-      "artist": "Nathaniel Bassey",
-      "catalog_id": "1875413777",
-      "query": "Hallelujah Challenge Worship Medley Nathaniel Bassey",
+      "title": "Gentleman",
+      "artist": "Tml Vibez",
+      "catalog_id": "6799992321",
+      "query": "Gentleman Tml Vibez",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1875413777"
+      "apple_music_url": "https://music.apple.com/us/song/6799992321"
     }
   ],
   "shortfall": 0,
   "catalog_verified": true,
   "engine_version": "5.6.3",
   "tempo_filter": "disabled_pending_reliable_source",
-  "favorites": 1,
-  "discoveries": 49,
-  "release_discoveries": 2,
-  "explicit_tracks": 0,
-  "naturally_nonexplicit_tracks": 50,
+  "favorites": 27,
+  "discoveries": 23,
+  "release_discoveries": 5,
+  "explicit_tracks": 12,
+  "naturally_nonexplicit_tracks": 38,
   "censored_tracks": 0,
-  "rotation_title": "sunday covered in grace after dark",
-  "naming_mood": "sunday-gospel",
-  "context_title": "sunday gospel worship late night",
+  "rotation_title": "sunday morning windows down first light",
+  "naming_mood": "lagos-after-dark",
+  "context_title": "sunday lagos street-pop morning",
   "passport_scenes": [
-    "choir-worship"
+    "morning-piano"
   ],
-  "passport_count": 7,
+  "passport_count": 5,
   "passport_target": 7,
   "passport_tagged_count": 0,
   "passport_genres": []
