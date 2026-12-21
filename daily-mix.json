@@ -1,450 +1,450 @@
 {
   "name": "Morning Therapy",
-  "local_time": "2026-12-21T06:56:20.093489-05:00",
+  "local_time": "2026-12-21T10:21:37.111082-05:00",
   "target": 50,
-  "mix_id": "2026-12-21-0648",
-  "playlist_name": "warm frequencies first light",
-  "valid_from": "2026-12-21T06:48:00-05:00",
-  "expires_at": "2026-12-21T10:12:00-05:00",
+  "mix_id": "2026-12-21-1012",
+  "playlist_name": "easy does it first light",
+  "valid_from": "2026-12-21T10:12:00-05:00",
+  "expires_at": "2026-12-21T13:36:00-05:00",
   "schema_version": 3,
   "tracks": [
     {
-      "title": "DEAD MAN WALKING",
+      "title": "VILLAIN'S THEME",
       "artist": "Brent Faiyaz",
-      "catalog_id": "1629943107",
-      "query": "DEAD MAN WALKING Brent Faiyaz",
+      "catalog_id": "1629943094",
+      "query": "VILLAIN'S THEME Brent Faiyaz",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1629943107"
+      "apple_music_url": "https://music.apple.com/us/song/1629943094"
     },
     {
-      "title": "Hold On",
+      "title": "Ready",
       "artist": "Tems",
-      "catalog_id": "1750362212",
-      "query": "Hold On Tems",
+      "catalog_id": "1750361985",
+      "query": "Ready Tems",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1750362212"
+      "apple_music_url": "https://music.apple.com/us/song/1750361985"
     },
     {
-      "title": "Mad At Fire",
-      "artist": "Elmiene",
-      "catalog_id": "1692571489",
-      "query": "Mad At Fire Elmiene",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1692571489"
-    },
-    {
-      "title": "Why Lie?",
+      "title": "PDF",
       "artist": "Odeal",
-      "catalog_id": "1764609090",
-      "query": "Why Lie? Odeal",
+      "catalog_id": "6821061757",
+      "query": "PDF Odeal",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1764609090"
+      "apple_music_url": "https://music.apple.com/us/song/6821061757"
     },
     {
-      "title": "Monks",
+      "title": "Soldier of Love",
+      "artist": "Sade",
+      "catalog_id": "349971713",
+      "query": "Soldier of Love Sade",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/349971713"
+    },
+    {
+      "title": "F*** the World (Summer In London) (Apple Music Live)",
+      "artist": "Brent Faiyaz",
+      "catalog_id": "1717111904",
+      "query": "F*** the World (Summer In London) (Apple Music Live) Brent Faiyaz",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1717111904"
+    },
+    {
+      "title": "Ivy",
       "artist": "Frank Ocean",
-      "catalog_id": "1440766807",
-      "query": "Monks Frank Ocean",
+      "catalog_id": "1146195713",
+      "query": "Ivy Frank Ocean",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440766807"
+      "apple_music_url": "https://music.apple.com/us/song/1146195713"
     },
     {
-      "title": "Jackie Brown (Apple Music Live)",
-      "artist": "Brent Faiyaz",
-      "catalog_id": "1717112090",
-      "query": "Jackie Brown (Apple Music Live) Brent Faiyaz",
+      "title": "How Long 'Til We're Home (feat. Lex Amor) [Josette Joseph Remix]",
+      "artist": "Ego Ella May",
+      "catalog_id": "1604678018",
+      "query": "How Long 'Til We're Home (feat. Lex Amor) [Josette Joseph Remix] Ego Ella May",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1717112090"
+      "apple_music_url": "https://music.apple.com/us/song/1604678018",
+      "passport_scene": "uk-neo-soul",
+      "passport_label": "velvet across the pond",
+      "passport_region": "UK"
     },
     {
-      "title": "DAZED AND ABUSED IN BEVERLY HILLS",
-      "artist": "Amaarae",
-      "catalog_id": "1534617606",
-      "query": "DAZED AND ABUSED IN BEVERLY HILLS Amaarae",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1534617606",
-      "passport_scene": "lagos-alte",
-      "passport_label": "lagos in another dimension",
-      "passport_region": "Nigeria / Ghana"
+      "title": "London Summers",
+      "artist": "Odeal",
+      "catalog_id": "1814004030",
+      "query": "London Summers Odeal",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1814004030"
     },
     {
-      "title": "Life Will Be",
+      "title": "One Love",
       "artist": "Cleo Sol",
-      "catalog_id": "1708972368",
-      "query": "Life Will Be Cleo Sol",
+      "catalog_id": "1504276248",
+      "query": "One Love Cleo Sol",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1708972368"
+      "apple_music_url": "https://music.apple.com/us/song/1504276248"
     },
     {
-      "title": "What You Need",
-      "artist": "Tems",
-      "catalog_id": "1853635937",
-      "query": "What You Need Tems",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1853635937"
-    },
-    {
-      "title": "Nights In The Sun",
-      "artist": "Odeal & Wizkid",
-      "catalog_id": "1852308611",
-      "query": "Nights In The Sun Odeal & Wizkid",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1852308611"
-    },
-    {
-      "title": "like it was. [bonus track]",
+      "title": "Last One Left (feat. Missy Elliott & Lil Gray)",
       "artist": "Brent Faiyaz",
-      "catalog_id": "6797579877",
-      "query": "like it was. [bonus track] Brent Faiyaz",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6797579877"
+      "catalog_id": "1710673738",
+      "query": "Last One Left (feat. Missy Elliott & Lil Gray) Brent Faiyaz",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1710673738"
     },
     {
-      "title": "Slowly (Live At The Jazz Cafe)",
+      "title": "Moon River",
+      "artist": "Frank Ocean",
+      "catalog_id": "1349524898",
+      "query": "Moon River Frank Ocean",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1349524898"
+    },
+    {
+      "title": "Ladies Room",
       "artist": "Olivia Dean",
-      "catalog_id": "1589341730",
-      "query": "Slowly (Live At The Jazz Cafe) Olivia Dean",
+      "catalog_id": "1676252828",
+      "query": "Ladies Room Olivia Dean",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1589341730"
+      "apple_music_url": "https://music.apple.com/us/song/1676252828"
     },
     {
-      "title": "M.K.K",
-      "artist": "Lady Donli",
-      "catalog_id": "1570956622",
-      "query": "M.K.K Lady Donli",
+      "title": "Our Father",
+      "artist": "Greentea Peng",
+      "catalog_id": "1641825478",
+      "query": "Our Father Greentea Peng",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1570956622",
-      "passport_scene": "lagos-alte",
-      "passport_label": "lagos in another dimension",
-      "passport_region": "Nigeria / Ghana"
+      "apple_music_url": "https://music.apple.com/us/song/1641825478",
+      "passport_scene": "uk-neo-soul",
+      "passport_label": "velvet across the pond",
+      "passport_region": "UK"
     },
     {
-      "title": "Sugar Walls",
-      "artist": "Masego",
-      "catalog_id": "1794865634",
-      "query": "Sugar Walls Masego",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1794865634"
+      "title": "Do Right By Me",
+      "artist": "6LACK & Trouble",
+      "catalog_id": "6836598671",
+      "query": "Do Right By Me 6LACK & Trouble",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6836598671"
     },
     {
-      "title": "Touching God (feat. Yebba & Blood Orange)",
+      "title": "Let Me Go",
       "artist": "Daniel Caesar",
-      "catalog_id": "1839352414",
-      "query": "Touching God (feat. Yebba & Blood Orange) Daniel Caesar",
+      "catalog_id": "1681332013",
+      "query": "Let Me Go Daniel Caesar",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1839352414"
+      "apple_music_url": "https://music.apple.com/us/song/1681332013"
     },
     {
-      "title": "C U Girl",
+      "title": "Looks",
       "artist": "Steve Lacy",
-      "catalog_id": "1030015261",
-      "query": "C U Girl Steve Lacy",
+      "catalog_id": "1207820255",
+      "query": "Looks Steve Lacy",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1030015261"
+      "apple_music_url": "https://music.apple.com/us/song/1207820255"
     },
     {
-      "title": "Over My Dead Body",
+      "title": "Circadian Rhythm",
       "artist": "Drake",
-      "catalog_id": "1440642618",
-      "query": "Over My Dead Body Drake",
+      "catalog_id": "1765800235",
+      "query": "Circadian Rhythm Drake",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440642618"
+      "apple_music_url": "https://music.apple.com/us/song/1765800235"
     },
     {
-      "title": "Too many times",
-      "artist": "Jorja Smith",
-      "catalog_id": "1687729773",
-      "query": "Too many times Jorja Smith",
+      "title": "tangerine",
+      "artist": "Kehlani",
+      "catalog_id": "1615644603",
+      "query": "tangerine Kehlani",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1687729773"
+      "apple_music_url": "https://music.apple.com/us/song/1615644603"
     },
     {
-      "title": "Like I Used Too (feat. Timbuktu)",
-      "artist": "Snoh Aalegra",
-      "catalog_id": "1476702125",
-      "query": "Like I Used Too (feat. Timbuktu) Snoh Aalegra",
+      "title": "Mystery Lady (Sego's Remix)",
+      "artist": "Masego",
+      "catalog_id": "1578597906",
+      "query": "Mystery Lady (Sego's Remix) Masego",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1476702125"
+      "apple_music_url": "https://music.apple.com/us/song/1578597906"
     },
     {
-      "title": "Go Outside (feat. Mr Eazi)",
-      "artist": "Nonso Amadi",
-      "catalog_id": "1473378312",
-      "query": "Go Outside (feat. Mr Eazi) Nonso Amadi",
+      "title": "Maya",
+      "artist": "Greentea Peng",
+      "catalog_id": "1561826427",
+      "query": "Maya Greentea Peng",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1473378312",
-      "passport_scene": "lagos-alte",
-      "passport_label": "lagos in another dimension",
-      "passport_region": "Nigeria / Ghana"
+      "apple_music_url": "https://music.apple.com/us/song/1561826427",
+      "passport_scene": "uk-neo-soul",
+      "passport_label": "velvet across the pond",
+      "passport_region": "UK"
     },
     {
-      "title": "No",
+      "title": "Tonight",
       "artist": "Summer Walker",
-      "catalog_id": "1845569495",
-      "query": "No Summer Walker",
+      "catalog_id": "1481606173",
+      "query": "Tonight Summer Walker",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1845569495"
+      "apple_music_url": "https://music.apple.com/us/song/1481606173"
     },
     {
-      "title": "High Luv",
-      "artist": "Victoria Monét",
-      "catalog_id": "1004805415",
-      "query": "High Luv Victoria Monét",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1004805415"
-    },
-    {
-      "title": "NO EVIL",
-      "artist": "SiR",
-      "catalog_id": "1726221783",
-      "query": "NO EVIL SiR",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1726221783"
-    },
-    {
-      "title": "BRB (feat. Pink Sweat$)",
-      "artist": "Mahalia",
-      "catalog_id": "1523907425",
-      "query": "BRB (feat. Pink Sweat$) Mahalia",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1523907425"
-    },
-    {
-      "title": "Must Be Nice (feat. Masego)",
-      "artist": "Joyce Wrice",
-      "catalog_id": "1554530022",
-      "query": "Must Be Nice (feat. Masego) Joyce Wrice",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1554530022"
-    },
-    {
-      "title": "After Hours",
-      "artist": "Boj & Anais Cardot",
-      "catalog_id": "1845118000",
-      "query": "After Hours Boj & Anais Cardot",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1845118000",
-      "passport_scene": "lagos-alte",
-      "passport_label": "lagos in another dimension",
-      "passport_region": "Nigeria / Ghana"
-    },
-    {
-      "title": "Used (feat. Don Toliver)",
-      "artist": "SZA",
-      "catalog_id": "1657869488",
-      "query": "Used (feat. Don Toliver) SZA",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1657869488"
-    },
-    {
-      "title": "Le BOOM Vent Suite",
-      "artist": "Jill Scott",
-      "catalog_id": "6806023978",
-      "query": "Le BOOM Vent Suite Jill Scott",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6806023978"
-    },
-    {
-      "title": "I Can't Breathe",
-      "artist": "H.E.R.",
-      "catalog_id": "1519044485",
-      "query": "I Can't Breathe H.E.R.",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1519044485"
-    },
-    {
-      "title": "Honest.",
-      "artist": "Kiana Ledé",
-      "catalog_id": "1501571783",
-      "query": "Honest. Kiana Ledé",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1501571783"
-    },
-    {
-      "title": "To the Moon",
+      "title": "Girl With the Tattoo Enter.lewd",
       "artist": "Miguel",
-      "catalog_id": "439618082",
-      "query": "To the Moon Miguel",
+      "catalog_id": "439618073",
+      "query": "Girl With the Tattoo Enter.lewd Miguel",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/439618082"
+      "apple_music_url": "https://music.apple.com/us/song/439618073"
     },
     {
-      "title": "Action Boyz (feat. Obongjayar)",
-      "artist": "Boj",
-      "catalog_id": "1660269548",
-      "query": "Action Boyz (feat. Obongjayar) Boj",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1660269548",
-      "passport_scene": "lagos-alte",
-      "passport_label": "lagos in another dimension",
-      "passport_region": "Nigeria / Ghana"
+      "title": "Beautiful Love (feat. BJ the Chicago Kid)",
+      "artist": "Jill Scott",
+      "catalog_id": "6802524159",
+      "query": "Beautiful Love (feat. BJ the Chicago Kid) Jill Scott",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6802524159"
     },
     {
-      "title": "Used To Be",
-      "artist": "Lucky Daye",
-      "catalog_id": "1612505900",
-      "query": "Used To Be Lucky Daye",
+      "title": "Back & Forth",
+      "artist": "Aaliyah",
+      "catalog_id": "254938753",
+      "query": "Back & Forth Aaliyah",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1612505900"
-    },
-    {
-      "title": "i'll be home for christmas",
-      "artist": "Bryson Tiller",
-      "catalog_id": "1595216374",
-      "query": "i'll be home for christmas Bryson Tiller",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1595216374"
-    },
-    {
-      "title": "My Life",
-      "artist": "Erykah Badu",
-      "catalog_id": "1440756138",
-      "query": "My Life Erykah Badu",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440756138"
-    },
-    {
-      "title": "Another Sad Love Song",
-      "artist": "Khalid",
-      "catalog_id": "1200868876",
-      "query": "Another Sad Love Song Khalid",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1200868876"
+      "apple_music_url": "https://music.apple.com/us/song/254938753"
     },
     {
       "title": "Intro",
-      "artist": "Aaliyah",
-      "catalog_id": "254938594",
-      "query": "Intro Aaliyah",
+      "artist": "Lucky Daye",
+      "catalog_id": "1612505701",
+      "query": "Intro Lucky Daye",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/254938594"
+      "apple_music_url": "https://music.apple.com/us/song/1612505701"
     },
     {
-      "title": "WEATHER SONG",
-      "artist": "Tay Iwar",
-      "catalog_id": "1454635463",
-      "query": "WEATHER SONG Tay Iwar",
+      "title": "Braid It Back",
+      "artist": "Pip Millett",
+      "catalog_id": "1570669905",
+      "query": "Braid It Back Pip Millett",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1454635463",
-      "passport_scene": "lagos-alte",
-      "passport_label": "lagos in another dimension",
-      "passport_region": "Nigeria / Ghana"
+      "apple_music_url": "https://music.apple.com/us/song/1570669905",
+      "passport_scene": "uk-neo-soul",
+      "passport_label": "velvet across the pond",
+      "passport_region": "UK"
     },
     {
-      "title": "Know These Things: Shouldn't You (Remastered 2018)",
+      "title": "Dancewitme (Remastered 2021)",
       "artist": "Maxwell",
-      "catalog_id": "1437600328",
-      "query": "Know These Things: Shouldn't You (Remastered 2018) Maxwell",
+      "catalog_id": "308873911",
+      "query": "Dancewitme (Remastered 2021) Maxwell",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1437600328"
+      "apple_music_url": "https://music.apple.com/us/song/308873911"
     },
     {
-      "title": "Deep In The World",
-      "artist": "Ravyn Lenae",
-      "catalog_id": "1619405258",
-      "query": "Deep In The World Ravyn Lenae",
+      "title": "We Might Even Be Falling In Love (Duet)",
+      "artist": "Victoria Monét & Bryson Tiller",
+      "catalog_id": "1767520172",
+      "query": "We Might Even Be Falling In Love (Duet) Victoria Monét & Bryson Tiller",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1619405258"
+      "apple_music_url": "https://music.apple.com/us/song/1767520172"
     },
     {
-      "title": "Roster",
+      "title": "Closet (feat. CUBE)",
+      "artist": "Syd",
+      "catalog_id": "6770776362",
+      "query": "Closet (feat. CUBE) Syd",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6770776362"
+    },
+    {
+      "title": "Higher",
+      "artist": "D'Angelo",
+      "catalog_id": "1440842315",
+      "query": "Higher D'Angelo",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1440842315"
+    },
+    {
+      "title": "Good Morning (feat. Jamma-Dee)",
+      "artist": "Joyce Wrice",
+      "catalog_id": "1232932660",
+      "query": "Good Morning (feat. Jamma-Dee) Joyce Wrice",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1232932660"
+    },
+    {
+      "title": "Start Of The End",
+      "artist": "Pip Millett",
+      "catalog_id": "1501735604",
+      "query": "Start Of The End Pip Millett",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1501735604",
+      "passport_scene": "uk-neo-soul",
+      "passport_label": "velvet across the pond",
+      "passport_region": "UK"
+    },
+    {
+      "title": "Live a Lie",
       "artist": "Jazmine Sullivan",
-      "catalog_id": "1609166763",
-      "query": "Roster Jazmine Sullivan",
+      "catalog_id": "290555308",
+      "query": "Live a Lie Jazmine Sullivan",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1609166763"
+      "apple_music_url": "https://music.apple.com/us/song/290555308"
     },
     {
-      "title": "Which One",
-      "artist": "Drake & Central Cee",
-      "catalog_id": "1828770374",
-      "query": "Which One Drake & Central Cee",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1828770374"
-    },
-    {
-      "title": "Man I Need",
-      "artist": "Olivia Dean",
-      "catalog_id": "1817609509",
-      "query": "Man I Need Olivia Dean",
+      "title": "EX (Acoustic)",
+      "artist": "Kiana Ledé",
+      "catalog_id": "1445094730",
+      "query": "EX (Acoustic) Kiana Ledé",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1817609509"
+      "apple_music_url": "https://music.apple.com/us/song/1445094730"
     },
     {
-      "title": "Alté Cruise (feat. Santi & Zamir Los)",
-      "artist": "Odunsi (The Engine)",
-      "catalog_id": "1438442092",
-      "query": "Alté Cruise (feat. Santi & Zamir Los) Odunsi (The Engine)",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1438442092",
-      "passport_scene": "lagos-alte",
-      "passport_label": "lagos in another dimension",
-      "passport_region": "Nigeria / Ghana"
-    },
-    {
-      "title": "Loose",
-      "artist": "Daniel Caesar",
-      "catalog_id": "1799080780",
-      "query": "Loose Daniel Caesar",
+      "title": "Genius",
+      "artist": "Ravyn Lenae",
+      "catalog_id": "1743852411",
+      "query": "Genius Ravyn Lenae",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1799080780"
+      "apple_music_url": "https://music.apple.com/us/song/1743852411"
     },
     {
-      "title": "Moves",
-      "artist": "6LACK & Jhené Aiko",
-      "catalog_id": "6836598666",
-      "query": "Moves 6LACK & Jhené Aiko",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6836598666"
+      "title": "Love of My Life Worldwide (feat. Queen Latifah, Angie Stone & Bahamadia)",
+      "artist": "Erykah Badu",
+      "catalog_id": "1422627301",
+      "query": "Love of My Life Worldwide (feat. Queen Latifah, Angie Stone & Bahamadia) Erykah Badu",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1422627301"
     },
     {
-      "title": "7969 Santa",
+      "title": "Falling",
+      "artist": "SiR",
+      "catalog_id": "1018395918",
+      "query": "Falling SiR",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1018395918"
+    },
+    {
+      "title": "Amazing Grace",
+      "artist": "Nao",
+      "catalog_id": "1577553535",
+      "query": "Amazing Grace Nao",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1577553535",
+      "passport_scene": "uk-neo-soul",
+      "passport_label": "velvet across the pond",
+      "passport_region": "UK"
+    },
+    {
+      "title": "Give It To Me",
+      "artist": "Miguel",
+      "catalog_id": "1683019058",
+      "query": "Give It To Me Miguel",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1683019058"
+    },
+    {
+      "title": "All Cried Out Redux (feat. Doug E. Fresh)",
+      "artist": "Jill Scott",
+      "catalog_id": "6806023977",
+      "query": "All Cried Out Redux (feat. Doug E. Fresh) Jill Scott",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6806023977"
+    },
+    {
+      "title": "The One",
+      "artist": "Jorja Smith",
+      "catalog_id": "1373567932",
+      "query": "The One Jorja Smith",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1373567932",
+      "passport_scene": "uk-neo-soul",
+      "passport_label": "velvet across the pond",
+      "passport_region": "UK"
+    },
+    {
+      "title": "New Bestie",
       "artist": "Drake",
-      "catalog_id": "1716979126",
-      "query": "7969 Santa Drake",
+      "catalog_id": "6769557062",
+      "query": "New Bestie Drake",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1716979126"
+      "apple_music_url": "https://music.apple.com/us/song/6769557062"
     },
     {
-      "title": "A Couple Minutes (A COLORS SHOW)",
-      "artist": "Olivia Dean & COLORS",
-      "catalog_id": "1862443809",
-      "query": "A Couple Minutes (A COLORS SHOW) Olivia Dean & COLORS",
+      "title": "The Hardest Part (Live At Eventim Apollo)",
+      "artist": "Olivia Dean",
+      "catalog_id": "1781008714",
+      "query": "The Hardest Part (Live At Eventim Apollo) Olivia Dean",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1862443809"
+      "apple_music_url": "https://music.apple.com/us/song/1781008714"
     },
     {
-      "title": "Blame U",
-      "artist": "Odeal",
-      "catalog_id": "1777741395",
-      "query": "Blame U Odeal",
+      "title": "iRRidescent",
+      "artist": "Smino",
+      "catalog_id": "6836766590",
+      "query": "iRRidescent Smino",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6836766590"
+    },
+    {
+      "title": "Death & Taxes",
+      "artist": "Daniel Caesar",
+      "catalog_id": "1799079995",
+      "query": "Death & Taxes Daniel Caesar",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1777741395"
+      "apple_music_url": "https://music.apple.com/us/song/1799079995"
     },
     {
-      "title": "Pink + White",
+      "title": "WWYG (Where Would You Go)",
+      "artist": "6LACK",
+      "catalog_id": "6836082379",
+      "query": "WWYG (Where Would You Go) 6LACK",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6836082379"
+    },
+    {
+      "title": "DIE TRYING",
+      "artist": "PARTYNEXTDOOR, Drake & Yebba",
+      "catalog_id": "6814096109",
+      "query": "DIE TRYING PARTYNEXTDOOR, Drake & Yebba",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6814096109"
+    },
+    {
+      "title": "A Couple Minutes",
+      "artist": "Olivia Dean",
+      "catalog_id": "1817609514",
+      "query": "A Couple Minutes Olivia Dean",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1817609514"
+    },
+    {
+      "title": "Sweet Life",
       "artist": "Frank Ocean",
-      "catalog_id": "1146195714",
-      "query": "Pink + White Frank Ocean",
+      "catalog_id": "1440766146",
+      "query": "Sweet Life Frank Ocean",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1440766146"
+    },
+    {
+      "title": "Coming Home (feat. Jorja Smith)",
+      "artist": "Odeal & Jorja Smith",
+      "catalog_id": "6792506853",
+      "query": "Coming Home (feat. Jorja Smith) Odeal & Jorja Smith",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1146195714"
+      "apple_music_url": "https://music.apple.com/us/song/6792506853"
     }
   ],
   "shortfall": 0,
   "catalog_verified": true,
   "engine_version": "5.6.3",
   "tempo_filter": "disabled_pending_reliable_source",
-  "favorites": 9,
-  "discoveries": 41,
-  "release_discoveries": 1,
-  "explicit_tracks": 15,
-  "naturally_nonexplicit_tracks": 35,
+  "favorites": 6,
+  "discoveries": 44,
+  "release_discoveries": 3,
+  "explicit_tracks": 17,
+  "naturally_nonexplicit_tracks": 33,
   "censored_tracks": 0,
-  "rotation_title": "warm frequencies first light",
+  "rotation_title": "easy does it first light",
   "naming_mood": "after-hours",
   "context_title": "smooth r&b morning",
   "passport_scenes": [
-    "lagos-alte"
+    "uk-neo-soul"
   ],
   "passport_count": 7,
   "passport_target": 7,
