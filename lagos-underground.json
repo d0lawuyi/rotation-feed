@@ -1,0 +1,108 @@
+{
+  "name": "Lagos Underground",
+  "playlist_name": "Lagos Underground",
+  "mix_id": "lagos-2026-12-24-0648",
+  "local_time": "2026-12-24T08:47:39.548150-05:00",
+  "target": 20,
+  "catalog_verified": true,
+  "shortfall": 4,
+  "schema_version": 3,
+  "tracks": [
+    {
+      "title": "Kolomental",
+      "artist": "Mavo",
+      "catalog_id": "1718979909",
+      "query": "Kolomental Mavo"
+    },
+    {
+      "title": "I DON’t MiND (feat. Suono Sai)",
+      "artist": "DaveTheOracle",
+      "catalog_id": "1886797749",
+      "query": "I DON’t MiND (feat. Suono Sai) DaveTheOracle"
+    },
+    {
+      "title": "Hustle",
+      "artist": "Zen Univrse",
+      "catalog_id": "1783498069",
+      "query": "Hustle Zen Univrse"
+    },
+    {
+      "title": "BroKE boYs!",
+      "artist": "adlomooba & scottyolorin",
+      "catalog_id": "1784360278",
+      "query": "BroKE boYs! adlomooba & scottyolorin"
+    },
+    {
+      "title": "Chose Me",
+      "artist": "Famous Pluto & Zaylevelten",
+      "catalog_id": "6767193828",
+      "query": "Chose Me Famous Pluto & Zaylevelten"
+    },
+    {
+      "title": "Addicted",
+      "artist": "Ayjay bobo",
+      "catalog_id": "6783080824",
+      "query": "Addicted Ayjay bobo"
+    },
+    {
+      "title": "Expensive Shit",
+      "artist": "Mavo",
+      "catalog_id": "1736211137",
+      "query": "Expensive Shit Mavo"
+    },
+    {
+      "title": "Sam Loco",
+      "artist": "R33NZO & Khaid",
+      "catalog_id": "6812892468",
+      "query": "Sam Loco R33NZO & Khaid"
+    },
+    {
+      "title": "Bobo (Try)",
+      "artist": "Zen Univrse",
+      "catalog_id": "1808662169",
+      "query": "Bobo (Try) Zen Univrse"
+    },
+    {
+      "title": "Wassup",
+      "artist": "Txmmyily",
+      "catalog_id": "6767054655",
+      "query": "Wassup Txmmyily"
+    },
+    {
+      "title": "watching me",
+      "artist": "Zaylevelten",
+      "catalog_id": "1794405151",
+      "query": "watching me Zaylevelten"
+    },
+    {
+      "title": "osas ighodaro",
+      "artist": "ARTSALGHUL",
+      "catalog_id": "1810315663",
+      "query": "osas ighodaro ARTSALGHUL"
+    },
+    {
+      "title": "MY HUSTLE",
+      "artist": "scottyolorin",
+      "catalog_id": "1849926691",
+      "query": "MY HUSTLE scottyolorin"
+    },
+    {
+      "title": "ROCK$TA LIVIN",
+      "artist": "R33NZO",
+      "catalog_id": "1852323852",
+      "query": "ROCK$TA LIVIN R33NZO"
+    },
+    {
+      "title": "Yes(Crazy)",
+      "artist": "DaveTheOracle",
+      "catalog_id": "1857483136",
+      "query": "Yes(Crazy) DaveTheOracle"
+    },
+    {
+      "title": ".alhaji.",
+      "artist": "ARTSALGHUL",
+      "catalog_id": "1851896240",
+      "query": ".alhaji. ARTSALGHUL"
+    }
+  ]
+}
