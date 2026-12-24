@@ -1,13 +1,19 @@
 {
   "name": "Lagos Underground",
   "playlist_name": "Lagos Underground",
-  "mix_id": "lagos-2026-12-24-1012",
-  "local_time": "2026-12-24T10:21:10.608286-05:00",
+  "mix_id": "lagos-2026-12-24-1336",
+  "local_time": "2026-12-24T13:45:41.098130-05:00",
   "target": 20,
   "catalog_verified": true,
   "shortfall": 4,
   "schema_version": 3,
   "tracks": [
+    {
+      "title": "Make Sense",
+      "artist": "Zaylevelten",
+      "catalog_id": "6838872172",
+      "query": "Make Sense Zaylevelten"
+    },
     {
       "title": "Kolomental",
       "artist": "Mavo",
@@ -33,16 +39,16 @@
       "query": "BroKE boYs! adlomooba & scottyolorin"
     },
     {
-      "title": "Chose Me",
-      "artist": "Famous Pluto & Zaylevelten",
-      "catalog_id": "6767193828",
-      "query": "Chose Me Famous Pluto & Zaylevelten"
-    },
-    {
       "title": "Addicted",
       "artist": "Ayjay bobo",
       "catalog_id": "6783080824",
       "query": "Addicted Ayjay bobo"
+    },
+    {
+      "title": "Chose Me",
+      "artist": "Famous Pluto & Zaylevelten",
+      "catalog_id": "6767193828",
+      "query": "Chose Me Famous Pluto & Zaylevelten"
     },
     {
       "title": "Expensive Shit",
@@ -63,22 +69,16 @@
       "query": "Bobo (Try) Zen Univrse"
     },
     {
-      "title": "Wassup",
-      "artist": "Txmmyily",
-      "catalog_id": "6767054655",
-      "query": "Wassup Txmmyily"
-    },
-    {
-      "title": "watching me",
-      "artist": "Zaylevelten",
-      "catalog_id": "1794405151",
-      "query": "watching me Zaylevelten"
-    },
-    {
       "title": "osas ighodaro",
       "artist": "ARTSALGHUL",
       "catalog_id": "1810315663",
       "query": "osas ighodaro ARTSALGHUL"
+    },
+    {
+      "title": "Wassup",
+      "artist": "Txmmyily",
+      "catalog_id": "6767054655",
+      "query": "Wassup Txmmyily"
     },
     {
       "title": "MY HUSTLE",
@@ -87,16 +87,16 @@
       "query": "MY HUSTLE scottyolorin"
     },
     {
-      "title": "ROCK$TA LIVIN",
-      "artist": "R33NZO",
-      "catalog_id": "1852323852",
-      "query": "ROCK$TA LIVIN R33NZO"
-    },
-    {
       "title": "Yes(Crazy)",
       "artist": "DaveTheOracle",
       "catalog_id": "1857483136",
       "query": "Yes(Crazy) DaveTheOracle"
+    },
+    {
+      "title": "ROCK$TA LIVIN",
+      "artist": "R33NZO",
+      "catalog_id": "1852323852",
+      "query": "ROCK$TA LIVIN R33NZO"
     },
     {
       "title": ".alhaji.",
