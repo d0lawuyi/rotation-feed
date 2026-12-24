@@ -1,412 +1,412 @@
 {
-  "name": "Morning Therapy",
-  "local_time": "2026-12-24T08:47:39.548150-05:00",
+  "name": "Midday Afro",
+  "local_time": "2026-12-24T10:21:10.608286-05:00",
   "target": 50,
-  "mix_id": "2026-12-24-0648",
-  "playlist_name": "no sitting down first light",
-  "valid_from": "2026-12-24T06:48:00-05:00",
-  "expires_at": "2026-12-24T10:12:00-05:00",
+  "mix_id": "2026-12-24-1012",
+  "playlist_name": "in my element sunrise",
+  "valid_from": "2026-12-24T10:12:00-05:00",
+  "expires_at": "2026-12-24T13:36:00-05:00",
   "schema_version": 3,
   "tracks": [
     {
-      "title": "Butterfly",
-      "artist": "MDU aka TRP & Bongza",
-      "catalog_id": "1508309007",
-      "query": "Butterfly MDU aka TRP & Bongza",
+      "title": "Xigubu (feat. Miss Hilary, BlackMyth & Em-One)",
+      "artist": "Aymos",
+      "catalog_id": "1872774468",
+      "query": "Xigubu (feat. Miss Hilary, BlackMyth & Em-One) Aymos",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1508309007"
+      "apple_music_url": "https://music.apple.com/us/song/1872774468"
     },
     {
-      "title": "Imithandazo (Baba Izwa) [feat. MaWhoo & Bongo 039]",
-      "artist": "JAZZWRLD, Nkosazana Daughter, Thukuthela & Nontokozo Mkhize",
-      "catalog_id": "6837216895",
-      "query": "Imithandazo (Baba Izwa) [feat. MaWhoo & Bongo 039] JAZZWRLD, Nkosazana Daughter, Thukuthela & Nontokozo Mkhize",
+      "title": "Iqiniso",
+      "artist": "Chlè",
+      "catalog_id": "1837037960",
+      "query": "Iqiniso Chlè",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6837216895"
+      "apple_music_url": "https://music.apple.com/us/song/1837037960"
     },
     {
-      "title": "ZAMAR PRAISE",
-      "artist": "Artwork Sounds & Dark Horse",
-      "catalog_id": "1887626120",
-      "query": "ZAMAR PRAISE Artwork Sounds & Dark Horse",
+      "title": "Amandla (feat. Dj Stokie, Sobzeen, Faith Strings & Smavesh)",
+      "artist": "Zee_nhle",
+      "catalog_id": "1835630577",
+      "query": "Amandla (feat. Dj Stokie, Sobzeen, Faith Strings & Smavesh) Zee_nhle",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1887626120"
+      "apple_music_url": "https://music.apple.com/us/song/1835630577"
     },
     {
-      "title": "Ngimbonile (feat. De Rose)",
-      "artist": "Tycoon & Babalwa M",
-      "catalog_id": "6763086665",
-      "query": "Ngimbonile (feat. De Rose) Tycoon & Babalwa M",
+      "title": "Gijima (feat. Zawadi Yamungu & Sipho Magudulela)",
+      "artist": "De Mthuda",
+      "catalog_id": "1807318515",
+      "query": "Gijima (feat. Zawadi Yamungu & Sipho Magudulela) De Mthuda",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6763086665"
+      "apple_music_url": "https://music.apple.com/us/song/1807318515"
     },
     {
-      "title": "Daily Paper (feat. Papa Ghana)",
-      "artist": "Thuto The Human, KMAT & DBN Gogo",
-      "catalog_id": "1817981953",
-      "query": "Daily Paper (feat. Papa Ghana) Thuto The Human, KMAT & DBN Gogo",
+      "title": "Uyadlala (feat. Sykes, Zeh McGeba, GL_Ceejay & Orchid MusiQ)",
+      "artist": "Benny Maverick",
+      "catalog_id": "1844671604",
+      "query": "Uyadlala (feat. Sykes, Zeh McGeba, GL_Ceejay & Orchid MusiQ) Benny Maverick",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1817981953"
+      "apple_music_url": "https://music.apple.com/us/song/1844671604"
     },
     {
-      "title": "Zinyanya Zami (feat. Stacy)",
-      "artist": "Omit ST, MaWhoo & Sfarzo Rtee",
-      "catalog_id": "1817915882",
-      "query": "Zinyanya Zami (feat. Stacy) Omit ST, MaWhoo & Sfarzo Rtee",
+      "title": "Zama Zama (feat. Leemckrazy)",
+      "artist": "Vigro Deep",
+      "catalog_id": "1841598884",
+      "query": "Zama Zama (feat. Leemckrazy) Vigro Deep",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1817915882"
+      "apple_music_url": "https://music.apple.com/us/song/1841598884"
     },
     {
-      "title": "Hola Mamacita",
-      "artist": "Justin99",
-      "catalog_id": "1879731999",
-      "query": "Hola Mamacita Justin99",
+      "title": "Umhlaba (feat. Russell Zuma & Sipho Magudulela)",
+      "artist": "Soa Mattrix",
+      "catalog_id": "1858519450",
+      "query": "Umhlaba (feat. Russell Zuma & Sipho Magudulela) Soa Mattrix",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1879731999"
+      "apple_music_url": "https://music.apple.com/us/song/1858519450"
     },
     {
-      "title": "Ke Wave",
-      "artist": "EeQue, Pcee & Royal Musiq",
-      "catalog_id": "1833586040",
-      "query": "Ke Wave EeQue, Pcee & Royal Musiq",
+      "title": "Ngimtholile (feat. ZEENHLE, Tracy, Thatohatsi & Toby Franco)",
+      "artist": "MDU aka TRP",
+      "catalog_id": "1816152943",
+      "query": "Ngimtholile (feat. ZEENHLE, Tracy, Thatohatsi & Toby Franco) MDU aka TRP",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1816152943"
+    },
+    {
+      "title": "Eningi (Remix) [feat. Njelic, GL_Ceejay, Mthunzi, Mkeyz & Simmy]",
+      "artist": "Kabza De Small",
+      "catalog_id": "1823042233",
+      "query": "Eningi (Remix) [feat. Njelic, GL_Ceejay, Mthunzi, Mkeyz & Simmy] Kabza De Small",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1823042233"
+    },
+    {
+      "title": "Simi Kanje (feat. Focalistic & Mas Musiq)",
+      "artist": "Daliwonga",
+      "catalog_id": "6785800259",
+      "query": "Simi Kanje (feat. Focalistic & Mas Musiq) Daliwonga",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6785800259"
+    },
+    {
+      "title": "Akuvumi (feat. Sipho Magudulela)",
+      "artist": "Dj Stokie & Eemoh",
+      "catalog_id": "1850638096",
+      "query": "Akuvumi (feat. Sipho Magudulela) Dj Stokie & Eemoh",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1850638096"
+    },
+    {
+      "title": "Thobela",
+      "artist": "Stixx & Babalwa M",
+      "catalog_id": "1769621741",
+      "query": "Thobela Stixx & Babalwa M",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1769621741"
+    },
+    {
+      "title": "Gama Lami (feat. Lawd Weezy, Vyno Miller & Xolani Guitars )",
+      "artist": "Mas Musiq & Thatohatsi",
+      "catalog_id": "1858517809",
+      "query": "Gama Lami (feat. Lawd Weezy, Vyno Miller & Xolani Guitars ) Mas Musiq & Thatohatsi",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1858517809"
+    },
+    {
+      "title": "Stance",
+      "artist": "Al Xapo, Benzoo & Optimist Music ZA",
+      "catalog_id": "1869768446",
+      "query": "Stance Al Xapo, Benzoo & Optimist Music ZA",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1869768446"
+    },
+    {
+      "title": "Yi Problem (feat. Scotts Maphuma)",
+      "artist": "ShaunMusiq & Mbuxx",
+      "catalog_id": "1843066711",
+      "query": "Yi Problem (feat. Scotts Maphuma) ShaunMusiq & Mbuxx",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1843066711"
+    },
+    {
+      "title": "Cel' Uk'buza (feat. Ciniso)",
+      "artist": "Dj Jaivane, BitterSoul, Wesley Keys & Tots SA",
+      "catalog_id": "1889521712",
+      "query": "Cel' Uk'buza (feat. Ciniso) Dj Jaivane, BitterSoul, Wesley Keys & Tots SA",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1889521712"
+    },
+    {
+      "title": "uMakhelwane (feat. Ciniso & Pale Moloi)",
+      "artist": "sami kay, Misokuhle & MSA",
+      "catalog_id": "1872115908",
+      "query": "uMakhelwane (feat. Ciniso & Pale Moloi) sami kay, Misokuhle & MSA",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1872115908"
+    },
+    {
+      "title": "Okubi (feat. Major League Djz, Ranger & Royce77)",
+      "artist": "Piano City, Nontokozo Mkhize & Kelvin Momo",
+      "catalog_id": "1834639985",
+      "query": "Okubi (feat. Major League Djz, Ranger & Royce77) Piano City, Nontokozo Mkhize & Kelvin Momo",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1834639985"
+    },
+    {
+      "title": "Wave",
+      "artist": "UNLIMITED SOUL & GiftLunga",
+      "catalog_id": "1832528761",
+      "query": "Wave UNLIMITED SOUL & GiftLunga",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1832528761"
+    },
+    {
+      "title": "Amapholas (feat. Mr JazziQ)",
+      "artist": "Sam Deep & Zuma",
+      "catalog_id": "1780327891",
+      "query": "Amapholas (feat. Mr JazziQ) Sam Deep & Zuma",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1780327891"
+    },
+    {
+      "title": "Nomoro 2 (Dlala) [feat. LeeMcKrazy & Tango Supreme]",
+      "artist": "Cyfred, Sayfar & CowBoii",
+      "catalog_id": "1848909532",
+      "query": "Nomoro 2 (Dlala) [feat. LeeMcKrazy & Tango Supreme] Cyfred, Sayfar & CowBoii",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1848909532"
+    },
+    {
+      "title": "Sukumemeza",
+      "artist": "Maline Aura, DJ 2K, DJ Maphorisa & Mluusician",
+      "catalog_id": "6762751233",
+      "query": "Sukumemeza Maline Aura, DJ 2K, DJ Maphorisa & Mluusician",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6762751233"
+    },
+    {
+      "title": "On The Floor",
+      "artist": "Sir Trill & King P",
+      "catalog_id": "1840907827",
+      "query": "On The Floor Sir Trill & King P",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1840907827"
+    },
+    {
+      "title": "Dibiri Dikae (feat. KayGee Muziq, Ras Chief, Double DB, Tkay Music, Skxyy, EzzyMusica & DJ Kgauza)",
+      "artist": "SdoDiRoba, Official Bangal Baffallo, Farrian Samusa & YOUR.BOY.OFFICIAL",
+      "catalog_id": "1865193057",
+      "query": "Dibiri Dikae (feat. KayGee Muziq, Ras Chief, Double DB, Tkay Music, Skxyy, EzzyMusica & DJ Kgauza) SdoDiRoba, Official Bangal Baffallo, Farrian Samusa & YOUR.BOY.OFFICIAL",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1833586040"
+      "apple_music_url": "https://music.apple.com/us/song/1865193057"
     },
     {
-      "title": "Sweety My Loving (feat. Ndibo Ndibs & Djy Zan SA)",
-      "artist": "Mellow & Sleazy & Tman Xpress",
-      "catalog_id": "1876877971",
-      "query": "Sweety My Loving (feat. Ndibo Ndibs & Djy Zan SA) Mellow & Sleazy & Tman Xpress",
+      "title": "Bo Lavo 10.9",
+      "artist": "Bukzin Keyz, Felo Le Tee & Tman Xpress",
+      "catalog_id": "1840114378",
+      "query": "Bo Lavo 10.9 Bukzin Keyz, Felo Le Tee & Tman Xpress",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1876877971"
+      "apple_music_url": "https://music.apple.com/us/song/1840114378"
     },
     {
-      "title": "Mzala (feat. Tango Supreme)",
-      "artist": "Shakes & Les & Zee Nxumalo",
-      "catalog_id": "1884575888",
-      "query": "Mzala (feat. Tango Supreme) Shakes & Les & Zee Nxumalo",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1884575888"
-    },
-    {
-      "title": "Khona Remake (feat. Xelimpilo, Ceeka RSA, Pcee, Leemckrazy, DJ Exit, Tyrone Dee & DJ Maphorisa)",
-      "artist": "Khalil Harrison & Tyler ICU",
-      "catalog_id": "1779901881",
-      "query": "Khona Remake (feat. Xelimpilo, Ceeka RSA, Pcee, Leemckrazy, DJ Exit, Tyrone Dee & DJ Maphorisa) Khalil Harrison & Tyler ICU",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1779901881"
-    },
-    {
-      "title": "Turn Down for What",
-      "artist": "DJ Snake & Lil Jon",
-      "catalog_id": "786489670",
-      "query": "Turn Down for What DJ Snake & Lil Jon",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/786489670"
-    },
-    {
-      "title": "WHITE LAMBO",
-      "artist": "Shoday",
-      "catalog_id": "6827188027",
-      "query": "WHITE LAMBO Shoday",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6827188027"
-    },
-    {
-      "title": "Unavailable",
-      "artist": "Spyro",
-      "catalog_id": "6775555802",
-      "query": "Unavailable Spyro",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6775555802"
-    },
-    {
-      "title": "Too Many",
-      "artist": "Bayanni",
-      "catalog_id": "6828647583",
-      "query": "Too Many Bayanni",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6828647583"
-    },
-    {
-      "title": "Scumbag",
-      "artist": "Qing Madi",
-      "catalog_id": "1833108099",
-      "query": "Scumbag Qing Madi",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1833108099"
-    },
-    {
-      "title": "Romantic (feat. Singah & Savara)",
-      "artist": "Krizbeatz",
-      "catalog_id": "1840529714",
-      "query": "Romantic (feat. Singah & Savara) Krizbeatz",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1840529714"
-    },
-    {
-      "title": "Worry",
-      "artist": "Yemi Alade & FAVE",
-      "catalog_id": "1840186455",
-      "query": "Worry Yemi Alade & FAVE",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1840186455"
-    },
-    {
-      "title": "Melanin",
-      "artist": "Balloranking & Oxlade",
-      "catalog_id": "1883967796",
-      "query": "Melanin Balloranking & Oxlade",
+      "title": "Head Movement",
+      "artist": "Ez Maestro & M00tion",
+      "catalog_id": "1891164812",
+      "query": "Head Movement Ez Maestro & M00tion",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1883967796"
+      "apple_music_url": "https://music.apple.com/us/song/1891164812"
     },
     {
-      "title": "E No Easy",
-      "artist": "Sarkodie & DopeNation",
-      "catalog_id": "6790849638",
-      "query": "E No Easy Sarkodie & DopeNation",
+      "title": "Ucingo (feat. Kabza De Small & Shakes & Les)",
+      "artist": "Zee Nxumalo, SLY & Gl_Ceejay",
+      "catalog_id": "1775204979",
+      "query": "Ucingo (feat. Kabza De Small & Shakes & Les) Zee Nxumalo, SLY & Gl_Ceejay",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1775204979"
+    },
+    {
+      "title": "⁠Dubula (feat. Mellow & Sleazy & Colkaze)",
+      "artist": "Toss, Scotts Maphuma & LastBornDiroba",
+      "catalog_id": "1849700686",
+      "query": "⁠Dubula (feat. Mellow & Sleazy & Colkaze) Toss, Scotts Maphuma & LastBornDiroba",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1849700686"
+    },
+    {
+      "title": "Ngbambe Duze (feat. MFR Souls & DJ Maphorisa)",
+      "artist": "Maero, Boohle & Lastborn",
+      "catalog_id": "1871124598",
+      "query": "Ngbambe Duze (feat. MFR Souls & DJ Maphorisa) Maero, Boohle & Lastborn",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1871124598"
+    },
+    {
+      "title": "Connecta (feat. Ceeka RSA & Al Xapo)",
+      "artist": "Khalil Harrison, Leemckrazy, DBN Gogo & Tyler ICU",
+      "catalog_id": "1848331015",
+      "query": "Connecta (feat. Ceeka RSA & Al Xapo) Khalil Harrison, Leemckrazy, DBN Gogo & Tyler ICU",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1848331015"
+    },
+    {
+      "title": "Basela (feat. Ceehle & Sims Noreng)",
+      "artist": "DJ Tshegu, Focalistic, Ch'cco & Nkosazana Daughter",
+      "catalog_id": "1829949492",
+      "query": "Basela (feat. Ceehle & Sims Noreng) DJ Tshegu, Focalistic, Ch'cco & Nkosazana Daughter",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1829949492"
+    },
+    {
+      "title": "ZEP (feat. Uncool MC)",
+      "artist": "DJ Smallz, ZinedinexSguche & 031choppa",
+      "catalog_id": "1856865214",
+      "query": "ZEP (feat. Uncool MC) DJ Smallz, ZinedinexSguche & 031choppa",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1856865214"
+    },
+    {
+      "title": "You Try",
+      "artist": "Yumbs & Simmy",
+      "catalog_id": "1844846149",
+      "query": "You Try Yumbs & Simmy",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1844846149"
+    },
+    {
+      "title": "Tobetsa 3.0 (feat. ShaunMusiq & Ftears)",
+      "artist": "Myztro & Leehleza",
+      "catalog_id": "1852768647",
+      "query": "Tobetsa 3.0 (feat. ShaunMusiq & Ftears) Myztro & Leehleza",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1852768647"
+    },
+    {
+      "title": "Circle Bigger (feat. Don Deeya & thesiix)",
+      "artist": "Mr JazziQ, Magwe ZA & Lemaza",
+      "catalog_id": "6824944695",
+      "query": "Circle Bigger (feat. Don Deeya & thesiix) Mr JazziQ, Magwe ZA & Lemaza",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6824944695"
+    },
+    {
+      "title": "Too Cool",
+      "artist": "Uncle Waffles, Royal Musiq & Shoes Meister",
+      "catalog_id": "6765546333",
+      "query": "Too Cool Uncle Waffles, Royal Musiq & Shoes Meister",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6765546333"
+    },
+    {
+      "title": "Fast Fast (feat. Roscosteazy, Optimist Music ZA & JussGigi)",
+      "artist": "031choppa, Al Xapo & Benzoo",
+      "catalog_id": "1887543866",
+      "query": "Fast Fast (feat. Roscosteazy, Optimist Music ZA & JussGigi) 031choppa, Al Xapo & Benzoo",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6790849638"
+      "apple_music_url": "https://music.apple.com/us/song/1887543866"
     },
     {
-      "title": "Jaiye Foreign",
-      "artist": "Tiwa Savage & Zinoleesky",
-      "catalog_id": "1637511266",
-      "query": "Jaiye Foreign Tiwa Savage & Zinoleesky",
+      "title": "Phephisa",
+      "artist": "Stixx, Nvcho & Babalwa M",
+      "catalog_id": "1777777446",
+      "query": "Phephisa Stixx, Nvcho & Babalwa M",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1637511266"
+      "apple_music_url": "https://music.apple.com/us/song/1777777446"
     },
     {
-      "title": "My Woman, My Everything (feat. Wandecoal)",
-      "artist": "Patoranking",
-      "catalog_id": "1012044350",
-      "query": "My Woman, My Everything (feat. Wandecoal) Patoranking",
+      "title": "Thandaza",
+      "artist": "Sam Deep & Thatohatsi",
+      "catalog_id": "1856719720",
+      "query": "Thandaza Sam Deep & Thatohatsi",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1012044350"
+      "apple_music_url": "https://music.apple.com/us/song/1856719720"
     },
     {
-      "title": "Nobody",
-      "artist": "DJ Neptune, Joeboy & Mr Eazi",
-      "catalog_id": "1498502665",
-      "query": "Nobody DJ Neptune, Joeboy & Mr Eazi",
+      "title": "Ngizojabula (feat. Cuba beats)",
+      "artist": "Visca & Zee_nhle",
+      "catalog_id": "1811332170",
+      "query": "Ngizojabula (feat. Cuba beats) Visca & Zee_nhle",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1498502665"
+      "apple_music_url": "https://music.apple.com/us/song/1811332170"
     },
     {
-      "title": "Amina",
-      "artist": "Camidoh",
-      "catalog_id": "6808773446",
-      "query": "Amina Camidoh",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6808773446"
-    },
-    {
-      "title": "Yataniua (feat. Diamond Platnumz)",
-      "artist": "Mbosso",
-      "catalog_id": "1649529484",
-      "query": "Yataniua (feat. Diamond Platnumz) Mbosso",
+      "title": "Mabebuza (Mdu aka TRP Remix)",
+      "artist": "Maline Aura, Drega & MDU aka TRP",
+      "catalog_id": "1830447091",
+      "query": "Mabebuza (Mdu aka TRP Remix) Maline Aura, Drega & MDU aka TRP",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1649529484"
+      "apple_music_url": "https://music.apple.com/us/song/1830447091"
     },
     {
-      "title": "Loyal",
-      "artist": "Diamond Platnumz",
-      "catalog_id": "1612466830",
-      "query": "Loyal Diamond Platnumz",
+      "title": "Maspala Bomdantso (feat. Mas Musiq & Lawd Weezy)",
+      "artist": "Aymos",
+      "catalog_id": "1821312584",
+      "query": "Maspala Bomdantso (feat. Mas Musiq & Lawd Weezy) Aymos",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1612466830"
+      "apple_music_url": "https://music.apple.com/us/song/1821312584"
     },
     {
-      "title": "Love Doc",
-      "artist": "MOLIY",
-      "catalog_id": "1647065737",
-      "query": "Love Doc MOLIY",
+      "title": "Kunzima (feat. ZEENHLE & Mr. Maker)",
+      "artist": "Sobzeen & Dj Stokie",
+      "catalog_id": "1797544991",
+      "query": "Kunzima (feat. ZEENHLE & Mr. Maker) Sobzeen & Dj Stokie",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1647065737"
+      "apple_music_url": "https://music.apple.com/us/song/1797544991"
     },
     {
-      "title": "Waka",
-      "artist": "Karyendasoul",
-      "catalog_id": "1611047645",
-      "query": "Waka Karyendasoul",
+      "title": "Amanxeba",
+      "artist": "sami kay & Misokuhle",
+      "catalog_id": "1828320975",
+      "query": "Amanxeba sami kay & Misokuhle",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1611047645"
+      "apple_music_url": "https://music.apple.com/us/song/1828320975"
     },
     {
-      "title": "S.O.A",
-      "artist": "Argento Dust",
-      "catalog_id": "1611048279",
-      "query": "S.O.A Argento Dust",
+      "title": "Amalanga (feat. TO Starquality, Chley & Kabza De Small)",
+      "artist": "Mas Musiq, Lawd Weezy & DJ Maphorisa",
+      "catalog_id": "1763184950",
+      "query": "Amalanga (feat. TO Starquality, Chley & Kabza De Small) Mas Musiq, Lawd Weezy & DJ Maphorisa",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1611048279"
+      "apple_music_url": "https://music.apple.com/us/song/1763184950"
     },
     {
-      "title": "Killa Vibe",
-      "artist": "Tom & Collins",
-      "catalog_id": "6825105472",
-      "query": "Killa Vibe Tom & Collins",
+      "title": "Remember",
+      "artist": "Tman Xpress & Mellow & Sleazy",
+      "catalog_id": "6771270818",
+      "query": "Remember Tman Xpress & Mellow & Sleazy",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6825105472"
+      "apple_music_url": "https://music.apple.com/us/song/6771270818"
     },
     {
-      "title": "Fire in the Rain (feat. Kranium)",
-      "artist": "Masicka",
-      "catalog_id": "1555057852",
-      "query": "Fire in the Rain (feat. Kranium) Masicka",
+      "title": "Hello",
+      "artist": "Murumba Pitch & Kelvin Momo",
+      "catalog_id": "1805673654",
+      "query": "Hello Murumba Pitch & Kelvin Momo",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1555057852"
+      "apple_music_url": "https://music.apple.com/us/song/1805673654"
     },
     {
-      "title": "Whap Whap (feat. F.S.)",
-      "artist": "Skillibeng",
-      "catalog_id": "1622883708",
-      "query": "Whap Whap (feat. F.S.) Skillibeng",
+      "title": "Ngikhumbula (feat. Khathapillar)",
+      "artist": "Soa Mattrix & Bassie",
+      "catalog_id": "6763312969",
+      "query": "Ngikhumbula (feat. Khathapillar) Soa Mattrix & Bassie",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1622883708"
+      "apple_music_url": "https://music.apple.com/us/song/6763312969"
     },
     {
-      "title": "Isthunzi",
-      "artist": "Kususa",
-      "catalog_id": "1645696033",
-      "query": "Isthunzi Kususa",
+      "title": "Umusa",
+      "artist": "Nobuhle & Kabza De Small",
+      "catalog_id": "1814230843",
+      "query": "Umusa Nobuhle & Kabza De Small",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1645696033"
+      "apple_music_url": "https://music.apple.com/us/song/1814230843"
     },
     {
-      "title": "Mdantso Nyana (feat. Leemckrazy & Macdeedozer)",
-      "artist": "CowBoii, Fada Figa & Papiki",
-      "catalog_id": "1819563465",
-      "query": "Mdantso Nyana (feat. Leemckrazy & Macdeedozer) CowBoii, Fada Figa & Papiki",
+      "title": "Gijima (feat. CowBoii, Mdeshkayro & Mellow & Sleazy)",
+      "artist": "Scotts Maphuma & Bob Mabena",
+      "catalog_id": "1883722755",
+      "query": "Gijima (feat. CowBoii, Mdeshkayro & Mellow & Sleazy) Scotts Maphuma & Bob Mabena",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1819563465"
-    },
-    {
-      "title": "Godzilla",
-      "artist": "King Deetoy, Kabza De Small & DJ Maphorisa",
-      "catalog_id": "1679940248",
-      "query": "Godzilla King Deetoy, Kabza De Small & DJ Maphorisa",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1679940248"
-    },
-    {
-      "title": "Amazonia",
-      "artist": "Sparrow & Barbossa & Noah Leon",
-      "catalog_id": "1858732856",
-      "query": "Amazonia Sparrow & Barbossa & Noah Leon",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1858732856"
-    },
-    {
-      "title": "Secret ID",
-      "artist": "Moojo & Da Capo",
-      "catalog_id": "1694375986",
-      "query": "Secret ID Moojo & Da Capo",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1694375986"
-    },
-    {
-      "title": "Run Like Water",
-      "artist": "Bien",
-      "catalog_id": "6822410192",
-      "query": "Run Like Water Bien",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6822410192"
-    },
-    {
-      "title": "Location",
-      "artist": "WurlD & Sarz",
-      "catalog_id": "1817986032",
-      "query": "Location WurlD & Sarz",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1817986032"
-    },
-    {
-      "title": "PARTY",
-      "artist": "Didi B & Davido",
-      "catalog_id": "6825864313",
-      "query": "PARTY Didi B & Davido",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6825864313"
-    },
-    {
-      "title": "Nayvee's Prayer",
-      "artist": "DJ Zinhle, Nayvee Womculo & Young Stunna",
-      "catalog_id": "6813137805",
-      "query": "Nayvee's Prayer DJ Zinhle, Nayvee Womculo & Young Stunna",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6813137805"
-    },
-    {
-      "title": "Fever",
-      "artist": "Vybz Kartel",
-      "catalog_id": "1106569252",
-      "query": "Fever Vybz Kartel",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1106569252"
-    },
-    {
-      "title": "Best Move",
-      "artist": "Prince Swanny",
-      "catalog_id": "1642205192",
-      "query": "Best Move Prince Swanny",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1642205192"
-    },
-    {
-      "title": "Steady",
-      "artist": "Wizkid",
-      "catalog_id": "1581003919",
-      "query": "Steady Wizkid",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1581003919"
-    },
-    {
-      "title": "ON GOD",
-      "artist": "Shatta Wale",
-      "catalog_id": "1802773961",
-      "query": "ON GOD Shatta Wale",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1802773961"
-    },
-    {
-      "title": "Mad over You",
-      "artist": "Runtown",
-      "catalog_id": "1563795459",
-      "query": "Mad over You Runtown",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1563795459"
-    },
-    {
-      "title": "Top Mama",
-      "artist": "SPINALL, Reekado Banks, Phyno & Ntosh Gazi",
-      "catalog_id": "1686434760",
-      "query": "Top Mama SPINALL, Reekado Banks, Phyno & Ntosh Gazi",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1686434760"
-    },
-    {
-      "title": "KOLO (feat. Oxlade)",
-      "artist": "Ice Prince",
-      "catalog_id": "1556349588",
-      "query": "KOLO (feat. Oxlade) Ice Prince",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1556349588"
-    },
-    {
-      "title": "Fine Wine (feat. King Promise & Joeboy)",
-      "artist": "R2Bees",
-      "catalog_id": "1570799178",
-      "query": "Fine Wine (feat. King Promise & Joeboy) R2Bees",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1570799178"
-    },
-    {
-      "title": "Way Too Big",
-      "artist": "Burna Boy",
-      "catalog_id": "1527514864",
-      "query": "Way Too Big Burna Boy",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1527514864"
+      "apple_music_url": "https://music.apple.com/us/song/1883722755"
     }
   ],
   "shortfall": 0,
@@ -415,10 +415,10 @@
   "tempo_filter": "Measured BPM preferred where available. Unknown tempo allowed.",
   "favorites": 0,
   "discoveries": 50,
-  "release_discoveries": 2,
-  "explicit_tracks": 6,
-  "naturally_nonexplicit_tracks": 44,
+  "release_discoveries": 0,
+  "explicit_tracks": 3,
+  "naturally_nonexplicit_tracks": 47,
   "censored_tracks": 0,
-  "rotation_title": "no sitting down first light",
-  "naming_mood": "outside-tonight"
+  "rotation_title": "in my element sunrise",
+  "naming_mood": "amapiano"
 }
