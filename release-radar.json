@@ -1,12 +1,66 @@
 {
   "name": "Friday Release Radar",
-  "playlist_name": "ROTATION | Release Radar | Dec 18",
-  "mix_id": "radar-2026-12-18",
-  "local_time": "2026-12-18T00:41:17.862249-05:00",
+  "playlist_name": "ROTATION | Release Radar | Dec 25",
+  "mix_id": "radar-2026-12-25",
+  "local_time": "2026-12-25T00:06:53.928232-05:00",
   "target": 20,
   "catalog_verified": true,
-  "shortfall": 0,
+  "shortfall": 2,
   "tracks": [
+    {
+      "title": "Intro (Red Bull Symphonic) [feat. Lebohang Masango] [Live]",
+      "artist": "Kelvin Momo, Adam Howard & Egoli Symphonic Orchestra",
+      "catalog_id": "6850398416",
+      "query": "Intro (Red Bull Symphonic) [feat. Lebohang Masango] [Live] Kelvin Momo, Adam Howard & Egoli Symphonic Orchestra"
+    },
+    {
+      "title": "Four Corners Of The World (Red Bull Symphonic) [feat. Mzizi & Kagiso] [Live]",
+      "artist": "Kelvin Momo, Adam Howard & Egoli Symphonic Orchestra",
+      "catalog_id": "6850398417",
+      "query": "Four Corners Of The World (Red Bull Symphonic) [feat. Mzizi & Kagiso] [Live] Kelvin Momo, Adam Howard & Egoli Symphonic Orchestra"
+    },
+    {
+      "title": "Themba (Red Bull Symphonic) [feat. Mkeyz, Yallunder & Stixx] [Live]",
+      "artist": "Kelvin Momo, Adam Howard & Egoli Symphonic Orchestra",
+      "catalog_id": "6850398419",
+      "query": "Themba (Red Bull Symphonic) [feat. Mkeyz, Yallunder & Stixx] [Live] Kelvin Momo, Adam Howard & Egoli Symphonic Orchestra"
+    },
+    {
+      "title": "Meet 4 Corner (Mixed)",
+      "artist": "Lasmid & Tml Vibez",
+      "catalog_id": "6849105193",
+      "query": "Meet 4 Corner (Mixed) Lasmid & Tml Vibez"
+    },
+    {
+      "title": "Ghana Jollof (Mixed)",
+      "artist": "Lasmid & Tml Vibez",
+      "catalog_id": "6849105179",
+      "query": "Ghana Jollof (Mixed) Lasmid & Tml Vibez"
+    },
+    {
+      "title": "Ire (Mixed)",
+      "artist": "Abefe & Muyeez",
+      "catalog_id": "6849105168",
+      "query": "Ire (Mixed) Abefe & Muyeez"
+    },
+    {
+      "title": "Fine Girl (feat. BhadBoi OML) [Mixed]",
+      "artist": "Lasmid",
+      "catalog_id": "6849105181",
+      "query": "Fine Girl (feat. BhadBoi OML) [Mixed] Lasmid"
+    },
+    {
+      "title": "Liquor Store (Mixed)",
+      "artist": "Lasmid",
+      "catalog_id": "6849105172",
+      "query": "Liquor Store (Mixed) Lasmid"
+    },
+    {
+      "title": "Make Money",
+      "artist": "Headie One & Mavo",
+      "catalog_id": "6844090340",
+      "query": "Make Money Headie One & Mavo"
+    },
     {
       "title": "AROMANCIA",
       "artist": "Teni & Seyi Vibez",
@@ -14,46 +68,10 @@
       "query": "AROMANCIA Teni & Seyi Vibez"
     },
     {
-      "title": "Ife",
-      "artist": "Limoblaze & LE:GEND",
-      "catalog_id": "6828593373",
-      "query": "Ife Limoblaze & LE:GEND"
-    },
-    {
-      "title": "Moli",
-      "artist": "Limoblaze, LE:GEND & Sunkey Daniel",
-      "catalog_id": "6828593363",
-      "query": "Moli Limoblaze, LE:GEND & Sunkey Daniel"
-    },
-    {
-      "title": "Fallen",
-      "artist": "Limoblaze & LE:GEND",
-      "catalog_id": "6828593382",
-      "query": "Fallen Limoblaze & LE:GEND"
-    },
-    {
-      "title": "Outcome",
-      "artist": "Limoblaze & LE:GEND",
-      "catalog_id": "6828593370",
-      "query": "Outcome Limoblaze & LE:GEND"
-    },
-    {
       "title": "Whisper",
       "artist": "DJ CORA",
       "catalog_id": "6839830894",
       "query": "Whisper DJ CORA"
-    },
-    {
-      "title": "Besithi Siyayidlalela (feat. Stakev)",
-      "artist": "Kabza De Small, DJ Tira & Captain",
-      "catalog_id": "6843981025",
-      "query": "Besithi Siyayidlalela (feat. Stakev) Kabza De Small, DJ Tira & Captain"
-    },
-    {
-      "title": "Ma'Gumeda (Outro)",
-      "artist": "Babalwa M, Kelvin Momo & Sino Msolo",
-      "catalog_id": "6844235744",
-      "query": "Ma'Gumeda (Outro) Babalwa M, Kelvin Momo & Sino Msolo"
     },
     {
       "title": "December No Mercy 2027 Mixtape",
@@ -80,22 +98,10 @@
       "query": "GO! GO! GO! Forrest Frank, KB & Lecrae"
     },
     {
-      "title": "Igbe Oshi",
-      "artist": "DJ CORA",
-      "catalog_id": "6832800102",
-      "query": "Igbe Oshi DJ CORA"
-    },
-    {
       "title": "Custom",
       "artist": "UNLIMITED SOUL, DJ Smallz, ZinedinexSguche, Uncle Waffles & Musical Jazz",
       "catalog_id": "6834421910",
       "query": "Custom UNLIMITED SOUL, DJ Smallz, ZinedinexSguche, Uncle Waffles & Musical Jazz"
-    },
-    {
-      "title": "This Time (We Gone Be)",
-      "artist": "Kirk Franklin",
-      "catalog_id": "6836200016",
-      "query": "This Time (We Gone Be) Kirk Franklin"
     },
     {
       "title": "Kiss",
@@ -108,24 +114,6 @@
       "artist": "Darkoo & FOLA",
       "catalog_id": "6831048356",
       "query": "Whiskey Darkoo & FOLA"
-    },
-    {
-      "title": "Wayyo Allah Nah Iiii",
-      "artist": "OG Abbah & DJ Yk Mule",
-      "catalog_id": "6838787608",
-      "query": "Wayyo Allah Nah Iiii OG Abbah & DJ Yk Mule"
-    },
-    {
-      "title": "inbox",
-      "artist": "Minz & Mavo",
-      "catalog_id": "6840824291",
-      "query": "inbox Minz & Mavo"
-    },
-    {
-      "title": "Feel Alright",
-      "artist": "Rema & Wizkid",
-      "catalog_id": "6831560095",
-      "query": "Feel Alright Rema & Wizkid"
     }
   ],
   "schema_version": 3
