@@ -1,412 +1,412 @@
 {
-  "name": "Morning Therapy",
-  "local_time": "2026-12-25T06:56:36.164070-05:00",
+  "name": "Midday Afro",
+  "local_time": "2026-12-25T10:22:06.935023-05:00",
   "target": 50,
-  "mix_id": "2026-12-25-0648",
-  "playlist_name": "good vibrations early hours",
-  "valid_from": "2026-12-25T06:48:00-05:00",
-  "expires_at": "2026-12-25T10:12:00-05:00",
+  "mix_id": "2026-12-25-1012",
+  "playlist_name": "still applying pressure first light",
+  "valid_from": "2026-12-25T10:12:00-05:00",
+  "expires_at": "2026-12-25T13:36:00-05:00",
   "schema_version": 3,
   "tracks": [
     {
-      "title": "Home",
-      "artist": "Kwesi Arthur",
-      "catalog_id": "6834185558",
-      "query": "Home Kwesi Arthur",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6834185558"
-    },
-    {
-      "title": "Faith",
-      "artist": "Kweku Smoke & Lasmid",
-      "catalog_id": "6805407251",
-      "query": "Faith Kweku Smoke & Lasmid",
+      "title": "See You In My Nightmares (feat. Lil Wayne)",
+      "artist": "Kanye West",
+      "catalog_id": "1441410417",
+      "query": "See You In My Nightmares (feat. Lil Wayne) Kanye West",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6805407251"
+      "apple_music_url": "https://music.apple.com/us/song/1441410417"
     },
     {
-      "title": "SWAGGA",
-      "artist": "Black Sherif",
-      "catalog_id": "6772184403",
-      "query": "SWAGGA Black Sherif",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6772184403"
-    },
-    {
-      "title": "Dont Come Too Close II",
-      "artist": "Okese1, DarkoVibes, Sista Afia & Joey B",
-      "catalog_id": "6789364998",
-      "query": "Dont Come Too Close II Okese1, DarkoVibes, Sista Afia & Joey B",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6789364998"
-    },
-    {
-      "title": "My World",
-      "artist": "Xlimkid",
-      "catalog_id": "6836107320",
-      "query": "My World Xlimkid",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6836107320"
-    },
-    {
-      "title": "Sika (feat. Teephlow & Sarkodie)",
-      "artist": "Hammer of The Last Two",
-      "catalog_id": "6802858485",
-      "query": "Sika (feat. Teephlow & Sarkodie) Hammer of The Last Two",
+      "title": "YOSEMITE",
+      "artist": "Travis Scott",
+      "catalog_id": "1421243212",
+      "query": "YOSEMITE Travis Scott",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6802858485"
+      "apple_music_url": "https://music.apple.com/us/song/1421243212"
     },
     {
-      "title": "Creeping Geckos",
-      "artist": "BHADMAYORS",
-      "catalog_id": "6813852016",
-      "query": "Creeping Geckos BHADMAYORS",
+      "title": "Birds Chirping",
+      "artist": "Lola Brooke",
+      "catalog_id": "6839682462",
+      "query": "Birds Chirping Lola Brooke",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6813852016"
+      "apple_music_url": "https://music.apple.com/us/song/6839682462"
     },
     {
-      "title": "More bands",
-      "artist": "$pacely & Jayduh",
-      "catalog_id": "6820056288",
-      "query": "More bands $pacely & Jayduh",
+      "title": "Now Or Never (feat. Mary J. Blige) [Bonus Track]",
+      "artist": "Kendrick Lamar",
+      "catalog_id": "1440819196",
+      "query": "Now Or Never (feat. Mary J. Blige) [Bonus Track] Kendrick Lamar",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1440819196"
+    },
+    {
+      "title": "Jump Around",
+      "artist": "House of Pain",
+      "catalog_id": "1604628161",
+      "query": "Jump Around House of Pain",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1604628161"
+    },
+    {
+      "title": "Third Take",
+      "artist": "Omerta Pobaby",
+      "catalog_id": "6845065221",
+      "query": "Third Take Omerta Pobaby",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6820056288"
+      "apple_music_url": "https://music.apple.com/us/song/6845065221"
     },
     {
-      "title": "Rush Hour",
-      "artist": "Yaw Tog",
-      "catalog_id": "6834425580",
-      "query": "Rush Hour Yaw Tog",
+      "title": "FRT",
+      "artist": "DracBaby",
+      "catalog_id": "6831768683",
+      "query": "FRT DracBaby",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6834425580"
+      "apple_music_url": "https://music.apple.com/us/song/6831768683"
     },
     {
-      "title": "Focus",
-      "artist": "Ko-Jo Cue, Shaker, AratheJay & Broni",
-      "catalog_id": "6832938829",
-      "query": "Focus Ko-Jo Cue, Shaker, AratheJay & Broni",
+      "title": "Hero",
+      "artist": "Noodah05",
+      "catalog_id": "6776857298",
+      "query": "Hero Noodah05",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6832938829"
+      "apple_music_url": "https://music.apple.com/us/song/6776857298"
     },
     {
-      "title": "Kpo",
-      "artist": "Oseikrom Sikanii & Medikal",
-      "catalog_id": "6826711613",
-      "query": "Kpo Oseikrom Sikanii & Medikal",
+      "title": "Ghetto Barbie",
+      "artist": "Young Chop",
+      "catalog_id": "6822088445",
+      "query": "Ghetto Barbie Young Chop",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6826711613"
+      "apple_music_url": "https://music.apple.com/us/song/6822088445"
     },
     {
-      "title": "Biggest Nathaniel",
-      "artist": "Lasmid",
-      "catalog_id": "6785721119",
-      "query": "Biggest Nathaniel Lasmid",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6785721119"
-    },
-    {
-      "title": "Alhamdulillah 2.0 (feat. AratheJay)",
-      "artist": "siicie",
-      "catalog_id": "6791690183",
-      "query": "Alhamdulillah 2.0 (feat. AratheJay) siicie",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6791690183"
-    },
-    {
-      "title": "Y3 Guy (feat. Olivetheboy)",
-      "artist": "Ypee",
-      "catalog_id": "6807483655",
-      "query": "Y3 Guy (feat. Olivetheboy) Ypee",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6807483655"
-    },
-    {
-      "title": "Catch Me If You Can",
-      "artist": "Shatta Wale",
-      "catalog_id": "6806748951",
-      "query": "Catch Me If You Can Shatta Wale",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6806748951"
-    },
-    {
-      "title": "Trapper Sem",
-      "artist": "Kofi Mole & Kuami Eugene",
-      "catalog_id": "6794690367",
-      "query": "Trapper Sem Kofi Mole & Kuami Eugene",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6794690367"
-    },
-    {
-      "title": "Peng Ting (feat. Kelvin Black & Oseikrom Sikanii)",
-      "artist": "RCee",
-      "catalog_id": "6817307752",
-      "query": "Peng Ting (feat. Kelvin Black & Oseikrom Sikanii) RCee",
+      "title": "gravity",
+      "artist": "sosocamo",
+      "catalog_id": "6815410470",
+      "query": "gravity sosocamo",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6817307752"
+      "apple_music_url": "https://music.apple.com/us/song/6815410470"
     },
     {
-      "title": "Pioneer",
-      "artist": "Kelvyn Boy",
-      "catalog_id": "6811027642",
-      "query": "Pioneer Kelvyn Boy",
+      "title": "Takis",
+      "artist": "FullyChop",
+      "catalog_id": "6817561217",
+      "query": "Takis FullyChop",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6811027642"
+      "apple_music_url": "https://music.apple.com/us/song/6817561217"
     },
     {
-      "title": "TREASURE",
-      "artist": "Gyakie",
-      "catalog_id": "6778481768",
-      "query": "TREASURE Gyakie",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6778481768"
-    },
-    {
-      "title": "Me Sisi",
-      "artist": "DopeNation",
-      "catalog_id": "6809891539",
-      "query": "Me Sisi DopeNation",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6809891539"
-    },
-    {
-      "title": "Tribal Love",
-      "artist": "Wendy Shay",
-      "catalog_id": "6792575002",
-      "query": "Tribal Love Wendy Shay",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6792575002"
-    },
-    {
-      "title": "ABILITY (feat. Medikal & Beatzvampire)",
-      "artist": "KOJO BLAK",
-      "catalog_id": "6823331331",
-      "query": "ABILITY (feat. Medikal & Beatzvampire) KOJO BLAK",
+      "title": "Again",
+      "artist": "T.J Peso",
+      "catalog_id": "6823261551",
+      "query": "Again T.J Peso",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6823331331"
+      "apple_music_url": "https://music.apple.com/us/song/6823261551"
     },
     {
-      "title": "Obu Ne Mu (Whain Ba Nie)",
-      "artist": "Medikal",
-      "catalog_id": "6837516666",
-      "query": "Obu Ne Mu (Whain Ba Nie) Medikal",
+      "title": "Eviction Notice",
+      "artist": "Lil Noonie",
+      "catalog_id": "6822026147",
+      "query": "Eviction Notice Lil Noonie",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6837516666"
+      "apple_music_url": "https://music.apple.com/us/song/6822026147"
     },
     {
-      "title": "Stopit (feat. Medikal)",
-      "artist": "Olivetheboy",
-      "catalog_id": "6788411506",
-      "query": "Stopit (feat. Medikal) Olivetheboy",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6788411506"
-    },
-    {
-      "title": "Wake Up",
-      "artist": "Stonebwoy",
-      "catalog_id": "6804743795",
-      "query": "Wake Up Stonebwoy",
+      "title": "Blame Fredo",
+      "artist": "Fredo Bang",
+      "catalog_id": "6845308017",
+      "query": "Blame Fredo Fredo Bang",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6804743795"
+      "apple_music_url": "https://music.apple.com/us/song/6845308017"
     },
     {
-      "title": "Ajei",
-      "artist": "Kuami Eugene",
-      "catalog_id": "6813810086",
-      "query": "Ajei Kuami Eugene",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6813810086"
-    },
-    {
-      "title": "GEN Z II (feat. AratheJay)",
-      "artist": "Fameye, Joey B & Sarkodie",
-      "catalog_id": "6829507252",
-      "query": "GEN Z II (feat. AratheJay) Fameye, Joey B & Sarkodie",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6829507252"
-    },
-    {
-      "title": "Tonight",
-      "artist": "J.Derobie & Marlon Easy",
-      "catalog_id": "6815766964",
-      "query": "Tonight J.Derobie & Marlon Easy",
+      "title": "Is Dat Right?",
+      "artist": "Nardo Wick",
+      "catalog_id": "6802107923",
+      "query": "Is Dat Right? Nardo Wick",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6815766964"
+      "apple_music_url": "https://music.apple.com/us/song/6802107923"
     },
     {
-      "title": "Lord Knows",
-      "artist": "KiDi",
-      "catalog_id": "6801367705",
-      "query": "Lord Knows KiDi",
+      "title": "BANKS HOUSE",
+      "artist": "Fatt Smaxk",
+      "catalog_id": "6801669717",
+      "query": "BANKS HOUSE Fatt Smaxk",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6801367705"
+      "apple_music_url": "https://music.apple.com/us/song/6801669717"
     },
     {
-      "title": "Your Body (Crazy)",
-      "artist": "Gyakie",
-      "catalog_id": "6816182599",
-      "query": "Your Body (Crazy) Gyakie",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6816182599"
-    },
-    {
-      "title": "Agenda 2.0 (feat. King Paluta)",
-      "artist": "RCee",
-      "catalog_id": "6805163385",
-      "query": "Agenda 2.0 (feat. King Paluta) RCee",
+      "title": "LA Nights",
+      "artist": "Trap Dickey",
+      "catalog_id": "6763580223",
+      "query": "LA Nights Trap Dickey",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6805163385"
+      "apple_music_url": "https://music.apple.com/us/song/6763580223"
     },
     {
-      "title": "Daashi (Caashi) [feat. Beeztrap Kotm, LAMI JNR & Pinto Black]",
-      "artist": "Olivetheboy",
-      "catalog_id": "6768432102",
-      "query": "Daashi (Caashi) [feat. Beeztrap Kotm, LAMI JNR & Pinto Black] Olivetheboy",
+      "title": "FDO",
+      "artist": "Pooh Shiesty",
+      "catalog_id": "1860420901",
+      "query": "FDO Pooh Shiesty",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6768432102"
+      "apple_music_url": "https://music.apple.com/us/song/1860420901"
     },
     {
-      "title": "This & That",
-      "artist": "Wendy Shay & Sarkodie",
-      "catalog_id": "6825321241",
-      "query": "This & That Wendy Shay & Sarkodie",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6825321241"
-    },
-    {
-      "title": "Charging (feat. Beeztrap Kotm)",
-      "artist": "Kwartengg",
-      "catalog_id": "6828480418",
-      "query": "Charging (feat. Beeztrap Kotm) Kwartengg",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6828480418"
-    },
-    {
-      "title": "Wings",
-      "artist": "AratheJay",
-      "catalog_id": "6824586473",
-      "query": "Wings AratheJay",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6824586473"
-    },
-    {
-      "title": "ƐSHISHI (feat. Kofi Mole)",
-      "artist": "Quamina Mp",
-      "catalog_id": "6827400191",
-      "query": "ƐSHISHI (feat. Kofi Mole) Quamina Mp",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6827400191"
-    },
-    {
-      "title": "Sexy Silhouette",
-      "artist": "VONDEE",
-      "catalog_id": "6823298060",
-      "query": "Sexy Silhouette VONDEE",
+      "title": "To The Left",
+      "artist": "Jaybay",
+      "catalog_id": "6802785086",
+      "query": "To The Left Jaybay",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6823298060"
+      "apple_music_url": "https://music.apple.com/us/song/6802785086"
     },
     {
-      "title": "Big Bricks II (feat. Medikal & Lalid)",
-      "artist": "Essumann",
-      "catalog_id": "1880859049",
-      "query": "Big Bricks II (feat. Medikal & Lalid) Essumann",
+      "title": "Rain (feat. Skilla Baby)",
+      "artist": "Tee Grizzley & Ashanti",
+      "catalog_id": "6801309773",
+      "query": "Rain (feat. Skilla Baby) Tee Grizzley & Ashanti",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1880859049"
+      "apple_music_url": "https://music.apple.com/us/song/6801309773"
     },
     {
-      "title": "Beautiful Trap",
-      "artist": "RiGiid",
-      "catalog_id": "6804780491",
-      "query": "Beautiful Trap RiGiid",
+      "title": "Lil Bit (Remix)",
+      "artist": "1up Tee & Raud",
+      "catalog_id": "6822541528",
+      "query": "Lil Bit (Remix) 1up Tee & Raud",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6822541528"
+    },
+    {
+      "title": "Good Mood",
+      "artist": "RNB.FOEMOB",
+      "catalog_id": "6811153392",
+      "query": "Good Mood RNB.FOEMOB",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6811153392"
+    },
+    {
+      "title": "2for2",
+      "artist": "Jace!",
+      "catalog_id": "6845443459",
+      "query": "2for2 Jace!",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6845443459"
+    },
+    {
+      "title": "Glock O'Clock",
+      "artist": "MAF Teeski",
+      "catalog_id": "6819767108",
+      "query": "Glock O'Clock MAF Teeski",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6819767108"
+    },
+    {
+      "title": "Can't Be Stopped",
+      "artist": "Jay Montana",
+      "catalog_id": "1891496369",
+      "query": "Can't Be Stopped Jay Montana",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1891496369"
+    },
+    {
+      "title": "Go Crazy",
+      "artist": "Zillionaire Doe",
+      "catalog_id": "6790975017",
+      "query": "Go Crazy Zillionaire Doe",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6790975017"
+    },
+    {
+      "title": "Live By The Law",
+      "artist": "Lil Migo",
+      "catalog_id": "1788847021",
+      "query": "Live By The Law Lil Migo",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1788847021"
+    },
+    {
+      "title": "Lies & Checks",
+      "artist": "SWAVAY",
+      "catalog_id": "6841211514",
+      "query": "Lies & Checks SWAVAY",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6841211514"
+    },
+    {
+      "title": "Hood 'Yonce",
+      "artist": "Sexyy Red",
+      "catalog_id": "6842753657",
+      "query": "Hood 'Yonce Sexyy Red",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6842753657"
+    },
+    {
+      "title": "Like Me",
+      "artist": "Montana 700",
+      "catalog_id": "6823307578",
+      "query": "Like Me Montana 700",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6823307578"
+    },
+    {
+      "title": "Up My Cup (feat. FattMack)",
+      "artist": "Big Yba",
+      "catalog_id": "6845749591",
+      "query": "Up My Cup (feat. FattMack) Big Yba",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6845749591"
+    },
+    {
+      "title": "Heartless",
+      "artist": "Lihtz",
+      "catalog_id": "6845233173",
+      "query": "Heartless Lihtz",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6845233173"
+    },
+    {
+      "title": "LAST TIME (feat. EST Gee)",
+      "artist": "BIG30",
+      "catalog_id": "6837429728",
+      "query": "LAST TIME (feat. EST Gee) BIG30",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6837429728"
+    },
+    {
+      "title": "Earned Some",
+      "artist": "Lil Double 0",
+      "catalog_id": "1821962921",
+      "query": "Earned Some Lil Double 0",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1821962921"
+    },
+    {
+      "title": "SHOWER SONG",
+      "artist": "Tierra Whack",
+      "catalog_id": "1726096185",
+      "query": "SHOWER SONG Tierra Whack",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6804780491"
+      "apple_music_url": "https://music.apple.com/us/song/1726096185"
     },
     {
-      "title": "ROAD RAGE",
-      "artist": "M.anifest & Black Sherif",
-      "catalog_id": "6822367711",
-      "query": "ROAD RAGE M.anifest & Black Sherif",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6822367711"
-    },
-    {
-      "title": "CLEAR",
-      "artist": "Twitch 4EVA",
-      "catalog_id": "6809372272",
-      "query": "CLEAR Twitch 4EVA",
+      "title": "เจ็บปวดทางใจ (Psychogenic Pain)",
+      "artist": "Hunsick",
+      "catalog_id": "1791529202",
+      "query": "เจ็บปวดทางใจ (Psychogenic Pain) Hunsick",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6809372272"
+      "apple_music_url": "https://music.apple.com/us/song/1791529202"
     },
     {
-      "title": "SWOOSH",
-      "artist": "Juls, Projexx, Silent Addy & Disco Neil",
-      "catalog_id": "6822663876",
-      "query": "SWOOSH Juls, Projexx, Silent Addy & Disco Neil",
+      "title": "A Good Day",
+      "artist": "Anderson .Paak & Cordae",
+      "catalog_id": "6801692300",
+      "query": "A Good Day Anderson .Paak & Cordae",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6822663876"
+      "apple_music_url": "https://music.apple.com/us/song/6801692300"
     },
     {
-      "title": "ESHISHI (feat. KOFI MOLE)",
-      "artist": "Quamina Mp",
-      "catalog_id": "6834423576",
-      "query": "ESHISHI (feat. KOFI MOLE) Quamina Mp",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6834423576"
-    },
-    {
-      "title": "Good Feeling",
-      "artist": "King Paluta & Fameye",
-      "catalog_id": "6827454052",
-      "query": "Good Feeling King Paluta & Fameye",
+      "title": "Throw That Money",
+      "artist": "Flo Milli",
+      "catalog_id": "6829851935",
+      "query": "Throw That Money Flo Milli",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6827454052"
+      "apple_music_url": "https://music.apple.com/us/song/6829851935"
     },
     {
-      "title": "End Of Discussion",
-      "artist": "Shatta Wale",
-      "catalog_id": "6790574146",
-      "query": "End Of Discussion Shatta Wale",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6790574146"
-    },
-    {
-      "title": "ON TEN",
-      "artist": "M.anifest, O'Kenneth & wavypae",
-      "catalog_id": "6805580447",
-      "query": "ON TEN M.anifest, O'Kenneth & wavypae",
+      "title": "Met Gala (feat. Offset)",
+      "artist": "Gucci Mane",
+      "catalog_id": "1239966059",
+      "query": "Met Gala (feat. Offset) Gucci Mane",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6805580447"
+      "apple_music_url": "https://music.apple.com/us/song/1239966059"
     },
     {
-      "title": "BALOTELLI (SUPA)",
-      "artist": "Kofi Mole",
-      "catalog_id": "6807587084",
-      "query": "BALOTELLI (SUPA) Kofi Mole",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6807587084"
-    },
-    {
-      "title": "Melody",
-      "artist": "King Promise",
-      "catalog_id": "6819711991",
-      "query": "Melody King Promise",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6819711991"
-    },
-    {
-      "title": "Yawa (Hosanna)",
-      "artist": "Kwesi Arthur",
-      "catalog_id": "1876964354",
-      "query": "Yawa (Hosanna) Kwesi Arthur",
+      "title": "Gang Unit",
+      "artist": "Chuckyy",
+      "catalog_id": "6841740563",
+      "query": "Gang Unit Chuckyy",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1876964354"
+      "apple_music_url": "https://music.apple.com/us/song/6841740563"
     },
     {
-      "title": "Adu the Borga",
-      "artist": "Kweku Smoke",
-      "catalog_id": "1845915750",
-      "query": "Adu the Borga Kweku Smoke",
+      "title": "Cold Turkey 2",
+      "artist": "Yung Mal",
+      "catalog_id": "1776248418",
+      "query": "Cold Turkey 2 Yung Mal",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1845915750"
+      "apple_music_url": "https://music.apple.com/us/song/1776248418"
+    },
+    {
+      "title": "Pain in My Eyes (feat. NoCap)",
+      "artist": "Bally Baby",
+      "catalog_id": "6839032666",
+      "query": "Pain in My Eyes (feat. NoCap) Bally Baby",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6839032666"
+    },
+    {
+      "title": "Wat U Want (feat. Fatt Smaxk)",
+      "artist": "Fatt Macc",
+      "catalog_id": "6820695137",
+      "query": "Wat U Want (feat. Fatt Smaxk) Fatt Macc",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6820695137"
+    },
+    {
+      "title": "Missin Sumn",
+      "artist": "Rico Dream$",
+      "catalog_id": "6820894371",
+      "query": "Missin Sumn Rico Dream$",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6820894371"
+    },
+    {
+      "title": "GEEK (:",
+      "artist": "DC THE DON",
+      "catalog_id": "6844163398",
+      "query": "GEEK (: DC THE DON",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6844163398"
+    },
+    {
+      "title": "Everyday",
+      "artist": "FattMack",
+      "catalog_id": "6841740312",
+      "query": "Everyday FattMack",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6841740312"
+    },
+    {
+      "title": "Wastelandz",
+      "artist": "Rome Streetz",
+      "catalog_id": "6838419523",
+      "query": "Wastelandz Rome Streetz",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6838419523"
+    },
+    {
+      "title": "Play Games",
+      "artist": "Johnny Slime",
+      "catalog_id": "6823346398",
+      "query": "Play Games Johnny Slime",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6823346398"
+    },
+    {
+      "title": "Crooked Letters",
+      "artist": "3ohBlack",
+      "catalog_id": "6808013957",
+      "query": "Crooked Letters 3ohBlack",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6808013957"
+    },
+    {
+      "title": "On The Flo",
+      "artist": "Luh Nae & KARRAHBOOO",
+      "catalog_id": "6844217762",
+      "query": "On The Flo Luh Nae & KARRAHBOOO",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6844217762"
     }
   ],
   "shortfall": 0,
@@ -415,10 +415,10 @@
   "tempo_filter": "Measured BPM preferred where available. Unknown tempo allowed.",
   "favorites": 0,
   "discoveries": 50,
-  "release_discoveries": 2,
-  "explicit_tracks": 26,
-  "naturally_nonexplicit_tracks": 24,
+  "release_discoveries": 16,
+  "explicit_tracks": 44,
+  "naturally_nonexplicit_tracks": 6,
   "censored_tracks": 0,
-  "rotation_title": "good vibrations early hours",
-  "naming_mood": "ghana"
+  "rotation_title": "still applying pressure first light",
+  "naming_mood": "pressure-season"
 }
