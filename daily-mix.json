@@ -1,412 +1,412 @@
 {
-  "name": "Outside Hours",
-  "local_time": "2026-12-24T20:31:57.535682-05:00",
+  "name": "After Dark",
+  "local_time": "2026-12-25T00:06:53.928232-05:00",
   "target": 50,
-  "mix_id": "2026-12-24-2024",
-  "playlist_name": "in my element golden hour",
-  "valid_from": "2026-12-24T20:24:00-05:00",
-  "expires_at": "2026-12-25T00:00:00-05:00",
+  "mix_id": "2026-12-25-0000",
+  "playlist_name": "heavy heart light steps after dark",
+  "valid_from": "2026-12-25T00:00:00-05:00",
+  "expires_at": "2026-12-25T03:24:00-05:00",
   "schema_version": 3,
   "tracks": [
     {
-      "title": "Last Thing You Need",
-      "artist": "Morgan Wallen",
-      "catalog_id": "6812477290",
-      "query": "Last Thing You Need Morgan Wallen",
+      "title": "Believe (feat. Justin Timberlake)",
+      "artist": "Meek Mill",
+      "catalog_id": "1498131422",
+      "query": "Believe (feat. Justin Timberlake) Meek Mill",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6812477290"
+      "apple_music_url": "https://music.apple.com/us/song/1498131422"
     },
     {
-      "title": "Why in the World",
-      "artist": "Maddie Lenhart",
-      "catalog_id": "6786941293",
-      "query": "Why in the World Maddie Lenhart",
+      "title": "Playa (feat. Ella Bands)",
+      "artist": "A Boogie wit da Hoodie",
+      "catalog_id": "1616710013",
+      "query": "Playa (feat. Ella Bands) A Boogie wit da Hoodie",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6786941293"
+      "apple_music_url": "https://music.apple.com/us/song/1616710013"
     },
     {
-      "title": "Be By You",
-      "artist": "Luke Combs",
-      "catalog_id": "1862634805",
-      "query": "Be By You Luke Combs",
+      "title": "How I'm Livin'",
+      "artist": "Hotboii",
+      "catalog_id": "1660148844",
+      "query": "How I'm Livin' Hotboii",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1862634805"
+      "apple_music_url": "https://music.apple.com/us/song/1660148844"
     },
     {
-      "title": "Jolene",
-      "artist": "Dolly Parton",
-      "catalog_id": "1062400330",
-      "query": "Jolene Dolly Parton",
+      "title": "High Demand",
+      "artist": "Never Broke Again",
+      "catalog_id": "1790532548",
+      "query": "High Demand Never Broke Again",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1062400330"
+      "apple_music_url": "https://music.apple.com/us/song/1790532548"
     },
     {
-      "title": "Take Me Back (Leave Me There)",
-      "artist": "Cody Johnson",
-      "catalog_id": "1892466278",
-      "query": "Take Me Back (Leave Me There) Cody Johnson",
+      "title": "Dark Side of the Moon (feat. Nicki Minaj)",
+      "artist": "Lil Wayne",
+      "catalog_id": "1437592177",
+      "query": "Dark Side of the Moon (feat. Nicki Minaj) Lil Wayne",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1892466278"
+      "apple_music_url": "https://music.apple.com/us/song/1437592177"
     },
     {
-      "title": "Reason For The Season",
-      "artist": "River Cain",
-      "catalog_id": "6830821460",
-      "query": "Reason For The Season River Cain",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6830821460"
-    },
-    {
-      "title": "My Way",
-      "artist": "Riley Green",
-      "catalog_id": "1892083308",
-      "query": "My Way Riley Green",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1892083308"
-    },
-    {
-      "title": "One more day",
-      "artist": "Rocky B",
-      "catalog_id": "6818602409",
-      "query": "One more day Rocky B",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6818602409"
-    },
-    {
-      "title": "Jesus on My Mind (All the Time)",
-      "artist": "Tristan Trexler",
-      "catalog_id": "1857259378",
-      "query": "Jesus on My Mind (All the Time) Tristan Trexler",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1857259378"
-    },
-    {
-      "title": "Loving Life Again",
-      "artist": "Ella Langley",
-      "catalog_id": "1869436847",
-      "query": "Loving Life Again Ella Langley",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1869436847"
-    },
-    {
-      "title": "Seminole Wind",
-      "artist": "John Anderson",
-      "catalog_id": "298562625",
-      "query": "Seminole Wind John Anderson",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/298562625"
-    },
-    {
-      "title": "I Needed My Mom",
-      "artist": "Kara Holt",
-      "catalog_id": "6850420546",
-      "query": "I Needed My Mom Kara Holt",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6850420546"
-    },
-    {
-      "title": "Kiss You All Over",
-      "artist": "Exile",
-      "catalog_id": "208035543",
-      "query": "Kiss You All Over Exile",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/208035543"
-    },
-    {
-      "title": "That Daughter",
-      "artist": "Elinda Owens",
-      "catalog_id": "6829914835",
-      "query": "That Daughter Elinda Owens",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6829914835"
-    },
-    {
-      "title": "Exorcisms on the Weekend",
-      "artist": "Stephen Wilson Jr.",
-      "catalog_id": "6825916844",
-      "query": "Exorcisms on the Weekend Stephen Wilson Jr.",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6825916844"
-    },
-    {
-      "title": "Wagon Wheel",
-      "artist": "Darius Rucker",
-      "catalog_id": "1469412117",
-      "query": "Wagon Wheel Darius Rucker",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1469412117"
-    },
-    {
-      "title": "I Knew It, I Knew You (From \"Toy Story 5\")",
-      "artist": "Taylor Swift",
-      "catalog_id": "6775527443",
-      "query": "I Knew It, I Knew You (From \"Toy Story 5\") Taylor Swift",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6775527443"
-    },
-    {
-      "title": "My Years With You",
-      "artist": "RUSTIC DRIFTER",
-      "catalog_id": "6820206129",
-      "query": "My Years With You RUSTIC DRIFTER",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6820206129"
-    },
-    {
-      "title": "String By",
-      "artist": "Mack Geiger",
-      "catalog_id": "1886475465",
-      "query": "String By Mack Geiger",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1886475465"
-    },
-    {
-      "title": "After Everything",
-      "artist": "Angie Lynn",
-      "catalog_id": "6820251171",
-      "query": "After Everything Angie Lynn",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6820251171"
-    },
-    {
-      "title": "Kingdom of Fear",
-      "artist": "Cameron Whitcomb",
-      "catalog_id": "1887606227",
-      "query": "Kingdom of Fear Cameron Whitcomb",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1887606227"
-    },
-    {
-      "title": "Should've Been a Cowboy",
-      "artist": "Toby Keith",
-      "catalog_id": "1436536526",
-      "query": "Should've Been a Cowboy Toby Keith",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1436536526"
-    },
-    {
-      "title": "Never Been In Love",
-      "artist": "Lauren Alaina & Kane Brown",
-      "catalog_id": "6772045379",
-      "query": "Never Been In Love Lauren Alaina & Kane Brown",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6772045379"
-    },
-    {
-      "title": "Something To Lose",
-      "artist": "STELLA LEFTY & Vincent Mason",
-      "catalog_id": "6766964605",
-      "query": "Something To Lose STELLA LEFTY & Vincent Mason",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6766964605"
-    },
-    {
-      "title": "Lies (feat. Lana Del Rey)",
-      "artist": "Zach Bryan & Lana Del Rey",
-      "catalog_id": "6822944296",
-      "query": "Lies (feat. Lana Del Rey) Zach Bryan & Lana Del Rey",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6822944296"
-    },
-    {
-      "title": "Chula",
-      "artist": "Jax Wilder",
-      "catalog_id": "6850678052",
-      "query": "Chula Jax Wilder",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6850678052"
-    },
-    {
-      "title": "Red White and Blue Collar",
-      "artist": "Jason Bellard & Real America's Music",
-      "catalog_id": "6843975104",
-      "query": "Red White and Blue Collar Jason Bellard & Real America's Music",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6843975104"
-    },
-    {
-      "title": "Wrong Way / Interlude",
-      "artist": "CharlieTunes",
-      "catalog_id": "6848548237",
-      "query": "Wrong Way / Interlude CharlieTunes",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6848548237"
-    },
-    {
-      "title": "What a Crying Shame",
-      "artist": "The Mavericks",
-      "catalog_id": "1440748001",
-      "query": "What a Crying Shame The Mavericks",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440748001"
-    },
-    {
-      "title": "Broken Window Serenade",
-      "artist": "Whiskey Myers",
-      "catalog_id": "1813021660",
-      "query": "Broken Window Serenade Whiskey Myers",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1813021660"
-    },
-    {
-      "title": "Workin' Man",
-      "artist": "Gavin Adcock",
-      "catalog_id": "6790547592",
-      "query": "Workin' Man Gavin Adcock",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6790547592"
-    },
-    {
-      "title": "The End of the World",
-      "artist": "Skeeter Davis",
-      "catalog_id": "258619200",
-      "query": "The End of the World Skeeter Davis",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/258619200"
-    },
-    {
-      "title": "Remember When",
-      "artist": "Alan Jackson",
-      "catalog_id": "270220273",
-      "query": "Remember When Alan Jackson",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/270220273"
-    },
-    {
-      "title": "When Heaven Calls Me Home",
-      "artist": "Home Grown Country",
-      "catalog_id": "6806300161",
-      "query": "When Heaven Calls Me Home Home Grown Country",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6806300161"
-    },
-    {
-      "title": "Just A Woman",
-      "artist": "Lainey Wilson",
-      "catalog_id": "6831322526",
-      "query": "Just A Woman Lainey Wilson",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6831322526"
-    },
-    {
-      "title": "Empty Words",
-      "artist": "Corey Kent",
-      "catalog_id": "6828069521",
-      "query": "Empty Words Corey Kent",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6828069521"
-    },
-    {
-      "title": "Cowgirl",
-      "artist": "Shaboozey",
-      "catalog_id": "1894906692",
-      "query": "Cowgirl Shaboozey",
+      "title": "2 Bands",
+      "artist": "Mg Lil Bubba & King Hendrick$",
+      "catalog_id": "1817526937",
+      "query": "2 Bands Mg Lil Bubba & King Hendrick$",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1894906692"
+      "apple_music_url": "https://music.apple.com/us/song/1817526937"
     },
     {
-      "title": "Tell By Now",
-      "artist": "Kameron Marlowe",
-      "catalog_id": "6815011559",
-      "query": "Tell By Now Kameron Marlowe",
+      "title": "Face 2 Face",
+      "artist": "Juice WRLD",
+      "catalog_id": "1657768821",
+      "query": "Face 2 Face Juice WRLD",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6815011559"
+      "apple_music_url": "https://music.apple.com/us/song/1657768821"
     },
     {
-      "title": "Demons In Your Choir",
-      "artist": "The Red Clay Strays",
-      "catalog_id": "1893402543",
-      "query": "Demons In Your Choir The Red Clay Strays",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1893402543"
+      "title": "Wazzam (Remix) [feat. Belly Gang Kushington]",
+      "artist": "Yung Wolf",
+      "catalog_id": "6842504002",
+      "query": "Wazzam (Remix) [feat. Belly Gang Kushington] Yung Wolf",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6842504002"
     },
     {
-      "title": "Don't Close Your Eyes",
-      "artist": "Keith Whitley",
-      "catalog_id": "251128564",
-      "query": "Don't Close Your Eyes Keith Whitley",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/251128564"
+      "title": "Quarter Ticket",
+      "artist": "Wizz Havinn",
+      "catalog_id": "1819580972",
+      "query": "Quarter Ticket Wizz Havinn",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1819580972"
     },
     {
-      "title": "Boot Scootin' Boogie",
-      "artist": "Brooks & Dunn",
-      "catalog_id": "258642521",
-      "query": "Boot Scootin' Boogie Brooks & Dunn",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/258642521"
+      "title": "200",
+      "artist": "Victor Victor Presents & Babyface Ray",
+      "catalog_id": "6822939576",
+      "query": "200 Victor Victor Presents & Babyface Ray",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6822939576"
     },
     {
-      "title": "Hands Up",
-      "artist": "Jelly Roll",
-      "catalog_id": "6780661946",
-      "query": "Hands Up Jelly Roll",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6780661946"
+      "title": "WOULDN'T HOLD YOU UP",
+      "artist": "Mozzy & EST Gee",
+      "catalog_id": "1867011089",
+      "query": "WOULDN'T HOLD YOU UP Mozzy & EST Gee",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1867011089"
     },
     {
-      "title": "Bet On That",
-      "artist": "Blake Whiten",
-      "catalog_id": "6833126177",
-      "query": "Bet On That Blake Whiten",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6833126177"
+      "title": "Powerhouse",
+      "artist": "Hurricane Wisdom",
+      "catalog_id": "1839489845",
+      "query": "Powerhouse Hurricane Wisdom",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1839489845"
     },
     {
-      "title": "Black Sheep",
-      "artist": "Independentmusicart",
-      "catalog_id": "6817503297",
-      "query": "Black Sheep Independentmusicart",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6817503297"
+      "title": "Ratchet",
+      "artist": "Key Glock",
+      "catalog_id": "1672143636",
+      "query": "Ratchet Key Glock",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1672143636"
     },
     {
-      "title": "A Lover Like You",
-      "artist": "Citycreed",
-      "catalog_id": "6842804914",
-      "query": "A Lover Like You Citycreed",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6842804914"
+      "title": "Neva Play (feat. RM of BTS)",
+      "artist": "Megan Thee Stallion",
+      "catalog_id": "1766814258",
+      "query": "Neva Play (feat. RM of BTS) Megan Thee Stallion",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1766814258"
     },
     {
-      "title": "Merry Christmas From The Family (Live)",
-      "artist": "Robert Earl Keen",
-      "catalog_id": "1770172859",
-      "query": "Merry Christmas From The Family (Live) Robert Earl Keen",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1770172859"
+      "title": "Ticket",
+      "artist": "Morray",
+      "catalog_id": "1637794449",
+      "query": "Ticket Morray",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1637794449"
     },
     {
-      "title": "Mama, Can You Hear Me",
-      "artist": "Everen Hale",
-      "catalog_id": "6804471044",
-      "query": "Mama, Can You Hear Me Everen Hale",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6804471044"
+      "title": "TR666 (feat. Swae Lee)",
+      "artist": "Trippie Redd",
+      "catalog_id": "1711502714",
+      "query": "TR666 (feat. Swae Lee) Trippie Redd",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1711502714"
     },
     {
-      "title": "Hurt",
-      "artist": "Johnny Cash",
-      "catalog_id": "1452875626",
-      "query": "Hurt Johnny Cash",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1452875626"
+      "title": "Stupid/Asking",
+      "artist": "Young Thug",
+      "catalog_id": "1590479973",
+      "query": "Stupid/Asking Young Thug",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1590479973"
     },
     {
-      "title": "Jesus Is Coming",
-      "artist": "George Paul",
-      "catalog_id": "6835922844",
-      "query": "Jesus Is Coming George Paul",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6835922844"
+      "title": "Mamacita (feat. Rich Homie Quan & Young Thug)",
+      "artist": "Travis Scott",
+      "catalog_id": "940867798",
+      "query": "Mamacita (feat. Rich Homie Quan & Young Thug) Travis Scott",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/940867798"
     },
     {
-      "title": "I Never Lie",
-      "artist": "Zach Top",
-      "catalog_id": "1728077717",
-      "query": "I Never Lie Zach Top",
+      "title": "Congratulations (feat. Quavo)",
+      "artist": "Post Malone",
+      "catalog_id": "1440887757",
+      "query": "Congratulations (feat. Quavo) Post Malone",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1440887757"
+    },
+    {
+      "title": "Want Some More",
+      "artist": "Nicki Minaj",
+      "catalog_id": "1440851767",
+      "query": "Want Some More Nicki Minaj",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1440851767"
+    },
+    {
+      "title": "I'm Gone (feat. Young Dolph)",
+      "artist": "YFN Lucci",
+      "catalog_id": "1470692010",
+      "query": "I'm Gone (feat. Young Dolph) YFN Lucci",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1470692010"
+    },
+    {
+      "title": "a p p l y i n g . p r e s s u r e",
+      "artist": "J. Cole",
+      "catalog_id": "1567422342",
+      "query": "a p p l y i n g . p r e s s u r e J. Cole",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1567422342"
+    },
+    {
+      "title": "Alright",
+      "artist": "Kendrick Lamar",
+      "catalog_id": "1440829463",
+      "query": "Alright Kendrick Lamar",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1440829463"
+    },
+    {
+      "title": "Amsterdam",
+      "artist": "Rick Ross",
+      "catalog_id": "1440718432",
+      "query": "Amsterdam Rick Ross",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1440718432"
+    },
+    {
+      "title": "Khartoum",
+      "artist": "Bas & Adekunle Gold",
+      "catalog_id": "1720258393",
+      "query": "Khartoum Bas & Adekunle Gold",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1728077717"
+      "apple_music_url": "https://music.apple.com/us/song/1720258393"
+    },
+    {
+      "title": "Get Ready",
+      "artist": "Busta Rhymes, J Dilla, Leon Thomas & Ty Dolla $ign",
+      "catalog_id": "6842693666",
+      "query": "Get Ready Busta Rhymes, J Dilla, Leon Thomas & Ty Dolla $ign",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6842693666"
+    },
+    {
+      "title": "Like Wine",
+      "artist": "Dreamville & Lute",
+      "catalog_id": "1619448402",
+      "query": "Like Wine Dreamville & Lute",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1619448402"
+    },
+    {
+      "title": "Favourite In The Slums",
+      "artist": "Fredo & Marnz Malone",
+      "catalog_id": "6775746154",
+      "query": "Favourite In The Slums Fredo & Marnz Malone",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6775746154"
+    },
+    {
+      "title": "Hummingbird",
+      "artist": "Metro Boomin & James Blake",
+      "catalog_id": "1690685611",
+      "query": "Hummingbird Metro Boomin & James Blake",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1690685611"
+    },
+    {
+      "title": "Favorite Song",
+      "artist": "Toosii",
+      "catalog_id": "1670756419",
+      "query": "Favorite Song Toosii",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1670756419"
+    },
+    {
+      "title": "Tomorrow",
+      "artist": "GloRilla & CMG The Label",
+      "catalog_id": "1633780719",
+      "query": "Tomorrow GloRilla & CMG The Label",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1633780719"
+    },
+    {
+      "title": "Rocketman (Remix) [feat. Kodak Black]",
+      "artist": "Boosie Badazz & Jeezy",
+      "catalog_id": "1689774322",
+      "query": "Rocketman (Remix) [feat. Kodak Black] Boosie Badazz & Jeezy",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1689774322"
+    },
+    {
+      "title": "Danger (Spider)",
+      "artist": "Offset & JID",
+      "catalog_id": "1700521655",
+      "query": "Danger (Spider) Offset & JID",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1700521655"
+    },
+    {
+      "title": "Shower Tears",
+      "artist": "Cardi B & Summer Walker",
+      "catalog_id": "1841677675",
+      "query": "Shower Tears Cardi B & Summer Walker",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1841677675"
+    },
+    {
+      "title": "Said Sum",
+      "artist": "Moneybagg Yo",
+      "catalog_id": "1532162079",
+      "query": "Said Sum Moneybagg Yo",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1532162079"
+    },
+    {
+      "title": "Obvious",
+      "artist": "Chris Brown",
+      "catalog_id": "1891759136",
+      "query": "Obvious Chris Brown",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1891759136"
+    },
+    {
+      "title": "So Good (feat. Kendrick Lamar)",
+      "artist": "Jhené Aiko",
+      "catalog_id": "6810716062",
+      "query": "So Good (feat. Kendrick Lamar) Jhené Aiko",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6810716062"
+    },
+    {
+      "title": "Westside",
+      "artist": "Alex Isley & Snoop Dogg",
+      "catalog_id": "6831393863",
+      "query": "Westside Alex Isley & Snoop Dogg",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6831393863"
+    },
+    {
+      "title": "Strangers",
+      "artist": "Tink",
+      "catalog_id": "1883252372",
+      "query": "Strangers Tink",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1883252372"
+    },
+    {
+      "title": "Somewhere to Fly",
+      "artist": "Kid Cudi & Don Toliver",
+      "catalog_id": "1647009124",
+      "query": "Somewhere to Fly Kid Cudi & Don Toliver",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1647009124"
+    },
+    {
+      "title": "Azurea",
+      "artist": "Sango",
+      "catalog_id": "6834178165",
+      "query": "Azurea Sango",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6834178165"
+    },
+    {
+      "title": "Ballin Ain't a Crime",
+      "artist": "Peezy",
+      "catalog_id": "1196961220",
+      "query": "Ballin Ain't a Crime Peezy",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1196961220"
+    },
+    {
+      "title": "Bounce Out",
+      "artist": "Yungeen Ace",
+      "catalog_id": "6834069195",
+      "query": "Bounce Out Yungeen Ace",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6834069195"
+    },
+    {
+      "title": "You Was Right",
+      "artist": "Lil Uzi Vert",
+      "catalog_id": "1116298901",
+      "query": "You Was Right Lil Uzi Vert",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1116298901"
+    },
+    {
+      "title": "Tellin Ya",
+      "artist": "Belly Gang Kushington",
+      "catalog_id": "6829222428",
+      "query": "Tellin Ya Belly Gang Kushington",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6829222428"
+    },
+    {
+      "title": "Clap",
+      "artist": "Polo G",
+      "catalog_id": "6769903711",
+      "query": "Clap Polo G",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6769903711"
+    },
+    {
+      "title": "See You Again (feat. Charlie Puth)",
+      "artist": "Wiz Khalifa",
+      "catalog_id": "1029609244",
+      "query": "See You Again (feat. Charlie Puth) Wiz Khalifa",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1029609244"
+    },
+    {
+      "title": "In A Minute",
+      "artist": "Lil Baby",
+      "catalog_id": "1648587330",
+      "query": "In A Minute Lil Baby",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1648587330"
+    },
+    {
+      "title": "WAIT FOR U (feat. Drake & Tems)",
+      "artist": "Future",
+      "catalog_id": "1621119447",
+      "query": "WAIT FOR U (feat. Drake & Tems) Future",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1621119447"
+    },
+    {
+      "title": "Check the Rhime",
+      "artist": "A Tribe Called Quest",
+      "catalog_id": "253696827",
+      "query": "Check the Rhime A Tribe Called Quest",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/253696827"
     }
   ],
   "shortfall": 0,
@@ -415,10 +415,10 @@
   "tempo_filter": "Measured BPM preferred where available. Unknown tempo allowed.",
   "favorites": 0,
   "discoveries": 50,
-  "release_discoveries": 6,
-  "explicit_tracks": 1,
-  "naturally_nonexplicit_tracks": 49,
+  "release_discoveries": 3,
+  "explicit_tracks": 34,
+  "naturally_nonexplicit_tracks": 16,
   "censored_tracks": 0,
-  "rotation_title": "in my element golden hour",
-  "naming_mood": "country"
+  "rotation_title": "heavy heart light steps after dark",
+  "naming_mood": "pain-into-power"
 }
