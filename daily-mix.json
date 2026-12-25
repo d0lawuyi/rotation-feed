@@ -1,412 +1,412 @@
 {
   "name": "After Dark",
-  "local_time": "2026-12-25T00:06:53.928232-05:00",
+  "local_time": "2026-12-25T03:31:13.934243-05:00",
   "target": 50,
-  "mix_id": "2026-12-25-0000",
-  "playlist_name": "heavy heart light steps after dark",
-  "valid_from": "2026-12-25T00:00:00-05:00",
-  "expires_at": "2026-12-25T03:24:00-05:00",
+  "mix_id": "2026-12-25-0324",
+  "playlist_name": "no stress just rhythm midnight",
+  "valid_from": "2026-12-25T03:24:00-05:00",
+  "expires_at": "2026-12-25T06:48:00-05:00",
   "schema_version": 3,
   "tracks": [
     {
-      "title": "Believe (feat. Justin Timberlake)",
-      "artist": "Meek Mill",
-      "catalog_id": "1498131422",
-      "query": "Believe (feat. Justin Timberlake) Meek Mill",
+      "title": "Country Side (feat. Black Sherif)",
+      "artist": "Sarkodie",
+      "catalog_id": "1808375082",
+      "query": "Country Side (feat. Black Sherif) Sarkodie",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1498131422"
+      "apple_music_url": "https://music.apple.com/us/song/1808375082"
     },
     {
-      "title": "Playa (feat. Ella Bands)",
-      "artist": "A Boogie wit da Hoodie",
-      "catalog_id": "1616710013",
-      "query": "Playa (feat. Ella Bands) A Boogie wit da Hoodie",
+      "title": "BE",
+      "artist": "Amaeya",
+      "catalog_id": "6776597449",
+      "query": "BE Amaeya",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1616710013"
+      "apple_music_url": "https://music.apple.com/us/song/6776597449"
     },
     {
-      "title": "How I'm Livin'",
-      "artist": "Hotboii",
-      "catalog_id": "1660148844",
-      "query": "How I'm Livin' Hotboii",
+      "title": "Blasé",
+      "artist": "Anabel Rose",
+      "catalog_id": "6776877576",
+      "query": "Blasé Anabel Rose",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1660148844"
+      "apple_music_url": "https://music.apple.com/us/song/6776877576"
     },
     {
-      "title": "High Demand",
-      "artist": "Never Broke Again",
-      "catalog_id": "1790532548",
-      "query": "High Demand Never Broke Again",
+      "title": "Okunkun",
+      "artist": "Solana & Killertunes",
+      "catalog_id": "6824888888",
+      "query": "Okunkun Solana & Killertunes",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1790532548"
+      "apple_music_url": "https://music.apple.com/us/song/6824888888"
     },
     {
-      "title": "Dark Side of the Moon (feat. Nicki Minaj)",
-      "artist": "Lil Wayne",
-      "catalog_id": "1437592177",
-      "query": "Dark Side of the Moon (feat. Nicki Minaj) Lil Wayne",
+      "title": "Ovah",
+      "artist": "Kemuel",
+      "catalog_id": "1862549612",
+      "query": "Ovah Kemuel",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1437592177"
+      "apple_music_url": "https://music.apple.com/us/song/1862549612"
     },
     {
-      "title": "2 Bands",
-      "artist": "Mg Lil Bubba & King Hendrick$",
-      "catalog_id": "1817526937",
-      "query": "2 Bands Mg Lil Bubba & King Hendrick$",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1817526937"
-    },
-    {
-      "title": "Face 2 Face",
-      "artist": "Juice WRLD",
-      "catalog_id": "1657768821",
-      "query": "Face 2 Face Juice WRLD",
+      "title": "Wild Dreams (feat. Khalid)",
+      "artist": "Burna Boy",
+      "catalog_id": "1623677927",
+      "query": "Wild Dreams (feat. Khalid) Burna Boy",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1657768821"
+      "apple_music_url": "https://music.apple.com/us/song/1623677927"
     },
     {
-      "title": "Wazzam (Remix) [feat. Belly Gang Kushington]",
-      "artist": "Yung Wolf",
-      "catalog_id": "6842504002",
-      "query": "Wazzam (Remix) [feat. Belly Gang Kushington] Yung Wolf",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6842504002"
-    },
-    {
-      "title": "Quarter Ticket",
-      "artist": "Wizz Havinn",
-      "catalog_id": "1819580972",
-      "query": "Quarter Ticket Wizz Havinn",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1819580972"
-    },
-    {
-      "title": "200",
-      "artist": "Victor Victor Presents & Babyface Ray",
-      "catalog_id": "6822939576",
-      "query": "200 Victor Victor Presents & Babyface Ray",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6822939576"
-    },
-    {
-      "title": "WOULDN'T HOLD YOU UP",
-      "artist": "Mozzy & EST Gee",
-      "catalog_id": "1867011089",
-      "query": "WOULDN'T HOLD YOU UP Mozzy & EST Gee",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1867011089"
-    },
-    {
-      "title": "Powerhouse",
-      "artist": "Hurricane Wisdom",
-      "catalog_id": "1839489845",
-      "query": "Powerhouse Hurricane Wisdom",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1839489845"
-    },
-    {
-      "title": "Ratchet",
-      "artist": "Key Glock",
-      "catalog_id": "1672143636",
-      "query": "Ratchet Key Glock",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1672143636"
-    },
-    {
-      "title": "Neva Play (feat. RM of BTS)",
-      "artist": "Megan Thee Stallion",
-      "catalog_id": "1766814258",
-      "query": "Neva Play (feat. RM of BTS) Megan Thee Stallion",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1766814258"
-    },
-    {
-      "title": "Ticket",
-      "artist": "Morray",
-      "catalog_id": "1637794449",
-      "query": "Ticket Morray",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1637794449"
-    },
-    {
-      "title": "TR666 (feat. Swae Lee)",
-      "artist": "Trippie Redd",
-      "catalog_id": "1711502714",
-      "query": "TR666 (feat. Swae Lee) Trippie Redd",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1711502714"
-    },
-    {
-      "title": "Stupid/Asking",
-      "artist": "Young Thug",
-      "catalog_id": "1590479973",
-      "query": "Stupid/Asking Young Thug",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1590479973"
-    },
-    {
-      "title": "Mamacita (feat. Rich Homie Quan & Young Thug)",
-      "artist": "Travis Scott",
-      "catalog_id": "940867798",
-      "query": "Mamacita (feat. Rich Homie Quan & Young Thug) Travis Scott",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/940867798"
-    },
-    {
-      "title": "Congratulations (feat. Quavo)",
-      "artist": "Post Malone",
-      "catalog_id": "1440887757",
-      "query": "Congratulations (feat. Quavo) Post Malone",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440887757"
-    },
-    {
-      "title": "Want Some More",
-      "artist": "Nicki Minaj",
-      "catalog_id": "1440851767",
-      "query": "Want Some More Nicki Minaj",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440851767"
-    },
-    {
-      "title": "I'm Gone (feat. Young Dolph)",
-      "artist": "YFN Lucci",
-      "catalog_id": "1470692010",
-      "query": "I'm Gone (feat. Young Dolph) YFN Lucci",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1470692010"
-    },
-    {
-      "title": "a p p l y i n g . p r e s s u r e",
-      "artist": "J. Cole",
-      "catalog_id": "1567422342",
-      "query": "a p p l y i n g . p r e s s u r e J. Cole",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1567422342"
-    },
-    {
-      "title": "Alright",
-      "artist": "Kendrick Lamar",
-      "catalog_id": "1440829463",
-      "query": "Alright Kendrick Lamar",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440829463"
-    },
-    {
-      "title": "Amsterdam",
-      "artist": "Rick Ross",
-      "catalog_id": "1440718432",
-      "query": "Amsterdam Rick Ross",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1440718432"
-    },
-    {
-      "title": "Khartoum",
-      "artist": "Bas & Adekunle Gold",
-      "catalog_id": "1720258393",
-      "query": "Khartoum Bas & Adekunle Gold",
+      "title": "HALO",
+      "artist": "M3LON",
+      "catalog_id": "6769247133",
+      "query": "HALO M3LON",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1720258393"
+      "apple_music_url": "https://music.apple.com/us/song/6769247133"
     },
     {
-      "title": "Get Ready",
-      "artist": "Busta Rhymes, J Dilla, Leon Thomas & Ty Dolla $ign",
-      "catalog_id": "6842693666",
-      "query": "Get Ready Busta Rhymes, J Dilla, Leon Thomas & Ty Dolla $ign",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6842693666"
-    },
-    {
-      "title": "Like Wine",
-      "artist": "Dreamville & Lute",
-      "catalog_id": "1619448402",
-      "query": "Like Wine Dreamville & Lute",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1619448402"
-    },
-    {
-      "title": "Favourite In The Slums",
-      "artist": "Fredo & Marnz Malone",
-      "catalog_id": "6775746154",
-      "query": "Favourite In The Slums Fredo & Marnz Malone",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6775746154"
-    },
-    {
-      "title": "Hummingbird",
-      "artist": "Metro Boomin & James Blake",
-      "catalog_id": "1690685611",
-      "query": "Hummingbird Metro Boomin & James Blake",
+      "title": "STF CRAZE",
+      "artist": "Dikoo",
+      "catalog_id": "6770511430",
+      "query": "STF CRAZE Dikoo",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1690685611"
+      "apple_music_url": "https://music.apple.com/us/song/6770511430"
     },
     {
-      "title": "Favorite Song",
-      "artist": "Toosii",
-      "catalog_id": "1670756419",
-      "query": "Favorite Song Toosii",
+      "title": "On My Way",
+      "artist": "Zaki Amujei & Musta4a",
+      "catalog_id": "6792902502",
+      "query": "On My Way Zaki Amujei & Musta4a",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1670756419"
+      "apple_music_url": "https://music.apple.com/us/song/6792902502"
     },
     {
-      "title": "Tomorrow",
-      "artist": "GloRilla & CMG The Label",
-      "catalog_id": "1633780719",
-      "query": "Tomorrow GloRilla & CMG The Label",
+      "title": "Lala",
+      "artist": "Olivetheboy",
+      "catalog_id": "1891166350",
+      "query": "Lala Olivetheboy",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1633780719"
+      "apple_music_url": "https://music.apple.com/us/song/1891166350"
     },
     {
-      "title": "Rocketman (Remix) [feat. Kodak Black]",
-      "artist": "Boosie Badazz & Jeezy",
-      "catalog_id": "1689774322",
-      "query": "Rocketman (Remix) [feat. Kodak Black] Boosie Badazz & Jeezy",
+      "title": "Colours",
+      "artist": "ru.",
+      "catalog_id": "6781759914",
+      "query": "Colours ru.",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1689774322"
+      "apple_music_url": "https://music.apple.com/us/song/6781759914"
     },
     {
-      "title": "Danger (Spider)",
-      "artist": "Offset & JID",
-      "catalog_id": "1700521655",
-      "query": "Danger (Spider) Offset & JID",
+      "title": "Available",
+      "artist": "Saqi NFG",
+      "catalog_id": "6771132172",
+      "query": "Available Saqi NFG",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1700521655"
+      "apple_music_url": "https://music.apple.com/us/song/6771132172"
     },
     {
-      "title": "Shower Tears",
-      "artist": "Cardi B & Summer Walker",
-      "catalog_id": "1841677675",
-      "query": "Shower Tears Cardi B & Summer Walker",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1841677675"
-    },
-    {
-      "title": "Said Sum",
-      "artist": "Moneybagg Yo",
-      "catalog_id": "1532162079",
-      "query": "Said Sum Moneybagg Yo",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1532162079"
-    },
-    {
-      "title": "Obvious",
-      "artist": "Chris Brown",
-      "catalog_id": "1891759136",
-      "query": "Obvious Chris Brown",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1891759136"
-    },
-    {
-      "title": "So Good (feat. Kendrick Lamar)",
-      "artist": "Jhené Aiko",
-      "catalog_id": "6810716062",
-      "query": "So Good (feat. Kendrick Lamar) Jhené Aiko",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6810716062"
-    },
-    {
-      "title": "Westside",
-      "artist": "Alex Isley & Snoop Dogg",
-      "catalog_id": "6831393863",
-      "query": "Westside Alex Isley & Snoop Dogg",
+      "title": "Osiso (feat. DamianNedu)",
+      "artist": "cheemar",
+      "catalog_id": "6790582576",
+      "query": "Osiso (feat. DamianNedu) cheemar",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6831393863"
+      "apple_music_url": "https://music.apple.com/us/song/6790582576"
     },
     {
-      "title": "Strangers",
-      "artist": "Tink",
-      "catalog_id": "1883252372",
-      "query": "Strangers Tink",
+      "title": "Resonate",
+      "artist": "Billiana",
+      "catalog_id": "6795415441",
+      "query": "Resonate Billiana",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1883252372"
+      "apple_music_url": "https://music.apple.com/us/song/6795415441"
     },
     {
-      "title": "Somewhere to Fly",
-      "artist": "Kid Cudi & Don Toliver",
-      "catalog_id": "1647009124",
-      "query": "Somewhere to Fly Kid Cudi & Don Toliver",
+      "title": "Miss Me",
+      "artist": "Majeeed",
+      "catalog_id": "6778589998",
+      "query": "Miss Me Majeeed",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1647009124"
+      "apple_music_url": "https://music.apple.com/us/song/6778589998"
     },
     {
-      "title": "Azurea",
-      "artist": "Sango",
-      "catalog_id": "6834178165",
-      "query": "Azurea Sango",
+      "title": "Pretty Girls",
+      "artist": "Elinala",
+      "catalog_id": "6764139433",
+      "query": "Pretty Girls Elinala",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6834178165"
+      "apple_music_url": "https://music.apple.com/us/song/6764139433"
     },
     {
-      "title": "Ballin Ain't a Crime",
-      "artist": "Peezy",
-      "catalog_id": "1196961220",
-      "query": "Ballin Ain't a Crime Peezy",
+      "title": "From The Onset (feat. Joe Don Crack)",
+      "artist": "Saint Chicago",
+      "catalog_id": "6791278143",
+      "query": "From The Onset (feat. Joe Don Crack) Saint Chicago",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1196961220"
+      "apple_music_url": "https://music.apple.com/us/song/6791278143"
     },
     {
-      "title": "Bounce Out",
-      "artist": "Yungeen Ace",
-      "catalog_id": "6834069195",
-      "query": "Bounce Out Yungeen Ace",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6834069195"
-    },
-    {
-      "title": "You Was Right",
-      "artist": "Lil Uzi Vert",
-      "catalog_id": "1116298901",
-      "query": "You Was Right Lil Uzi Vert",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1116298901"
-    },
-    {
-      "title": "Tellin Ya",
-      "artist": "Belly Gang Kushington",
-      "catalog_id": "6829222428",
-      "query": "Tellin Ya Belly Gang Kushington",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6829222428"
-    },
-    {
-      "title": "Clap",
-      "artist": "Polo G",
-      "catalog_id": "6769903711",
-      "query": "Clap Polo G",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6769903711"
-    },
-    {
-      "title": "See You Again (feat. Charlie Puth)",
-      "artist": "Wiz Khalifa",
-      "catalog_id": "1029609244",
-      "query": "See You Again (feat. Charlie Puth) Wiz Khalifa",
+      "title": "Consider",
+      "artist": "Temkeyz",
+      "catalog_id": "6797469070",
+      "query": "Consider Temkeyz",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1029609244"
+      "apple_music_url": "https://music.apple.com/us/song/6797469070"
     },
     {
-      "title": "In A Minute",
-      "artist": "Lil Baby",
-      "catalog_id": "1648587330",
-      "query": "In A Minute Lil Baby",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1648587330"
-    },
-    {
-      "title": "WAIT FOR U (feat. Drake & Tems)",
-      "artist": "Future",
-      "catalog_id": "1621119447",
-      "query": "WAIT FOR U (feat. Drake & Tems) Future",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1621119447"
-    },
-    {
-      "title": "Check the Rhime",
-      "artist": "A Tribe Called Quest",
-      "catalog_id": "253696827",
-      "query": "Check the Rhime A Tribe Called Quest",
+      "title": "cease & desist",
+      "artist": "Osé",
+      "catalog_id": "6786027681",
+      "query": "cease & desist Osé",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/253696827"
+      "apple_music_url": "https://music.apple.com/us/song/6786027681"
+    },
+    {
+      "title": "Stars Misaligned II (feat. Abefe)",
+      "artist": "Shiloh Yodellé & oSHAMO",
+      "catalog_id": "6768366689",
+      "query": "Stars Misaligned II (feat. Abefe) Shiloh Yodellé & oSHAMO",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6768366689"
+    },
+    {
+      "title": "Fall",
+      "artist": "Jubed & Not3s",
+      "catalog_id": "6776488989",
+      "query": "Fall Jubed & Not3s",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6776488989"
+    },
+    {
+      "title": "Miss You",
+      "artist": "FAVE & Chike",
+      "catalog_id": "6771004463",
+      "query": "Miss You FAVE & Chike",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6771004463"
+    },
+    {
+      "title": "MILIKI",
+      "artist": "Brownboi vbz & Ozedikus",
+      "catalog_id": "6798260715",
+      "query": "MILIKI Brownboi vbz & Ozedikus",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6798260715"
+    },
+    {
+      "title": "Dàjú",
+      "artist": "Faith Martins",
+      "catalog_id": "6795330835",
+      "query": "Dàjú Faith Martins",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6795330835"
+    },
+    {
+      "title": "Enjoy",
+      "artist": "KaySo",
+      "catalog_id": "6789060980",
+      "query": "Enjoy KaySo",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6789060980"
+    },
+    {
+      "title": "Baba (feat. Zlatan)",
+      "artist": "Hotkid",
+      "catalog_id": "6771161133",
+      "query": "Baba (feat. Zlatan) Hotkid",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6771161133"
+    },
+    {
+      "title": "Free My Mind",
+      "artist": "OMAH LAY",
+      "catalog_id": "1591500880",
+      "query": "Free My Mind OMAH LAY",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1591500880"
+    },
+    {
+      "title": "Man On A Mission",
+      "artist": "Bori",
+      "catalog_id": "6774657119",
+      "query": "Man On A Mission Bori",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6774657119"
+    },
+    {
+      "title": "Trust (Ar Mahin)",
+      "artist": "Niariu",
+      "catalog_id": "6791581772",
+      "query": "Trust (Ar Mahin) Niariu",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6791581772"
+    },
+    {
+      "title": "Better",
+      "artist": "Khid Ceejay & Ema Onigah",
+      "catalog_id": "6797660788",
+      "query": "Better Khid Ceejay & Ema Onigah",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6797660788"
+    },
+    {
+      "title": "Always You",
+      "artist": "EAN & Nana Fofie",
+      "catalog_id": "6767023791",
+      "query": "Always You EAN & Nana Fofie",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6767023791"
+    },
+    {
+      "title": "MINIMUM (feat. døpelym)",
+      "artist": "SK 07",
+      "catalog_id": "6797604784",
+      "query": "MINIMUM (feat. døpelym) SK 07",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6797604784"
+    },
+    {
+      "title": "Bad Shild",
+      "artist": "S.O.A",
+      "catalog_id": "1469303994",
+      "query": "Bad Shild S.O.A",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1469303994"
+    },
+    {
+      "title": "Ballon D’or",
+      "artist": "Dallah",
+      "catalog_id": "6783570754",
+      "query": "Ballon D’or Dallah",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6783570754"
+    },
+    {
+      "title": "Teqi",
+      "artist": "Kitay & Yarden",
+      "catalog_id": "6782063802",
+      "query": "Teqi Kitay & Yarden",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6782063802"
+    },
+    {
+      "title": "Emotions",
+      "artist": "Maxee",
+      "catalog_id": "6793186460",
+      "query": "Emotions Maxee",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6793186460"
+    },
+    {
+      "title": "Kako Bi Chicken",
+      "artist": "Reminisce",
+      "catalog_id": "1516689537",
+      "query": "Kako Bi Chicken Reminisce",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1516689537"
+    },
+    {
+      "title": "Ammunition (feat. SAMAD)",
+      "artist": "Haystixx",
+      "catalog_id": "6790758158",
+      "query": "Ammunition (feat. SAMAD) Haystixx",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6790758158"
+    },
+    {
+      "title": "Omo Ope",
+      "artist": "NUEL GENIE, Billirano & Tiphe",
+      "catalog_id": "6787895876",
+      "query": "Omo Ope NUEL GENIE, Billirano & Tiphe",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6787895876"
+    },
+    {
+      "title": "Gravity",
+      "artist": "EMO Grae & BhadBoi OML",
+      "catalog_id": "6768747167",
+      "query": "Gravity EMO Grae & BhadBoi OML",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6768747167"
+    },
+    {
+      "title": "FFG",
+      "artist": "The Lagos Panic & Lady Donli",
+      "catalog_id": "6785006279",
+      "query": "FFG The Lagos Panic & Lady Donli",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6785006279"
+    },
+    {
+      "title": "PERFECT",
+      "artist": "Juls, KOJO BLAK & Minz",
+      "catalog_id": "1881960711",
+      "query": "PERFECT Juls, KOJO BLAK & Minz",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1881960711"
+    },
+    {
+      "title": "What If I Say",
+      "artist": "Fireboy DML",
+      "catalog_id": "1486438122",
+      "query": "What If I Say Fireboy DML",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1486438122"
+    },
+    {
+      "title": "lolufẹ́",
+      "artist": "Lodù",
+      "catalog_id": "6771038546",
+      "query": "lolufẹ́ Lodù",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6771038546"
+    },
+    {
+      "title": "Know You",
+      "artist": "Darkua & TAR1Q",
+      "catalog_id": "6798253448",
+      "query": "Know You Darkua & TAR1Q",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6798253448"
+    },
+    {
+      "title": "Can't Fight",
+      "artist": "Lianne La Havas",
+      "catalog_id": "1545263516",
+      "query": "Can't Fight Lianne La Havas",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1545263516"
+    },
+    {
+      "title": "Give It Away",
+      "artist": "Africaine & Nonso Amadi",
+      "catalog_id": "1889626038",
+      "query": "Give It Away Africaine & Nonso Amadi",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1889626038"
+    },
+    {
+      "title": "Make I Know",
+      "artist": "Fxrtune",
+      "catalog_id": "1875681718",
+      "query": "Make I Know Fxrtune",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1875681718"
+    },
+    {
+      "title": "EVERYTHING'S GON BE OK",
+      "artist": "FabulosSeth",
+      "catalog_id": "6795920659",
+      "query": "EVERYTHING'S GON BE OK FabulosSeth",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6795920659"
+    },
+    {
+      "title": "Mon Amie",
+      "artist": "Yiizi & TMZY",
+      "catalog_id": "1893443274",
+      "query": "Mon Amie Yiizi & TMZY",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1893443274"
     }
   ],
   "shortfall": 0,
@@ -415,10 +415,10 @@
   "tempo_filter": "Measured BPM preferred where available. Unknown tempo allowed.",
   "favorites": 0,
   "discoveries": 50,
-  "release_discoveries": 3,
-  "explicit_tracks": 34,
-  "naturally_nonexplicit_tracks": 16,
+  "release_discoveries": 0,
+  "explicit_tracks": 11,
+  "naturally_nonexplicit_tracks": 39,
   "censored_tracks": 0,
-  "rotation_title": "heavy heart light steps after dark",
-  "naming_mood": "pain-into-power"
+  "rotation_title": "no stress just rhythm midnight",
+  "naming_mood": "lagos-after-dark"
 }
