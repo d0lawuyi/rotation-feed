@@ -1,424 +1,424 @@
 {
-  "name": "Midday Motion",
-  "local_time": "2026-12-26T13:46:50.014731-05:00",
+  "name": "Pop",
+  "local_time": "2026-12-26T14:07:17.603436-05:00",
   "target": 50,
   "mix_id": "2026-12-26-1336",
-  "playlist_name": "on my wavelength daytime",
+  "playlist_name": "good vibrations afternoon",
   "valid_from": "2026-12-26T13:36:00-05:00",
   "expires_at": "2026-12-26T17:00:00-05:00",
   "schema_version": 3,
   "tracks": [
     {
-      "title": "Who Needs Enemies?",
-      "artist": "Kenzo Str8Drop",
-      "catalog_id": "6788083861",
-      "query": "Who Needs Enemies? Kenzo Str8Drop",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6788083861"
-    },
-    {
-      "title": "Cocaine Clouds",
-      "artist": "French The Kid",
-      "catalog_id": "6763084171",
-      "query": "Cocaine Clouds French The Kid",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6763084171"
-    },
-    {
-      "title": "Tears",
-      "artist": "Bugzy Malone",
-      "catalog_id": "6773958914",
-      "query": "Tears Bugzy Malone",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6773958914"
-    },
-    {
-      "title": "Summer Chills",
-      "artist": "Mowgs",
-      "catalog_id": "6798778800",
-      "query": "Summer Chills Mowgs",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6798778800"
-    },
-    {
-      "title": "Morgan Rogers",
-      "artist": "Marnz Malone",
-      "catalog_id": "6793155488",
-      "query": "Morgan Rogers Marnz Malone",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6793155488"
-    },
-    {
-      "title": "F**k Up",
-      "artist": "Pa Salieu",
-      "catalog_id": "6837367743",
-      "query": "F**k Up Pa Salieu",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6837367743"
-    },
-    {
-      "title": "Nu Crack",
-      "artist": "Nines",
-      "catalog_id": "6838736293",
-      "query": "Nu Crack Nines",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6838736293"
-    },
-    {
-      "title": "MY FLEX",
-      "artist": "ArrDee",
-      "catalog_id": "6836347702",
-      "query": "MY FLEX ArrDee",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6836347702"
-    },
-    {
-      "title": "Summertime",
-      "artist": "Booter Bee",
-      "catalog_id": "6818081861",
-      "query": "Summertime Booter Bee",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6818081861"
-    },
-    {
-      "title": "Criss Cross",
-      "artist": "Finessekid",
-      "catalog_id": "6792686295",
-      "query": "Criss Cross Finessekid",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6792686295"
-    },
-    {
-      "title": "I'm Okay With Being Lonely",
-      "artist": "Cristale",
-      "catalog_id": "6795569692",
-      "query": "I'm Okay With Being Lonely Cristale",
+      "title": "WORSHIP",
+      "artist": "Asake & DJ Snake",
+      "catalog_id": "1882144650",
+      "query": "WORSHIP Asake & DJ Snake",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6795569692"
+      "apple_music_url": "https://music.apple.com/us/song/1882144650"
     },
     {
-      "title": "Race",
-      "artist": "Chy Cartier",
-      "catalog_id": "6821981325",
-      "query": "Race Chy Cartier",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6821981325"
-    },
-    {
-      "title": "broken vase",
-      "artist": "SINN6R",
-      "catalog_id": "6775620454",
-      "query": "broken vase SINN6R",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6775620454"
-    },
-    {
-      "title": "Franklin Saint",
-      "artist": "Pozer",
-      "catalog_id": "1892430059",
-      "query": "Franklin Saint Pozer",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1892430059"
-    },
-    {
-      "title": "Kongosa",
-      "artist": "KinKai",
-      "catalog_id": "6773704944",
-      "query": "Kongosa KinKai",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6773704944"
-    },
-    {
-      "title": "COS OF YOU",
-      "artist": "Morrisson",
-      "catalog_id": "6817308933",
-      "query": "COS OF YOU Morrisson",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6817308933"
-    },
-    {
-      "title": "LAMINE YAMAL (feat. La Pantera)",
-      "artist": "Nemzzz",
-      "catalog_id": "6831729744",
-      "query": "LAMINE YAMAL (feat. La Pantera) Nemzzz",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6831729744"
-    },
-    {
-      "title": "Kryptonite",
-      "artist": "KayMuni",
-      "catalog_id": "6833921320",
-      "query": "Kryptonite KayMuni",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6833921320"
-    },
-    {
-      "title": "Same Emotions",
-      "artist": "Joe James & Dave",
-      "catalog_id": "6770643004",
-      "query": "Same Emotions Joe James & Dave",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6770643004"
-    },
-    {
-      "title": "Footprints In The Sand",
-      "artist": "Chip & Parker Ighile",
-      "catalog_id": "6828171923",
-      "query": "Footprints In The Sand Chip & Parker Ighile",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6828171923"
-    },
-    {
-      "title": "Hello Miss",
-      "artist": "Marlo & 163Margs",
-      "catalog_id": "6818205088",
-      "query": "Hello Miss Marlo & 163Margs",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6818205088"
-    },
-    {
-      "title": "Manny Made",
-      "artist": "Suggz & Aitch",
-      "catalog_id": "6808267552",
-      "query": "Manny Made Suggz & Aitch",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6808267552"
-    },
-    {
-      "title": "Target",
-      "artist": "Catch & Young Adz",
-      "catalog_id": "6769368474",
-      "query": "Target Catch & Young Adz",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6769368474"
-    },
-    {
-      "title": "You Know (Southside) [feat. Dirtbike LB, D-Block Europe & Ling Hussle]",
-      "artist": "Krept & Konan",
-      "catalog_id": "6842181304",
-      "query": "You Know (Southside) [feat. Dirtbike LB, D-Block Europe & Ling Hussle] Krept & Konan",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6842181304"
-    },
-    {
-      "title": "SOUND OF THE SOUTH",
-      "artist": "BexBlu & Paul Stephan",
-      "catalog_id": "6819750580",
-      "query": "SOUND OF THE SOUTH BexBlu & Paul Stephan",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6819750580"
-    },
-    {
-      "title": "#getit",
-      "artist": "El Londo & kwes e",
-      "catalog_id": "6834479531",
-      "query": "#getit El Londo & kwes e",
+      "title": "So Easy (To Fall In Love)",
+      "artist": "Olivia Dean",
+      "catalog_id": "1817609507",
+      "query": "So Easy (To Fall In Love) Olivia Dean",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6834479531"
+      "apple_music_url": "https://music.apple.com/us/song/1817609507"
     },
     {
-      "title": "Whine For Me",
-      "artist": "Young T & Young T & Bugsey",
-      "catalog_id": "6795980883",
-      "query": "Whine For Me Young T & Young T & Bugsey",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6795980883"
-    },
-    {
-      "title": "Up (feat. Tiggs Da Author)",
-      "artist": "Little Torment & Tiggs Da Author",
-      "catalog_id": "6818558753",
-      "query": "Up (feat. Tiggs Da Author) Little Torment & Tiggs Da Author",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6818558753"
-    },
-    {
-      "title": "VI",
-      "artist": "Flashy Sillah, Groundworks & W1ZZY",
-      "catalog_id": "6844623934",
-      "query": "VI Flashy Sillah, Groundworks & W1ZZY",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6844623934"
-    },
-    {
-      "title": "Sicily",
-      "artist": "Kofi Stone & Mahalia",
-      "catalog_id": "6812687763",
-      "query": "Sicily Kofi Stone & Mahalia",
+      "title": "The End Of The World (From “Avengers: Doomsday”)",
+      "artist": "SIENNA SPIRO",
+      "catalog_id": "6838484084",
+      "query": "The End Of The World (From “Avengers: Doomsday”) SIENNA SPIRO",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6812687763"
+      "apple_music_url": "https://music.apple.com/us/song/6838484084"
     },
     {
-      "title": "Made Men",
-      "artist": "Asco & Fredo",
-      "catalog_id": "6788681967",
-      "query": "Made Men Asco & Fredo",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6788681967"
-    },
-    {
-      "title": "Black Woman",
-      "artist": "Shaybo",
-      "catalog_id": "6823817655",
-      "query": "Black Woman Shaybo",
+      "title": "Baby (feat. Ludacris)",
+      "artist": "Justin Bieber",
+      "catalog_id": "1440661545",
+      "query": "Baby (feat. Ludacris) Justin Bieber",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6823817655"
+      "apple_music_url": "https://music.apple.com/us/song/1440661545"
     },
     {
-      "title": "Time is money",
-      "artist": "LeoStayTrill",
-      "catalog_id": "6813507542",
-      "query": "Time is money LeoStayTrill",
+      "title": "My Love (feat. T.I.)",
+      "artist": "Justin Timberlake",
+      "catalog_id": "400946439",
+      "query": "My Love (feat. T.I.) Justin Timberlake",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6813507542"
+      "apple_music_url": "https://music.apple.com/us/song/400946439"
     },
     {
-      "title": "LIFETIME",
-      "artist": "M Huncho",
-      "catalog_id": "6836993588",
-      "query": "LIFETIME M Huncho",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6836993588"
-    },
-    {
-      "title": "Currency",
-      "artist": "Skepta",
-      "catalog_id": "6817875041",
-      "query": "Currency Skepta",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6817875041"
-    },
-    {
-      "title": "Apple Watch",
-      "artist": "Carns Hill & K-Trap",
-      "catalog_id": "6835908147",
-      "query": "Apple Watch Carns Hill & K-Trap",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6835908147"
-    },
-    {
-      "title": "PLACE",
-      "artist": "Novelist",
-      "catalog_id": "6828003977",
-      "query": "PLACE Novelist",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6828003977"
-    },
-    {
-      "title": "UR PLACE!",
-      "artist": "Ledbyher & 03 Greedo",
-      "catalog_id": "6827667089",
-      "query": "UR PLACE! Ledbyher & 03 Greedo",
+      "title": "Mr. Know It All",
+      "artist": "Teddy Swims",
+      "catalog_id": "1889361602",
+      "query": "Mr. Know It All Teddy Swims",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6827667089"
+      "apple_music_url": "https://music.apple.com/us/song/1889361602"
     },
     {
-      "title": "Loro Piana (feat. Mensa)",
-      "artist": "Russ Millions",
-      "catalog_id": "6830725551",
-      "query": "Loro Piana (feat. Mensa) Russ Millions",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6830725551"
-    },
-    {
-      "title": "whine am well (feat. onoola-sama)",
-      "artist": "Len Lucci",
-      "catalog_id": "6833691204",
-      "query": "whine am well (feat. onoola-sama) Len Lucci",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6833691204"
-    },
-    {
-      "title": "MUST BE A MAN",
-      "artist": "KhakiKid",
-      "catalog_id": "6823230384",
-      "query": "MUST BE A MAN KhakiKid",
+      "title": "I Just Might",
+      "artist": "Bruno Mars",
+      "catalog_id": "1866732800",
+      "query": "I Just Might Bruno Mars",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6823230384"
+      "apple_music_url": "https://music.apple.com/us/song/1866732800"
     },
     {
-      "title": "DOING THE MOST (feat. Nemzzz)",
-      "artist": "K-Trap",
-      "catalog_id": "6785890097",
-      "query": "DOING THE MOST (feat. Nemzzz) K-Trap",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6785890097"
-    },
-    {
-      "title": "WEIGHT",
-      "artist": "THIAGO.",
-      "catalog_id": "6834041378",
-      "query": "WEIGHT THIAGO.",
+      "title": "WHERE IS MY HUSBAND!",
+      "artist": "RAYE",
+      "catalog_id": "1838737598",
+      "query": "WHERE IS MY HUSBAND! RAYE",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6834041378"
+      "apple_music_url": "https://music.apple.com/us/song/1838737598"
     },
     {
-      "title": "Change",
-      "artist": "deed0t",
-      "catalog_id": "6824899100",
-      "query": "Change deed0t",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6824899100"
-    },
-    {
-      "title": "BOUNCE PON IT",
-      "artist": "Ms Banks",
-      "catalog_id": "6813706369",
-      "query": "BOUNCE PON IT Ms Banks",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6813706369"
-    },
-    {
-      "title": "Leave Me Alone",
-      "artist": "Travy",
-      "catalog_id": "6817884530",
-      "query": "Leave Me Alone Travy",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6817884530"
-    },
-    {
-      "title": "Turnt To A Target",
-      "artist": "Headie One",
-      "catalog_id": "6788695717",
-      "query": "Turnt To A Target Headie One",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6788695717"
-    },
-    {
-      "title": "idk idk",
-      "artist": "Jim Legxacy",
-      "catalog_id": "1886524286",
-      "query": "idk idk Jim Legxacy",
+      "title": "Midnight Sun",
+      "artist": "Zara Larsson",
+      "catalog_id": "1817499251",
+      "query": "Midnight Sun Zara Larsson",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1886524286"
+      "apple_music_url": "https://music.apple.com/us/song/1817499251"
     },
     {
-      "title": "Hometown Hero",
-      "artist": "Ceebo & UK Rap Daily",
-      "catalog_id": "6835406290",
-      "query": "Hometown Hero Ceebo & UK Rap Daily",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6835406290"
+      "title": "Beautiful Things",
+      "artist": "Benson Boone",
+      "catalog_id": "1724488124",
+      "query": "Beautiful Things Benson Boone",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1724488124"
     },
     {
-      "title": "By Any Means",
-      "artist": "Dezzie, Izzpot & Clavish",
-      "catalog_id": "6801237094",
-      "query": "By Any Means Dezzie, Izzpot & Clavish",
+      "title": "Coming Up Roses",
+      "artist": "Harry Styles",
+      "catalog_id": "1870984045",
+      "query": "Coming Up Roses Harry Styles",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1870984045"
+    },
+    {
+      "title": "Homewrecker",
+      "artist": "sombr",
+      "catalog_id": "1871595253",
+      "query": "Homewrecker sombr",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1871595253"
+    },
+    {
+      "title": "Sweet Caroline (Single Version)",
+      "artist": "Neil Diamond",
+      "catalog_id": "1469586793",
+      "query": "Sweet Caroline (Single Version) Neil Diamond",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1469586793"
+    },
+    {
+      "title": "Babydoll",
+      "artist": "Jamie Miller & Antonio Cipriano",
+      "catalog_id": "6812888327",
+      "query": "Babydoll Jamie Miller & Antonio Cipriano",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6812888327"
+    },
+    {
+      "title": "Step into Christmas",
+      "artist": "Elton John",
+      "catalog_id": "1484999360",
+      "query": "Step into Christmas Elton John",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1484999360"
+    },
+    {
+      "title": "Have Yourself A Merry Little Christmas",
+      "artist": "Judy Garland",
+      "catalog_id": "1434927132",
+      "query": "Have Yourself A Merry Little Christmas Judy Garland",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1434927132"
+    },
+    {
+      "title": "Good Luck, Babe!",
+      "artist": "Chappell Roan",
+      "catalog_id": "1737497080",
+      "query": "Good Luck, Babe! Chappell Roan",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1737497080"
+    },
+    {
+      "title": "Animal",
+      "artist": "KATSEYE",
+      "catalog_id": "6793209964",
+      "query": "Animal KATSEYE",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6793209964"
+    },
+    {
+      "title": "Take Me Home, Country Roads (Original Version)",
+      "artist": "John Denver",
+      "catalog_id": "511074294",
+      "query": "Take Me Home, Country Roads (Original Version) John Denver",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/511074294"
+    },
+    {
+      "title": "You Get What You Give",
+      "artist": "New Radicals",
+      "catalog_id": "1440762717",
+      "query": "You Get What You Give New Radicals",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1440762717"
+    },
+    {
+      "title": "Stayin' Alive",
+      "artist": "Bee Gees",
+      "catalog_id": "1442259185",
+      "query": "Stayin' Alive Bee Gees",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1442259185"
+    },
+    {
+      "title": "Edge of the Knife",
+      "artist": "Zhou Shen",
+      "catalog_id": "6852120362",
+      "query": "Edge of the Knife Zhou Shen",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6852120362"
+    },
+    {
+      "title": "Dai Dai",
+      "artist": "Shakira & Burna Boy",
+      "catalog_id": "6768469976",
+      "query": "Dai Dai Shakira & Burna Boy",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6768469976"
+    },
+    {
+      "title": "Here With Me",
+      "artist": "Dido",
+      "catalog_id": "254578547",
+      "query": "Here With Me Dido",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/254578547"
+    },
+    {
+      "title": "Breakaway",
+      "artist": "Kelly Clarkson",
+      "catalog_id": "275765378",
+      "query": "Breakaway Kelly Clarkson",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/275765378"
+    },
+    {
+      "title": "hate that i made you love me",
+      "artist": "Ariana Grande",
+      "catalog_id": "6763656725",
+      "query": "hate that i made you love me Ariana Grande",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6763656725"
+    },
+    {
+      "title": "Last Christmas",
+      "artist": "Wham!",
+      "catalog_id": "282658482",
+      "query": "Last Christmas Wham!",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/282658482"
+    },
+    {
+      "title": "brand new chanel$",
+      "artist": "Slayyyter",
+      "catalog_id": "6793636948",
+      "query": "brand new chanel$ Slayyyter",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6801237094"
+      "apple_music_url": "https://music.apple.com/us/song/6793636948"
+    },
+    {
+      "title": "Housewife",
+      "artist": "Tate McRae",
+      "catalog_id": "6822497774",
+      "query": "Housewife Tate McRae",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6822497774"
+    },
+    {
+      "title": "Everybody Wants to Rule the World",
+      "artist": "Tears for Fears",
+      "catalog_id": "1440813515",
+      "query": "Everybody Wants to Rule the World Tears for Fears",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1440813515"
+    },
+    {
+      "title": "I Feel Love",
+      "artist": "Donna Summer",
+      "catalog_id": "1442959426",
+      "query": "I Feel Love Donna Summer",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1442959426"
+    },
+    {
+      "title": "Jump (For My Love)",
+      "artist": "The Pointer Sisters",
+      "catalog_id": "298411238",
+      "query": "Jump (For My Love) The Pointer Sisters",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/298411238"
+    },
+    {
+      "title": "Dancing Queen",
+      "artist": "ABBA",
+      "catalog_id": "1422648513",
+      "query": "Dancing Queen ABBA",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1422648513"
+    },
+    {
+      "title": "drop dead",
+      "artist": "Olivia Rodrigo",
+      "catalog_id": "1889992113",
+      "query": "drop dead Olivia Rodrigo",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1889992113"
+    },
+    {
+      "title": "River",
+      "artist": "Joni Mitchell",
+      "catalog_id": "1492263130",
+      "query": "River Joni Mitchell",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1492263130"
+    },
+    {
+      "title": "Just Give Me a Reason (feat. Nate Ruess)",
+      "artist": "P!nk",
+      "catalog_id": "545398139",
+      "query": "Just Give Me a Reason (feat. Nate Ruess) P!nk",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/545398139"
+    },
+    {
+      "title": "Careless Whisper",
+      "artist": "George Michael",
+      "catalog_id": "429945616",
+      "query": "Careless Whisper George Michael",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/429945616"
+    },
+    {
+      "title": "UNETHICAL",
+      "artist": "Faouzia",
+      "catalog_id": "1826530261",
+      "query": "UNETHICAL Faouzia",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1826530261"
+    },
+    {
+      "title": "I'm with You",
+      "artist": "Avril Lavigne",
+      "catalog_id": "315025828",
+      "query": "I'm with You Avril Lavigne",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/315025828"
+    },
+    {
+      "title": "Thriller",
+      "artist": "Michael Jackson",
+      "catalog_id": "269573303",
+      "query": "Thriller Michael Jackson",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/269573303"
+    },
+    {
+      "title": "Go Easy",
+      "artist": "Dua Lipa",
+      "catalog_id": "6812477282",
+      "query": "Go Easy Dua Lipa",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6812477282"
+    },
+    {
+      "title": "Forever Young",
+      "artist": "Alphaville",
+      "catalog_id": "73255043",
+      "query": "Forever Young Alphaville",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/73255043"
+    },
+    {
+      "title": "A Thousand Miles",
+      "artist": "The Paradox",
+      "catalog_id": "6848439654",
+      "query": "A Thousand Miles The Paradox",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6848439654"
+    },
+    {
+      "title": "Love is Blind",
+      "artist": "CODE KUNST & Jung Kook",
+      "catalog_id": "6841269754",
+      "query": "Love is Blind CODE KUNST & Jung Kook",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6841269754"
+    },
+    {
+      "title": "Soda Pop",
+      "artist": "Saja Boys, Andrew Choi, Neckwav, Danny Chung, KEVIN WOO, samUIL Lee & KPop Demon Hunters Cast",
+      "catalog_id": "1820264147",
+      "query": "Soda Pop Saja Boys, Andrew Choi, Neckwav, Danny Chung, KEVIN WOO, samUIL Lee & KPop Demon Hunters Cast",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1820264147"
+    },
+    {
+      "title": "All I Want for Christmas Is You",
+      "artist": "Mariah Carey",
+      "catalog_id": "585972803",
+      "query": "All I Want for Christmas Is You Mariah Carey",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/585972803"
+    },
+    {
+      "title": "Baby, It's Cold Outside (feat. Kelly Clarkson)",
+      "artist": "John Legend",
+      "catalog_id": "1485014354",
+      "query": "Baby, It's Cold Outside (feat. Kelly Clarkson) John Legend",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1485014354"
+    },
+    {
+      "title": "Mary, Did You Know?",
+      "artist": "Pentatonix",
+      "catalog_id": "1049043307",
+      "query": "Mary, Did You Know? Pentatonix",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1049043307"
+    },
+    {
+      "title": "Merry Christmas, Happy Holidays",
+      "artist": "*NSYNC",
+      "catalog_id": "258617959",
+      "query": "Merry Christmas, Happy Holidays *NSYNC",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/258617959"
+    },
+    {
+      "title": "bloodstream",
+      "artist": "Alyssa Grace",
+      "catalog_id": "6783576167",
+      "query": "bloodstream Alyssa Grace",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6783576167"
     }
   ],
   "shortfall": 0,
   "catalog_verified": true,
-  "engine_version": "6.0.0",
+  "engine_version": "6.3.0",
   "tempo_filter": "Measured BPM preferred where available. Unknown tempo allowed.",
   "favorites": 0,
   "discoveries": 50,
-  "release_discoveries": 11,
-  "explicit_tracks": 41,
-  "naturally_nonexplicit_tracks": 9,
+  "release_discoveries": 4,
+  "explicit_tracks": 1,
+  "naturally_nonexplicit_tracks": 49,
   "censored_tracks": 0,
-  "rotation_title": "on my wavelength daytime",
-  "naming_mood": "uk-rap"
+  "rotation_title": "good vibrations afternoon",
+  "naming_mood": "pop"
 }
