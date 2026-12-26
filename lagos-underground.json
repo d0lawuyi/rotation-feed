@@ -2,101 +2,65 @@
   "name": "Lagos Underground",
   "playlist_name": "Lagos Underground",
   "mix_id": "lagos-2026-12-26-1336",
-  "local_time": "2026-12-26T13:46:50.014731-05:00",
+  "local_time": "2026-12-26T14:07:17.603436-05:00",
   "target": 20,
   "catalog_verified": true,
-  "shortfall": 5,
+  "shortfall": 11,
   "schema_version": 3,
   "tracks": [
     {
-      "title": "Make Sense",
+      "title": "Choco",
       "artist": "Zaylevelten",
-      "catalog_id": "6838872172",
-      "query": "Make Sense Zaylevelten"
+      "catalog_id": "6838872337",
+      "query": "Choco Zaylevelten"
     },
     {
-      "title": "Kolomental",
+      "title": "NEED IT",
+      "artist": "DaveTheOracle & Zen Univrse",
+      "catalog_id": "6778601968",
+      "query": "NEED IT DaveTheOracle & Zen Univrse"
+    },
+    {
+      "title": "Ama P",
       "artist": "Mavo",
-      "catalog_id": "1718979909",
-      "query": "Kolomental Mavo"
+      "catalog_id": "1736211138",
+      "query": "Ama P Mavo"
     },
     {
-      "title": "I DON’t MiND (feat. Suono Sai)",
-      "artist": "DaveTheOracle",
-      "catalog_id": "1886797749",
-      "query": "I DON’t MiND (feat. Suono Sai) DaveTheOracle"
+      "title": "2 sl1ck",
+      "artist": "ARTSALGHUL & Blaqbonez",
+      "catalog_id": "1879834129",
+      "query": "2 sl1ck ARTSALGHUL & Blaqbonez"
     },
     {
-      "title": "Hustle",
-      "artist": "Zen Univrse",
-      "catalog_id": "1783498069",
-      "query": "Hustle Zen Univrse"
+      "title": "FL STUDIO",
+      "artist": "scottyolorin & R33NZO",
+      "catalog_id": "1882490923",
+      "query": "FL STUDIO scottyolorin & R33NZO"
     },
     {
-      "title": "BroKE boYs!",
-      "artist": "adlomooba & scottyolorin",
-      "catalog_id": "1784360278",
-      "query": "BroKE boYs! adlomooba & scottyolorin"
-    },
-    {
-      "title": "Addicted",
+      "title": "Kwanta (feat. Zaylevelten)",
       "artist": "Ayjay bobo",
-      "catalog_id": "6783080824",
-      "query": "Addicted Ayjay bobo"
+      "catalog_id": "1838880616",
+      "query": "Kwanta (feat. Zaylevelten) Ayjay bobo"
     },
     {
-      "title": "Chose Me",
-      "artist": "Famous Pluto & Zaylevelten",
-      "catalog_id": "6767193828",
-      "query": "Chose Me Famous Pluto & Zaylevelten"
+      "title": "I KNO (GOLD RANGER)",
+      "artist": "JoeyXcv & scottyolorin",
+      "catalog_id": "1856082522",
+      "query": "I KNO (GOLD RANGER) JoeyXcv & scottyolorin"
     },
     {
-      "title": "Expensive Shit",
+      "title": "ar1gato",
+      "artist": "ARTSALGHUL",
+      "catalog_id": "1885663967",
+      "query": "ar1gato ARTSALGHUL"
+    },
+    {
+      "title": "Feel Nice",
       "artist": "Mavo",
-      "catalog_id": "1736211137",
-      "query": "Expensive Shit Mavo"
-    },
-    {
-      "title": "ROCK$TA LIVIN",
-      "artist": "R33NZO",
-      "catalog_id": "1852323852",
-      "query": "ROCK$TA LIVIN R33NZO"
-    },
-    {
-      "title": "osas ighodaro",
-      "artist": "ARTSALGHUL",
-      "catalog_id": "1810315663",
-      "query": "osas ighodaro ARTSALGHUL"
-    },
-    {
-      "title": "Wassup",
-      "artist": "Txmmyily",
-      "catalog_id": "6767054655",
-      "query": "Wassup Txmmyily"
-    },
-    {
-      "title": "MY HUSTLE",
-      "artist": "scottyolorin",
-      "catalog_id": "1849926691",
-      "query": "MY HUSTLE scottyolorin"
-    },
-    {
-      "title": "Yes(Crazy)",
-      "artist": "DaveTheOracle",
-      "catalog_id": "1857483136",
-      "query": "Yes(Crazy) DaveTheOracle"
-    },
-    {
-      "title": "Bobo (Try)",
-      "artist": "Zen Univrse",
-      "catalog_id": "1808662169",
-      "query": "Bobo (Try) Zen Univrse"
-    },
-    {
-      "title": ".alhaji.",
-      "artist": "ARTSALGHUL",
-      "catalog_id": "1851896240",
-      "query": ".alhaji. ARTSALGHUL"
+      "catalog_id": "1753833086",
+      "query": "Feel Nice Mavo"
     }
   ]
 }
