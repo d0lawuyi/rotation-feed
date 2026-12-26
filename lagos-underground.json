@@ -1,11 +1,11 @@
 {
   "name": "Lagos Underground",
   "playlist_name": "Lagos Underground",
-  "mix_id": "lagos-2026-12-25-2024",
-  "local_time": "2026-12-25T20:31:39.210125-05:00",
+  "mix_id": "lagos-2026-12-26-0000",
+  "local_time": "2026-12-26T00:06:45.434237-05:00",
   "target": 20,
   "catalog_verified": true,
-  "shortfall": 4,
+  "shortfall": 5,
   "schema_version": 3,
   "tracks": [
     {
@@ -57,16 +57,10 @@
       "query": "Expensive Shit Mavo"
     },
     {
-      "title": "Sam Loco",
-      "artist": "R33NZO & Khaid",
-      "catalog_id": "6812892468",
-      "query": "Sam Loco R33NZO & Khaid"
-    },
-    {
-      "title": "Bobo (Try)",
-      "artist": "Zen Univrse",
-      "catalog_id": "1808662169",
-      "query": "Bobo (Try) Zen Univrse"
+      "title": "ROCK$TA LIVIN",
+      "artist": "R33NZO",
+      "catalog_id": "1852323852",
+      "query": "ROCK$TA LIVIN R33NZO"
     },
     {
       "title": "osas ighodaro",
@@ -93,10 +87,10 @@
       "query": "Yes(Crazy) DaveTheOracle"
     },
     {
-      "title": "ROCK$TA LIVIN",
-      "artist": "R33NZO",
-      "catalog_id": "1852323852",
-      "query": "ROCK$TA LIVIN R33NZO"
+      "title": "Bobo (Try)",
+      "artist": "Zen Univrse",
+      "catalog_id": "1808662169",
+      "query": "Bobo (Try) Zen Univrse"
     },
     {
       "title": ".alhaji.",
