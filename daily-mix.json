@@ -1,424 +1,424 @@
 {
-  "name": "Sunday Gospel",
-  "local_time": "2026-12-27T00:06:29.223184-05:00",
+  "name": "Melodic Rap",
+  "local_time": "2026-12-31T20:32:08.569142-05:00",
   "target": 50,
-  "mix_id": "2026-12-27-0000",
-  "playlist_name": "sunday prayers and praise midnight",
-  "valid_from": "2026-12-27T00:00:00-05:00",
-  "expires_at": "2026-12-27T03:24:00-05:00",
+  "mix_id": "2026-12-31-2024",
+  "playlist_name": "everything i never said after sunset",
+  "valid_from": "2026-12-31T20:24:00-05:00",
+  "expires_at": "2027-01-01T00:00:00-05:00",
   "schema_version": 3,
   "tracks": [
     {
-      "title": "Praise The Lord",
-      "artist": "Nathaniel Bassey",
-      "catalog_id": "6798239036",
-      "query": "Praise The Lord Nathaniel Bassey",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6798239036"
+      "title": "Pipe Down (feat. Travis Scott)",
+      "artist": "Young Thug",
+      "catalog_id": "6850251545",
+      "query": "Pipe Down (feat. Travis Scott) Young Thug",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6850251545"
     },
     {
-      "title": "PRODIGAL",
-      "artist": "Greatman Takit",
-      "catalog_id": "6793461952",
-      "query": "PRODIGAL Greatman Takit",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6793461952"
+      "title": "Exit",
+      "artist": "YoungBoy Never Broke Again",
+      "catalog_id": "6848881455",
+      "query": "Exit YoungBoy Never Broke Again",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6848881455"
     },
     {
-      "title": "Morning Messenger",
-      "artist": "Madison Ryann Ward & gio.",
-      "catalog_id": "1845778404",
-      "query": "Morning Messenger Madison Ryann Ward & gio.",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1845778404"
+      "title": "Pumping Gas (feat. Marnz Malone)",
+      "artist": "Russ Millions",
+      "catalog_id": "6773821379",
+      "query": "Pumping Gas (feat. Marnz Malone) Russ Millions",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6773821379"
     },
     {
-      "title": "NEW SEASON",
-      "artist": "Forrest Frank",
-      "catalog_id": "6830512714",
-      "query": "NEW SEASON Forrest Frank",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6830512714"
+      "title": "Most Highest",
+      "artist": "Lil Baby",
+      "catalog_id": "6839383689",
+      "query": "Most Highest Lil Baby",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6839383689"
     },
     {
-      "title": "NEED YOU (feat. Lecrae)",
-      "artist": "Ryan Trey",
-      "catalog_id": "6808691900",
-      "query": "NEED YOU (feat. Lecrae) Ryan Trey",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6808691900"
+      "title": "SO FAR",
+      "artist": "Yung Wolf",
+      "catalog_id": "6812863005",
+      "query": "SO FAR Yung Wolf",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6812863005"
     },
     {
-      "title": "I Got Saved (feat. Chris Brown) [Live]",
-      "artist": "Elevation Worship",
-      "catalog_id": "1870678652",
-      "query": "I Got Saved (feat. Chris Brown) [Live] Elevation Worship",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1870678652"
+      "title": "SOMEBODY LOVES ME",
+      "artist": "PARTYNEXTDOOR & Drake",
+      "catalog_id": "6814096111",
+      "query": "SOMEBODY LOVES ME PARTYNEXTDOOR & Drake",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6814096111"
     },
     {
-      "title": "When The Tears Fall (feat. Tim Hughes)",
-      "artist": "Tasha Layton",
-      "catalog_id": "1825491667",
-      "query": "When The Tears Fall (feat. Tim Hughes) Tasha Layton",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1825491667"
+      "title": "McLaren Truck",
+      "artist": "Pooh Shiesty",
+      "catalog_id": "6803703845",
+      "query": "McLaren Truck Pooh Shiesty",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6803703845"
     },
     {
-      "title": "Remember The Miracles",
-      "artist": "Brandon Lake & Hank Bentley",
-      "catalog_id": "1820019057",
-      "query": "Remember The Miracles Brandon Lake & Hank Bentley",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1820019057"
+      "title": "Get In There",
+      "artist": "MAF Teeski",
+      "catalog_id": "6804855489",
+      "query": "Get In There MAF Teeski",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6804855489"
     },
     {
-      "title": "Intentional",
-      "artist": "Blanca",
-      "catalog_id": "1808702055",
-      "query": "Intentional Blanca",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1808702055"
+      "title": "BRABUS MUSIC",
+      "artist": "Hurricane Wisdom",
+      "catalog_id": "6839304508",
+      "query": "BRABUS MUSIC Hurricane Wisdom",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6839304508"
     },
     {
-      "title": "Woke Up This Morning",
-      "artist": "Nathan Davis Jr",
-      "catalog_id": "1798877362",
-      "query": "Woke Up This Morning Nathan Davis Jr",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1798877362"
+      "title": "VOGUE (feat. Tame Impala & FKA twigs)",
+      "artist": "Don Toliver",
+      "catalog_id": "6842594052",
+      "query": "VOGUE (feat. Tame Impala & FKA twigs) Don Toliver",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6842594052"
     },
     {
-      "title": "You Are the Living Word",
-      "artist": "Ryan Ofei",
-      "catalog_id": "6839516228",
-      "query": "You Are the Living Word Ryan Ofei",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6839516228"
+      "title": "GHOST.",
+      "artist": "YFN Lucci",
+      "catalog_id": "1840502523",
+      "query": "GHOST. YFN Lucci",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1840502523"
     },
     {
-      "title": "What A Miracle Feels Like (Live From Austin City Limits, Austin, TX, 2026)",
-      "artist": "Tauren Wells & Naomi Raine",
-      "catalog_id": "6848743625",
-      "query": "What A Miracle Feels Like (Live From Austin City Limits, Austin, TX, 2026) Tauren Wells & Naomi Raine",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6848743625"
+      "title": "Braindead",
+      "artist": "ArrDee",
+      "catalog_id": "6767323333",
+      "query": "Braindead ArrDee",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6767323333"
     },
     {
-      "title": "BEHELD",
-      "artist": "Kodoku",
-      "catalog_id": "6841143134",
-      "query": "BEHELD Kodoku",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6841143134"
+      "title": "I'm Back",
+      "artist": "Pooh Shiesty",
+      "catalog_id": "6847034402",
+      "query": "I'm Back Pooh Shiesty",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6847034402"
     },
     {
-      "title": "BE MY GOD",
-      "artist": "Kofi Dartey",
-      "catalog_id": "6828330073",
-      "query": "BE MY GOD Kofi Dartey",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6828330073"
+      "title": "Blower",
+      "artist": "MAF Teeski",
+      "catalog_id": "6819767209",
+      "query": "Blower MAF Teeski",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6819767209"
     },
     {
-      "title": "Triangle Love",
-      "artist": "Stevie Rizo",
-      "catalog_id": "6776495535",
-      "query": "Triangle Love Stevie Rizo",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6776495535"
+      "title": "Tèt Kale Bobis",
+      "artist": "Kodak Black & Michaël Brun",
+      "catalog_id": "6837497817",
+      "query": "Tèt Kale Bobis Kodak Black & Michaël Brun",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6837497817"
     },
     {
-      "title": "Glory To God (Church Track)",
-      "artist": "Vashawn Mitchell",
-      "catalog_id": "1840972379",
-      "query": "Glory To God (Church Track) Vashawn Mitchell",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1840972379"
+      "title": "AK47",
+      "artist": "Meek Mill",
+      "catalog_id": "6850938425",
+      "query": "AK47 Meek Mill",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6850938425"
     },
     {
-      "title": "Jesus Is The Best Thing",
-      "artist": "Todd Galberth",
-      "catalog_id": "1832780604",
-      "query": "Jesus Is The Best Thing Todd Galberth",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1832780604"
+      "title": "Yango",
+      "artist": "Blanco",
+      "catalog_id": "1846328337",
+      "query": "Yango Blanco",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1846328337"
     },
     {
-      "title": "pass me by",
-      "artist": "ANTHNY & BJ the Chicago Kid",
-      "catalog_id": "6769828632",
-      "query": "pass me by ANTHNY & BJ the Chicago Kid",
+      "title": "Distraction",
+      "artist": "Jordan Adetunji",
+      "catalog_id": "6806361192",
+      "query": "Distraction Jordan Adetunji",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6769828632"
+      "apple_music_url": "https://music.apple.com/us/song/6806361192"
     },
     {
-      "title": "Same God",
-      "artist": "CèJae",
-      "catalog_id": "1861735991",
-      "query": "Same God CèJae",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1861735991"
+      "title": "Flashing Before Your Eyes",
+      "artist": "G-Eazy & Logic",
+      "catalog_id": "6789475924",
+      "query": "Flashing Before Your Eyes G-Eazy & Logic",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6789475924"
     },
     {
-      "title": "Something To Believe In (Live)",
-      "artist": "Roosevelt Stewart",
-      "catalog_id": "6795953473",
-      "query": "Something To Believe In (Live) Roosevelt Stewart",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6795953473"
+      "title": "Prayer",
+      "artist": "Quando Rondo",
+      "catalog_id": "6783132447",
+      "query": "Prayer Quando Rondo",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6783132447"
     },
     {
-      "title": "High Praise (Live)",
-      "artist": "DOE",
-      "catalog_id": "6790839718",
-      "query": "High Praise (Live) DOE",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6790839718"
+      "title": "Get Down (Mixed)",
+      "artist": "Nas",
+      "catalog_id": "6815009099",
+      "query": "Get Down (Mixed) Nas",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6815009099"
     },
     {
-      "title": "UHH",
-      "artist": "Miles Minnick, Lecrae & nobigdyl.",
-      "catalog_id": "6813086043",
-      "query": "UHH Miles Minnick, Lecrae & nobigdyl.",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6813086043"
+      "title": "The Box (Lin Q Remix) [Mixed]",
+      "artist": "Roddy Ricch",
+      "catalog_id": "6830345983",
+      "query": "The Box (Lin Q Remix) [Mixed] Roddy Ricch",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6830345983"
     },
     {
-      "title": "Otua",
-      "artist": "Ada Ehi, Frank Edwards & Limoblaze",
-      "catalog_id": "1797331635",
-      "query": "Otua Ada Ehi, Frank Edwards & Limoblaze",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1797331635"
+      "title": "B$F Cypher - Duckman",
+      "artist": "Benny the Butcher, Black Soprano Family & Duckman",
+      "catalog_id": "6850490377",
+      "query": "B$F Cypher - Duckman Benny the Butcher, Black Soprano Family & Duckman",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6850490377"
     },
     {
-      "title": "Nothing Better (Spontaneous Worship)",
-      "artist": "William McDowell, Taylor Butler, Chris Lawson & Joseph Anthony",
-      "catalog_id": "6782077035",
-      "query": "Nothing Better (Spontaneous Worship) William McDowell, Taylor Butler, Chris Lawson & Joseph Anthony",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6782077035"
+      "title": "Street Runner (Mixed)",
+      "artist": "Rod Wave",
+      "catalog_id": "6787253323",
+      "query": "Street Runner (Mixed) Rod Wave",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6787253323"
     },
     {
-      "title": "Ka ma ma ri (feat. BBO & Eyitayo)",
-      "artist": "Tope Alabi",
-      "catalog_id": "1819133647",
-      "query": "Ka ma ma ri (feat. BBO & Eyitayo) Tope Alabi",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1819133647"
+      "title": "Freak Like Me (Interlude)",
+      "artist": "Yung Miami",
+      "catalog_id": "6824744681",
+      "query": "Freak Like Me (Interlude) Yung Miami",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6824744681"
     },
     {
-      "title": "Time To Shine (feat. Greatman Takit & DR SOLA FOLA-ALADE)",
-      "artist": "Ty Bello",
-      "catalog_id": "1804107574",
-      "query": "Time To Shine (feat. Greatman Takit & DR SOLA FOLA-ALADE) Ty Bello",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1804107574"
+      "title": "Who Dat Is",
+      "artist": "Yungeen Ace",
+      "catalog_id": "6834069186",
+      "query": "Who Dat Is Yungeen Ace",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6834069186"
     },
     {
-      "title": "I Will Come Through (feat. Yolanda Adams)",
-      "artist": "Jekalyn Carr",
-      "catalog_id": "1839492447",
-      "query": "I Will Come Through (feat. Yolanda Adams) Jekalyn Carr",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1839492447"
+      "title": "GIVE IT ALL",
+      "artist": "BigXthaPlug",
+      "catalog_id": "6827763112",
+      "query": "GIVE IT ALL BigXthaPlug",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6827763112"
     },
     {
-      "title": "HOLY HOLY HOLY",
-      "artist": "Scootie Wop & Rob Nor",
-      "catalog_id": "1796143108",
-      "query": "HOLY HOLY HOLY Scootie Wop & Rob Nor",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1796143108"
+      "title": "Any Drug",
+      "artist": "FattMack",
+      "catalog_id": "6831299101",
+      "query": "Any Drug FattMack",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6831299101"
     },
     {
-      "title": "You Keep Blessing Me",
-      "artist": "Marvin Sapp",
-      "catalog_id": "6817938426",
-      "query": "You Keep Blessing Me Marvin Sapp",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6817938426"
+      "title": "Caine Sales",
+      "artist": "Benny the Butcher, Black Soprano Family & Fuego Base",
+      "catalog_id": "6823287699",
+      "query": "Caine Sales Benny the Butcher, Black Soprano Family & Fuego Base",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6823287699"
     },
     {
-      "title": "Forward",
-      "artist": "Transformation Worship, Israel Houghton & Josiah Bassey",
-      "catalog_id": "6833267590",
-      "query": "Forward Transformation Worship, Israel Houghton & Josiah Bassey",
+      "title": "Fall Fast in Love (Mixed)",
+      "artist": "Rod Wave",
+      "catalog_id": "6788922642",
+      "query": "Fall Fast in Love (Mixed) Rod Wave",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6833267590"
+      "apple_music_url": "https://music.apple.com/us/song/6788922642"
     },
     {
-      "title": "Quality",
-      "artist": "Lee Vasi",
-      "catalog_id": "1806391407",
-      "query": "Quality Lee Vasi",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1806391407"
+      "title": "Scenario (Mixed)",
+      "artist": "A Tribe Called Quest",
+      "catalog_id": "6776311418",
+      "query": "Scenario (Mixed) A Tribe Called Quest",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6776311418"
     },
     {
-      "title": "A Better Christmas",
-      "artist": "Kirk Franklin",
-      "catalog_id": "6839364404",
-      "query": "A Better Christmas Kirk Franklin",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6839364404"
+      "title": "That's It (10 Year Anniversary)",
+      "artist": "Post Malone",
+      "catalog_id": "6834524242",
+      "query": "That's It (10 Year Anniversary) Post Malone",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6834524242"
     },
     {
-      "title": "In The Room (feat. Pastor Tim Rogers) [Reprise / Live]",
-      "artist": "Tasha Cobbs Leonard",
-      "catalog_id": "6790863451",
-      "query": "In The Room (feat. Pastor Tim Rogers) [Reprise / Live] Tasha Cobbs Leonard",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6790863451"
+      "title": "Dead to Me",
+      "artist": "Vory",
+      "catalog_id": "6839397347",
+      "query": "Dead to Me Vory",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6839397347"
     },
     {
-      "title": "Reason",
-      "artist": "Steve Crown",
-      "catalog_id": "6839183286",
-      "query": "Reason Steve Crown",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6839183286"
+      "title": "Beautiful (feat. Pharrell Williams & Uncle Charlie Wilson) / luther (Lai on Da Track Edit) [Mixed]",
+      "artist": "Kendrick Lamar & Snoop Dogg",
+      "catalog_id": "6834143699",
+      "query": "Beautiful (feat. Pharrell Williams & Uncle Charlie Wilson) / luther (Lai on Da Track Edit) [Mixed] Kendrick Lamar & Snoop Dogg",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6834143699"
     },
     {
-      "title": "Okokroko (feat. Kweku Teye)",
-      "artist": "Joe Mettle",
-      "catalog_id": "6829886920",
-      "query": "Okokroko (feat. Kweku Teye) Joe Mettle",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6829886920"
+      "title": "Touch the Sky (feat. Lupe Fiasco) [Mixed]",
+      "artist": "Kanye West",
+      "catalog_id": "6846218991",
+      "query": "Touch the Sky (feat. Lupe Fiasco) [Mixed] Kanye West",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6846218991"
     },
     {
-      "title": "Goodness and Mercy",
-      "artist": "Tim Godfrey & Spyro",
-      "catalog_id": "1844964274",
-      "query": "Goodness and Mercy Tim Godfrey & Spyro",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1844964274"
+      "title": "I'm Just Sayin'",
+      "artist": "Yung Bleu",
+      "catalog_id": "6801342325",
+      "query": "I'm Just Sayin' Yung Bleu",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6801342325"
     },
     {
-      "title": "Pressing Into Jesus (feat. EmmaOMG & Ebuka Songs)",
-      "artist": "Pastor Emmanuel Iren",
-      "catalog_id": "6840052661",
-      "query": "Pressing Into Jesus (feat. EmmaOMG & Ebuka Songs) Pastor Emmanuel Iren",
+      "title": "presents (feat. Kiana Ledé) / Mrs. Officer (feat. Bobby Valentino & Kidd Kidd) [Mixed]",
+      "artist": "Bryson Tiller & Lil Wayne",
+      "catalog_id": "6847891937",
+      "query": "presents (feat. Kiana Ledé) / Mrs. Officer (feat. Bobby Valentino & Kidd Kidd) [Mixed] Bryson Tiller & Lil Wayne",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6840052661"
+      "apple_music_url": "https://music.apple.com/us/song/6847891937"
     },
     {
-      "title": "Let Us Adore Him (feat. Tim Bowman, Jr.)",
-      "artist": "Tye Tribbett",
-      "catalog_id": "6831822139",
-      "query": "Let Us Adore Him (feat. Tim Bowman, Jr.) Tye Tribbett",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6831822139"
+      "title": "EVERYBODY CRIES SOMETIMES",
+      "artist": "Jessie Reyez",
+      "catalog_id": "6827639641",
+      "query": "EVERYBODY CRIES SOMETIMES Jessie Reyez",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6827639641"
     },
     {
-      "title": "All",
-      "artist": "Bri Babineaux",
-      "catalog_id": "1884183473",
-      "query": "All Bri Babineaux",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1884183473"
+      "title": "Like I Want You (Mixed)",
+      "artist": "GIVĒON",
+      "catalog_id": "6782827421",
+      "query": "Like I Want You (Mixed) GIVĒON",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6782827421"
     },
     {
-      "title": "His Favorite (Christmas Mix)",
-      "artist": "Koryn Hawthorne",
-      "catalog_id": "6844742569",
-      "query": "His Favorite (Christmas Mix) Koryn Hawthorne",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6844742569"
+      "title": "Might Just",
+      "artist": "Ella Mai",
+      "catalog_id": "1858755211",
+      "query": "Might Just Ella Mai",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1858755211"
     },
     {
-      "title": "Your Love",
-      "artist": "Moses Bliss & Chandler Moore",
-      "catalog_id": "1792850226",
-      "query": "Your Love Moses Bliss & Chandler Moore",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1792850226"
+      "title": "United Nations + 1000 Ways to Die (Live)",
+      "artist": "Mariah the Scientist",
+      "catalog_id": "6847760068",
+      "query": "United Nations + 1000 Ways to Die (Live) Mariah the Scientist",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6847760068"
     },
     {
-      "title": "In The Room",
-      "artist": "James Fortune",
-      "catalog_id": "1839494415",
-      "query": "In The Room James Fortune",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1839494415"
+      "title": "Partition (DJ Noodles & Devastator Remix) [Mixed]",
+      "artist": "Beyoncé",
+      "catalog_id": "6846129194",
+      "query": "Partition (DJ Noodles & Devastator Remix) [Mixed] Beyoncé",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6846129194"
     },
     {
-      "title": "Lord I'm Grateful",
-      "artist": "Joepraize",
-      "catalog_id": "6839234184",
-      "query": "Lord I'm Grateful Joepraize",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6839234184"
+      "title": "Know What They Want",
+      "artist": "Bally Baby",
+      "catalog_id": "6839032670",
+      "query": "Know What They Want Bally Baby",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6839032670"
     },
     {
-      "title": "Suddenly (feat. Miya Cynita)",
-      "artist": "Pastor Mike Jr.",
-      "catalog_id": "6823785056",
-      "query": "Suddenly (feat. Miya Cynita) Pastor Mike Jr.",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6823785056"
+      "title": "GTA 6",
+      "artist": "Joyner Lucas",
+      "catalog_id": "1878495554",
+      "query": "GTA 6 Joyner Lucas",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1878495554"
     },
     {
-      "title": "Angels",
-      "artist": "Ariel Fitz-Patrick",
-      "catalog_id": "1805963072",
-      "query": "Angels Ariel Fitz-Patrick",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1805963072"
+      "title": "Bruddas (Mixed)",
+      "artist": "Rylo Rodriguez",
+      "catalog_id": "6830758254",
+      "query": "Bruddas (Mixed) Rylo Rodriguez",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6830758254"
     },
     {
-      "title": "Surely",
-      "artist": "A Mose",
-      "catalog_id": "1821942435",
-      "query": "Surely A Mose",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1821942435"
+      "title": "THE BEACH / Up Down (Do This All Day) [feat. B.o.B] [esentrik Edit] [Mixed]",
+      "artist": "GIVĒON & T-Pain",
+      "catalog_id": "6838207077",
+      "query": "THE BEACH / Up Down (Do This All Day) [feat. B.o.B] [esentrik Edit] [Mixed] GIVĒON & T-Pain",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6838207077"
     },
     {
-      "title": "The Beauty Of your Presence",
-      "artist": "Ebuka Songs & EPiano",
-      "catalog_id": "6841501843",
-      "query": "The Beauty Of your Presence Ebuka Songs & EPiano",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6841501843"
+      "title": "Out the Window",
+      "artist": "Kehlani",
+      "catalog_id": "6844979406",
+      "query": "Out the Window Kehlani",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6844979406"
     },
     {
-      "title": "Have Your Way",
-      "artist": "Jackie Legere",
-      "catalog_id": "1824054939",
-      "query": "Have Your Way Jackie Legere",
+      "title": "When It Comes To You (Mixed)",
+      "artist": "Fridayy",
+      "catalog_id": "6848476058",
+      "query": "When It Comes To You (Mixed) Fridayy",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1824054939"
+      "apple_music_url": "https://music.apple.com/us/song/6848476058"
     },
     {
-      "title": "G.U.T.S. (God's Up To Something)",
-      "artist": "Kierra Sheard",
-      "catalog_id": "1793449255",
-      "query": "G.U.T.S. (God's Up To Something) Kierra Sheard",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1793449255"
+      "title": "Made For Me (Mixed)",
+      "artist": "Muni Long",
+      "catalog_id": "6841627338",
+      "query": "Made For Me (Mixed) Muni Long",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6841627338"
     },
     {
-      "title": "Cup of Tea (FREE)",
-      "artist": "Mike Teezy",
-      "catalog_id": "1889617716",
-      "query": "Cup of Tea (FREE) Mike Teezy",
-      "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1889617716"
+      "title": "Do It For Santa",
+      "artist": "Bally Baby",
+      "catalog_id": "6848781761",
+      "query": "Do It For Santa Bally Baby",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6848781761"
     }
   ],
   "shortfall": 0,
   "catalog_verified": true,
   "engine_version": "6.6.0",
   "tempo_filter": "Measured BPM preferred where available. Unknown tempo allowed.",
-  "favorites": 0,
-  "discoveries": 50,
-  "release_discoveries": 11,
-  "explicit_tracks": 0,
-  "naturally_nonexplicit_tracks": 50,
+  "favorites": 2,
+  "discoveries": 48,
+  "release_discoveries": 20,
+  "explicit_tracks": 46,
+  "naturally_nonexplicit_tracks": 4,
   "censored_tracks": 0,
-  "rotation_title": "sunday prayers and praise midnight",
-  "naming_mood": "sunday-gospel"
+  "rotation_title": "everything i never said after sunset",
+  "naming_mood": "pain-into-power"
 }
