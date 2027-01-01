@@ -1,23 +1,47 @@
 {
   "name": "Friday Release Radar",
-  "playlist_name": "ROTATION | Release Radar | Dec 25",
-  "mix_id": "radar-2026-12-25",
-  "local_time": "2026-12-25T00:06:53.928232-05:00",
+  "playlist_name": "ROTATION | Release Radar | Jan 01",
+  "mix_id": "radar-2027-01-01",
+  "local_time": "2027-01-01T00:07:06.631446-05:00",
   "target": 20,
   "catalog_verified": true,
-  "shortfall": 2,
+  "shortfall": 0,
   "tracks": [
     {
-      "title": "Intro (Red Bull Symphonic) [feat. Lebohang Masango] [Live]",
-      "artist": "Kelvin Momo, Adam Howard & Egoli Symphonic Orchestra",
-      "catalog_id": "6850398416",
-      "query": "Intro (Red Bull Symphonic) [feat. Lebohang Masango] [Live] Kelvin Momo, Adam Howard & Egoli Symphonic Orchestra"
+      "title": "Sweetest Name",
+      "artist": "Sinach",
+      "catalog_id": "6836789739",
+      "query": "Sweetest Name Sinach"
     },
     {
-      "title": "Four Corners Of The World (Red Bull Symphonic) [feat. Mzizi & Kagiso] [Live]",
+      "title": "How Great",
+      "artist": "Sinach",
+      "catalog_id": "6836789744",
+      "query": "How Great Sinach"
+    },
+    {
+      "title": "I Bless You Lord",
+      "artist": "Sinach",
+      "catalog_id": "6836789746",
+      "query": "I Bless You Lord Sinach"
+    },
+    {
+      "title": "We Praise You",
+      "artist": "Sinach & Preye Odede",
+      "catalog_id": "6836789749",
+      "query": "We Praise You Sinach & Preye Odede"
+    },
+    {
+      "title": "Pholisa (Red Bull Symphonic) [feat. Babalwa M & Baby S.O.N] [Live]",
       "artist": "Kelvin Momo, Adam Howard & Egoli Symphonic Orchestra",
-      "catalog_id": "6850398417",
-      "query": "Four Corners Of The World (Red Bull Symphonic) [feat. Mzizi & Kagiso] [Live] Kelvin Momo, Adam Howard & Egoli Symphonic Orchestra"
+      "catalog_id": "6850398595",
+      "query": "Pholisa (Red Bull Symphonic) [feat. Babalwa M & Baby S.O.N] [Live] Kelvin Momo, Adam Howard & Egoli Symphonic Orchestra"
+    },
+    {
+      "title": "Uhambe Wrongo (Red Bull Symphonic) [feat. Bandros, Smash SA & Mr Maker] [Live]",
+      "artist": "Kelvin Momo, Adam Howard & Egoli Symphonic Orchestra",
+      "catalog_id": "6850398583",
+      "query": "Uhambe Wrongo (Red Bull Symphonic) [feat. Bandros, Smash SA & Mr Maker] [Live] Kelvin Momo, Adam Howard & Egoli Symphonic Orchestra"
     },
     {
       "title": "Themba (Red Bull Symphonic) [feat. Mkeyz, Yallunder & Stixx] [Live]",
@@ -26,16 +50,16 @@
       "query": "Themba (Red Bull Symphonic) [feat. Mkeyz, Yallunder & Stixx] [Live] Kelvin Momo, Adam Howard & Egoli Symphonic Orchestra"
     },
     {
+      "title": "I m the Ticket",
+      "artist": "Screwly G",
+      "catalog_id": "6854602297",
+      "query": "I m the Ticket Screwly G"
+    },
+    {
       "title": "Meet 4 Corner (Mixed)",
       "artist": "Lasmid & Tml Vibez",
       "catalog_id": "6849105193",
       "query": "Meet 4 Corner (Mixed) Lasmid & Tml Vibez"
-    },
-    {
-      "title": "Ghana Jollof (Mixed)",
-      "artist": "Lasmid & Tml Vibez",
-      "catalog_id": "6849105179",
-      "query": "Ghana Jollof (Mixed) Lasmid & Tml Vibez"
     },
     {
       "title": "Ire (Mixed)",
@@ -56,16 +80,16 @@
       "query": "Liquor Store (Mixed) Lasmid"
     },
     {
+      "title": "Ghana Jollof (Mixed)",
+      "artist": "Lasmid & Tml Vibez",
+      "catalog_id": "6849105179",
+      "query": "Ghana Jollof (Mixed) Lasmid & Tml Vibez"
+    },
+    {
       "title": "Make Money",
       "artist": "Headie One & Mavo",
       "catalog_id": "6844090340",
       "query": "Make Money Headie One & Mavo"
-    },
-    {
-      "title": "AROMANCIA",
-      "artist": "Teni & Seyi Vibez",
-      "catalog_id": "6843060668",
-      "query": "AROMANCIA Teni & Seyi Vibez"
     },
     {
       "title": "Whisper",
@@ -74,16 +98,16 @@
       "query": "Whisper DJ CORA"
     },
     {
+      "title": "AROMANCIA",
+      "artist": "Teni & Seyi Vibez",
+      "catalog_id": "6843060668",
+      "query": "AROMANCIA Teni & Seyi Vibez"
+    },
+    {
       "title": "December No Mercy 2027 Mixtape",
       "artist": "Dj 4kerty",
       "catalog_id": "6845943859",
       "query": "December No Mercy 2027 Mixtape Dj 4kerty"
-    },
-    {
-      "title": "OGBA II",
-      "artist": "Jamie Black & Mavo",
-      "catalog_id": "6833471646",
-      "query": "OGBA II Jamie Black & Mavo"
     },
     {
       "title": "Bottles on me",
@@ -92,28 +116,16 @@
       "query": "Bottles on me Zaylevelten"
     },
     {
-      "title": "GO! GO! GO!",
-      "artist": "Forrest Frank, KB & Lecrae",
-      "catalog_id": "6830512592",
-      "query": "GO! GO! GO! Forrest Frank, KB & Lecrae"
-    },
-    {
       "title": "Custom",
       "artist": "UNLIMITED SOUL, DJ Smallz, ZinedinexSguche, Uncle Waffles & Musical Jazz",
       "catalog_id": "6834421910",
       "query": "Custom UNLIMITED SOUL, DJ Smallz, ZinedinexSguche, Uncle Waffles & Musical Jazz"
     },
     {
-      "title": "Kiss",
-      "artist": "2Baba & Mavo",
-      "catalog_id": "6832381371",
-      "query": "Kiss 2Baba & Mavo"
-    },
-    {
-      "title": "Whiskey",
-      "artist": "Darkoo & FOLA",
-      "catalog_id": "6831048356",
-      "query": "Whiskey Darkoo & FOLA"
+      "title": "OGBA II",
+      "artist": "Jamie Black & Mavo",
+      "catalog_id": "6833471646",
+      "query": "OGBA II Jamie Black & Mavo"
     }
   ],
   "schema_version": 3
