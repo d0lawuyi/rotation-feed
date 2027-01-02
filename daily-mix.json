@@ -1,412 +1,412 @@
 {
-  "name": "Melodic Rap",
-  "local_time": "2027-01-01T20:31:30.695128-05:00",
+  "name": "Afro Soul",
+  "local_time": "2027-01-02T00:06:47.119955-05:00",
   "target": 50,
-  "mix_id": "2027-01-01-2024",
-  "playlist_name": "everything i never said nightfall",
-  "valid_from": "2027-01-01T20:24:00-05:00",
-  "expires_at": "2027-01-02T00:00:00-05:00",
+  "mix_id": "2027-01-02-0000",
+  "playlist_name": "good vibrations late night",
+  "valid_from": "2027-01-02T00:00:00-05:00",
+  "expires_at": "2027-01-02T03:24:00-05:00",
   "schema_version": 3,
   "tracks": [
     {
-      "title": "Outfit",
-      "artist": "Lil Baby & 21 Savage",
-      "catalog_id": "1789237361",
-      "query": "Outfit Lil Baby & 21 Savage",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1789237361"
-    },
-    {
-      "title": "Ecstatic",
-      "artist": "Rylo Rodriguez",
-      "catalog_id": "6786552387",
-      "query": "Ecstatic Rylo Rodriguez",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6786552387"
-    },
-    {
-      "title": "YA MAD",
-      "artist": "Russ Millions",
-      "catalog_id": "6811815111",
-      "query": "YA MAD Russ Millions",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6811815111"
-    },
-    {
-      "title": "Your Fault",
-      "artist": "Lil Baby",
-      "catalog_id": "6823820078",
-      "query": "Your Fault Lil Baby",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6823820078"
-    },
-    {
-      "title": "GRIEVING & GRINDING",
-      "artist": "Yung Wolf",
-      "catalog_id": "6812862720",
-      "query": "GRIEVING & GRINDING Yung Wolf",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6812862720"
-    },
-    {
-      "title": "PGLT",
-      "artist": "MAF Teeski",
-      "catalog_id": "6804855484",
-      "query": "PGLT MAF Teeski",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6804855484"
-    },
-    {
-      "title": "E85",
-      "artist": "Don Toliver",
-      "catalog_id": "1871258330",
-      "query": "E85 Don Toliver",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1871258330"
-    },
-    {
-      "title": "PEACE OF MIND",
-      "artist": "BigXthaPlug",
-      "catalog_id": "6827763104",
-      "query": "PEACE OF MIND BigXthaPlug",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6827763104"
-    },
-    {
-      "title": "All Of It",
-      "artist": "Hurricane Wisdom",
-      "catalog_id": "6794421583",
-      "query": "All Of It Hurricane Wisdom",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6794421583"
-    },
-    {
-      "title": "I BELIEVE",
-      "artist": "YTB Fatt & Loe Shimmy",
-      "catalog_id": "6796863777",
-      "query": "I BELIEVE YTB Fatt & Loe Shimmy",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6796863777"
-    },
-    {
-      "title": "JPay & CorrLinks",
-      "artist": "Pooh Shiesty",
-      "catalog_id": "6803703938",
-      "query": "JPay & CorrLinks Pooh Shiesty",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6803703938"
-    },
-    {
-      "title": "Hey Siri",
-      "artist": "Lil Gotit",
-      "catalog_id": "6838524699",
-      "query": "Hey Siri Lil Gotit",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6838524699"
-    },
-    {
-      "title": "ALL WHITE",
-      "artist": "MAF Teeski",
-      "catalog_id": "6819767110",
-      "query": "ALL WHITE MAF Teeski",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6819767110"
-    },
-    {
-      "title": "Hold Up (Mixed)",
-      "artist": "Beyoncé",
-      "catalog_id": "6849344244",
-      "query": "Hold Up (Mixed) Beyoncé",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6849344244"
-    },
-    {
-      "title": "ALL KINDA SHIT (feat. YFN Lucci)",
-      "artist": "BIG30",
-      "catalog_id": "6836551472",
-      "query": "ALL KINDA SHIT (feat. YFN Lucci) BIG30",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6836551472"
-    },
-    {
-      "title": "9 to 5",
-      "artist": "Jordan Adetunji",
-      "catalog_id": "6847033863",
-      "query": "9 to 5 Jordan Adetunji",
+      "title": "treat u right (Mixed)",
+      "artist": "FOLA & Ayra Starr",
+      "catalog_id": "6817148801",
+      "query": "treat u right (Mixed) FOLA & Ayra Starr",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6847033863"
+      "apple_music_url": "https://music.apple.com/us/song/6817148801"
     },
     {
-      "title": "Me, Myself & I (feat. A Boogie wit da Hoodie)",
-      "artist": "G Herbo",
-      "catalog_id": "6850730582",
-      "query": "Me, Myself & I (feat. A Boogie wit da Hoodie) G Herbo",
+      "title": "Jies",
+      "artist": "BNXN",
+      "catalog_id": "1817243700",
+      "query": "Jies BNXN",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6850730582"
+      "apple_music_url": "https://music.apple.com/us/song/1817243700"
     },
     {
-      "title": "Don’t Chart (From GTAVI: The Album)",
-      "artist": "Cardi B",
-      "catalog_id": "6850251549",
-      "query": "Don’t Chart (From GTAVI: The Album) Cardi B",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6850251549"
-    },
-    {
-      "title": "Burn Rubber",
-      "artist": "HoodRich Pablo Juan & DJ Spinz",
-      "catalog_id": "6842771228",
-      "query": "Burn Rubber HoodRich Pablo Juan & DJ Spinz",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6842771228"
-    },
-    {
-      "title": "HEAD GONE",
-      "artist": "Quando Rondo",
-      "catalog_id": "6833287623",
-      "query": "HEAD GONE Quando Rondo",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6833287623"
-    },
-    {
-      "title": "People's Champ",
-      "artist": "Stunna 4 Vegas",
-      "catalog_id": "6824637312",
-      "query": "People's Champ Stunna 4 Vegas",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6824637312"
-    },
-    {
-      "title": "Summers Over",
-      "artist": "Vory",
-      "catalog_id": "6839397361",
-      "query": "Summers Over Vory",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6839397361"
-    },
-    {
-      "title": "Die Hard (Mixed)",
-      "artist": "Kendrick Lamar, Blxst & Amanda Reifer",
-      "catalog_id": "6846218966",
-      "query": "Die Hard (Mixed) Kendrick Lamar, Blxst & Amanda Reifer",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6846218966"
-    },
-    {
-      "title": "Me, 1942, & You",
-      "artist": "Yung Bleu",
-      "catalog_id": "6801342316",
-      "query": "Me, 1942, & You Yung Bleu",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6801342316"
-    },
-    {
-      "title": "L o s e  M y  M i n d (Mixed)",
-      "artist": "PARTYNEXTDOOR",
-      "catalog_id": "6834143510",
-      "query": "L o s e  M y  M i n d (Mixed) PARTYNEXTDOOR",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6834143510"
-    },
-    {
-      "title": "Outta Time (feat. Drake) [Mixed]",
-      "artist": "Bryson Tiller",
-      "catalog_id": "6845730294",
-      "query": "Outta Time (feat. Drake) [Mixed] Bryson Tiller",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6845730294"
-    },
-    {
-      "title": "Heartbreak Anniversary / Suffocate (DJ Suave Edit) [Mixed]",
-      "artist": "GIVĒON & J. Holiday",
-      "catalog_id": "6797591806",
-      "query": "Heartbreak Anniversary / Suffocate (DJ Suave Edit) [Mixed] GIVĒON & J. Holiday",
+      "title": "Julie",
+      "artist": "Kunmie",
+      "catalog_id": "1872677814",
+      "query": "Julie Kunmie",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6797591806"
+      "apple_music_url": "https://music.apple.com/us/song/1872677814"
     },
     {
-      "title": "Cryin",
-      "artist": "Fridayy",
-      "catalog_id": "6791394859",
-      "query": "Cryin Fridayy",
+      "title": "who does that? (feat. Bella Shmurda) [Mixed]",
+      "artist": "FOLA",
+      "catalog_id": "6800385279",
+      "query": "who does that? (feat. Bella Shmurda) [Mixed] FOLA",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6791394859"
+      "apple_music_url": "https://music.apple.com/us/song/6800385279"
     },
     {
-      "title": "FOR SIXXX IN THE MORNIN",
-      "artist": "Jessie Reyez & Samara Cyn",
-      "catalog_id": "6818191938",
-      "query": "FOR SIXXX IN THE MORNIN Jessie Reyez & Samara Cyn",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6818191938"
-    },
-    {
-      "title": "Sell My Soul",
-      "artist": "PJ Morton",
-      "catalog_id": "1891028625",
-      "query": "Sell My Soul PJ Morton",
+      "title": "Alive (feat. Wizkid)",
+      "artist": "Jorja Smith",
+      "catalog_id": "6774640667",
+      "query": "Alive (feat. Wizkid) Jorja Smith",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1891028625"
+      "apple_music_url": "https://music.apple.com/us/song/6774640667"
     },
     {
-      "title": "Come and See Me (feat. Drake) [Mixed]",
-      "artist": "PARTYNEXTDOOR",
-      "catalog_id": "6832674502",
-      "query": "Come and See Me (feat. Drake) [Mixed] PARTYNEXTDOOR",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6832674502"
-    },
-    {
-      "title": "Gonna Love Me (feat. Ghostface Killah, Method Man & Raekwon) [Remix] [Mixed]",
-      "artist": "Teyana Taylor",
-      "catalog_id": "6827672270",
-      "query": "Gonna Love Me (feat. Ghostface Killah, Method Man & Raekwon) [Remix] [Mixed] Teyana Taylor",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6827672270"
-    },
-    {
-      "title": "Purple Rain",
-      "artist": "Bally Baby",
-      "catalog_id": "6839032665",
-      "query": "Purple Rain Bally Baby",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6839032665"
-    },
-    {
-      "title": "Time Is Money (feat. DaBaby)",
-      "artist": "Joyner Lucas, J Balvin & Fireboy DML",
-      "catalog_id": "1889962178",
-      "query": "Time Is Money (feat. DaBaby) Joyner Lucas, J Balvin & Fireboy DML",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/1889962178"
-    },
-    {
-      "title": "BIG 5 (Mixed)",
-      "artist": "Key Glock",
-      "catalog_id": "6830757744",
-      "query": "BIG 5 (Mixed) Key Glock",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6830757744"
-    },
-    {
-      "title": "peekaboo (feat. AZ Chike) [Mixed]",
-      "artist": "Kendrick Lamar",
-      "catalog_id": "6846129197",
-      "query": "peekaboo (feat. AZ Chike) [Mixed] Kendrick Lamar",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6846129197"
-    },
-    {
-      "title": "2008 (Mixed)",
-      "artist": "Yung Miami",
-      "catalog_id": "6835615157",
-      "query": "2008 (Mixed) Yung Miami",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6835615157"
-    },
-    {
-      "title": "You Ain't Ready",
-      "artist": "Yungeen Ace",
-      "catalog_id": "6834069340",
-      "query": "You Ain't Ready Yungeen Ace",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6834069340"
-    },
-    {
-      "title": "Rewind",
-      "artist": "FattMack",
-      "catalog_id": "6831299429",
-      "query": "Rewind FattMack",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6831299429"
-    },
-    {
-      "title": "Award Tour (feat. Trugoy the Dove) [Jim Sharp Remix] [Mixed]",
-      "artist": "A Tribe Called Quest",
-      "catalog_id": "6776311352",
-      "query": "Award Tour (feat. Trugoy the Dove) [Jim Sharp Remix] [Mixed] A Tribe Called Quest",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6776311352"
-    },
-    {
-      "title": "I just realized. (feat. Future)",
-      "artist": "YFN Lucci & Rod Wave",
-      "catalog_id": "6848827177",
-      "query": "I just realized. (feat. Future) YFN Lucci & Rod Wave",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6848827177"
-    },
-    {
-      "title": "On the Hotline / Toast (Mixed)",
-      "artist": "Original Koffee & Pretty Ricky",
-      "catalog_id": "1802711031",
-      "query": "On the Hotline / Toast (Mixed) Original Koffee & Pretty Ricky",
+      "title": "INSOMNIA",
+      "artist": "Thutmose & Alex Mali",
+      "catalog_id": "1882083214",
+      "query": "INSOMNIA Thutmose & Alex Mali",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/1802711031"
+      "apple_music_url": "https://music.apple.com/us/song/1882083214"
     },
     {
-      "title": "Put Together (Interlude)",
-      "artist": "Yung Miami",
-      "catalog_id": "6824744678",
-      "query": "Put Together (Interlude) Yung Miami",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6824744678"
-    },
-    {
-      "title": "Boy Bandz (10 Year Anniversary)",
-      "artist": "Post Malone",
-      "catalog_id": "6834524244",
-      "query": "Boy Bandz (10 Year Anniversary) Post Malone",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6834524244"
-    },
-    {
-      "title": "Javari",
-      "artist": "J. Cole",
-      "catalog_id": "6845750854",
-      "query": "Javari J. Cole",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6845750854"
-    },
-    {
-      "title": "Naughty Girl / Ice Cream Paint Job (Hiram Edit) [Mixed]",
-      "artist": "Beyoncé & Dorrough",
-      "catalog_id": "6838207089",
-      "query": "Naughty Girl / Ice Cream Paint Job (Hiram Edit) [Mixed] Beyoncé & Dorrough",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6838207089"
-    },
-    {
-      "title": "All Falls Down (feat. Syleena Johnson) [Mixed]",
-      "artist": "Kanye West",
-      "catalog_id": "6843207731",
-      "query": "All Falls Down (feat. Syleena Johnson) [Mixed] Kanye West",
-      "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6843207731"
-    },
-    {
-      "title": "Talk That Talk (feat. JAŸ-Z) [Mixed]",
-      "artist": "Rihanna",
-      "catalog_id": "6848476074",
-      "query": "Talk That Talk (feat. JAŸ-Z) [Mixed] Rihanna",
+      "title": "Offa Me (feat. Victoria Monét) [KILIMANJARO Remix]",
+      "artist": "Davido",
+      "catalog_id": "1825427496",
+      "query": "Offa Me (feat. Victoria Monét) [KILIMANJARO Remix] Davido",
       "explicitness": "notExplicit",
-      "apple_music_url": "https://music.apple.com/us/song/6848476074"
+      "apple_music_url": "https://music.apple.com/us/song/1825427496"
     },
     {
-      "title": "Down On Me (feat. 50 Cent) [DJ SINO Remix] [Mixed]",
-      "artist": "Jeremih",
-      "catalog_id": "6838850895",
-      "query": "Down On Me (feat. 50 Cent) [DJ SINO Remix] [Mixed] Jeremih",
+      "title": "2FRESH (Mixed)",
+      "artist": "Victony",
+      "catalog_id": "6848400189",
+      "query": "2FRESH (Mixed) Victony",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6838850895"
+      "apple_music_url": "https://music.apple.com/us/song/6848400189"
     },
     {
-      "title": "DFMU (Mixed)",
-      "artist": "Ella Mai",
-      "catalog_id": "6841627341",
-      "query": "DFMU (Mixed) Ella Mai",
+      "title": "Dreamer",
+      "artist": "Black Sherif",
+      "catalog_id": "1789008610",
+      "query": "Dreamer Black Sherif",
       "explicitness": "explicit",
-      "apple_music_url": "https://music.apple.com/us/song/6841627341"
+      "apple_music_url": "https://music.apple.com/us/song/1789008610"
+    },
+    {
+      "title": "24HRS",
+      "artist": "Osé",
+      "catalog_id": "6786027680",
+      "query": "24HRS Osé",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6786027680"
+    },
+    {
+      "title": "Ski Ski",
+      "artist": "Cazulee & Tobby BadAss",
+      "catalog_id": "1879834919",
+      "query": "Ski Ski Cazulee & Tobby BadAss",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1879834919"
+    },
+    {
+      "title": "MINE (slowed + reverbed)",
+      "artist": "McKAY",
+      "catalog_id": "6850902298",
+      "query": "MINE (slowed + reverbed) McKAY",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6850902298"
+    },
+    {
+      "title": "unconditional",
+      "artist": "Gyakie",
+      "catalog_id": "1832478843",
+      "query": "unconditional Gyakie",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1832478843"
+    },
+    {
+      "title": "Holy Water (feat. Wave Choir & Dreshie)",
+      "artist": "Krizbeatz",
+      "catalog_id": "1840529588",
+      "query": "Holy Water (feat. Wave Choir & Dreshie) Krizbeatz",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1840529588"
+    },
+    {
+      "title": "Julie",
+      "artist": "Yarden",
+      "catalog_id": "1837992097",
+      "query": "Julie Yarden",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1837992097"
+    },
+    {
+      "title": "Special Lovin",
+      "artist": "KiDi",
+      "catalog_id": "6801367686",
+      "query": "Special Lovin KiDi",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6801367686"
+    },
+    {
+      "title": "BODY (danz) [feat. Mavo] [Mixed]",
+      "artist": "CKay",
+      "catalog_id": "6847761639",
+      "query": "BODY (danz) [feat. Mavo] [Mixed] CKay",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6847761639"
+    },
+    {
+      "title": "Orgazi (feat. Firefly)",
+      "artist": "Noon Dave",
+      "catalog_id": "1823252702",
+      "query": "Orgazi (feat. Firefly) Noon Dave",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1823252702"
+    },
+    {
+      "title": "Umeya",
+      "artist": "Salle",
+      "catalog_id": "1828992971",
+      "query": "Umeya Salle",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1828992971"
+    },
+    {
+      "title": "Luvin",
+      "artist": "Larry Gaaga, Efya & Nonso Amadi",
+      "catalog_id": "1887874837",
+      "query": "Luvin Larry Gaaga, Efya & Nonso Amadi",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1887874837"
+    },
+    {
+      "title": "Back Outside (Mixed)",
+      "artist": "BNXN & Sarz",
+      "catalog_id": "6805135449",
+      "query": "Back Outside (Mixed) BNXN & Sarz",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6805135449"
+    },
+    {
+      "title": "FRE$H (Mixed)",
+      "artist": "Victony",
+      "catalog_id": "6814950237",
+      "query": "FRE$H (Mixed) Victony",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6814950237"
+    },
+    {
+      "title": "emiliana (Mixed)",
+      "artist": "CKay",
+      "catalog_id": "6812106283",
+      "query": "emiliana (Mixed) CKay",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6812106283"
+    },
+    {
+      "title": "Replay (Mixed)",
+      "artist": "Tems",
+      "catalog_id": "6817472898",
+      "query": "Replay (Mixed) Tems",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6817472898"
+    },
+    {
+      "title": "Phoenix",
+      "artist": "Moelogo",
+      "catalog_id": "1872067530",
+      "query": "Phoenix Moelogo",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1872067530"
+    },
+    {
+      "title": "All The Girls Are Angry",
+      "artist": "Charmaine 'L A",
+      "catalog_id": "1888563364",
+      "query": "All The Girls Are Angry Charmaine 'L A",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1888563364"
+    },
+    {
+      "title": "Chobar (Mixed)",
+      "artist": "Oladapo & DJ Latitude",
+      "catalog_id": "1842197115",
+      "query": "Chobar (Mixed) Oladapo & DJ Latitude",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1842197115"
+    },
+    {
+      "title": "24HRS (Izzy Mix)",
+      "artist": "Osé & Izzy",
+      "catalog_id": "1855699173",
+      "query": "24HRS (Izzy Mix) Osé & Izzy",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1855699173"
+    },
+    {
+      "title": "IF E NO DEY",
+      "artist": "Cazulee",
+      "catalog_id": "6773747407",
+      "query": "IF E NO DEY Cazulee",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6773747407"
+    },
+    {
+      "title": "Pretty Girl (feat. Joshua Baraka & Bien)",
+      "artist": "Krizbeatz & Chris Viz",
+      "catalog_id": "1783380480",
+      "query": "Pretty Girl (feat. Joshua Baraka & Bien) Krizbeatz & Chris Viz",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/1783380480"
+    },
+    {
+      "title": "Osei Baby",
+      "artist": "Kemuel",
+      "catalog_id": "6778987054",
+      "query": "Osei Baby Kemuel",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6778987054"
+    },
+    {
+      "title": "BACK TO LAGOS (feat. Gunna)",
+      "artist": "OMAH LAY",
+      "catalog_id": "6825600144",
+      "query": "BACK TO LAGOS (feat. Gunna) OMAH LAY",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6825600144"
+    },
+    {
+      "title": "Deliver Me",
+      "artist": "taves",
+      "catalog_id": "6790116514",
+      "query": "Deliver Me taves",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6790116514"
+    },
+    {
+      "title": "For Lovers",
+      "artist": "Mutoriah & Hornsphere",
+      "catalog_id": "6841525304",
+      "query": "For Lovers Mutoriah & Hornsphere",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6841525304"
+    },
+    {
+      "title": "LipGlo$$",
+      "artist": "Efe Oraka",
+      "catalog_id": "1851394901",
+      "query": "LipGlo$$ Efe Oraka",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1851394901"
+    },
+    {
+      "title": "RIDE",
+      "artist": "Elinala",
+      "catalog_id": "6764139432",
+      "query": "RIDE Elinala",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6764139432"
+    },
+    {
+      "title": "Pitakwa Girls Riddim",
+      "artist": "Kemuel",
+      "catalog_id": "6784649692",
+      "query": "Pitakwa Girls Riddim Kemuel",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6784649692"
+    },
+    {
+      "title": "I'll Take Care Of U (ITCOFU)",
+      "artist": "JayO",
+      "catalog_id": "6781707395",
+      "query": "I'll Take Care Of U (ITCOFU) JayO",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6781707395"
+    },
+    {
+      "title": "Say My Name",
+      "artist": "Tay Iwar",
+      "catalog_id": "6815370401",
+      "query": "Say My Name Tay Iwar",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6815370401"
+    },
+    {
+      "title": "You (Intro)",
+      "artist": "Ossi Grace",
+      "catalog_id": "1841464676",
+      "query": "You (Intro) Ossi Grace",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1841464676"
+    },
+    {
+      "title": "In The City",
+      "artist": "Anabel Rose, Herman Suede & Ria Boss",
+      "catalog_id": "6792015377",
+      "query": "In The City Anabel Rose, Herman Suede & Ria Boss",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6792015377"
+    },
+    {
+      "title": "Confession",
+      "artist": "Kunmie",
+      "catalog_id": "1872677462",
+      "query": "Confession Kunmie",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1872677462"
+    },
+    {
+      "title": "Night In Maryland (Sollos Relax Mix)",
+      "artist": "Nonso Amadi",
+      "catalog_id": "1889918958",
+      "query": "Night In Maryland (Sollos Relax Mix) Nonso Amadi",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1889918958"
+    },
+    {
+      "title": "Baby Girl",
+      "artist": "JayO",
+      "catalog_id": "1829651206",
+      "query": "Baby Girl JayO",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1829651206"
+    },
+    {
+      "title": "Say My Name (Late Night Version)",
+      "artist": "Tay Iwar",
+      "catalog_id": "6815287369",
+      "query": "Say My Name (Late Night Version) Tay Iwar",
+      "explicitness": "explicit",
+      "apple_music_url": "https://music.apple.com/us/song/6815287369"
+    },
+    {
+      "title": "LUV UP",
+      "artist": "Boybreed",
+      "catalog_id": "6830579887",
+      "query": "LUV UP Boybreed",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6830579887"
+    },
+    {
+      "title": "Dine with You",
+      "artist": "Blenna",
+      "catalog_id": "1870094029",
+      "query": "Dine with You Blenna",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1870094029"
+    },
+    {
+      "title": "Ifeoma",
+      "artist": "Yarden & taves",
+      "catalog_id": "1795511082",
+      "query": "Ifeoma Yarden & taves",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1795511082"
+    },
+    {
+      "title": "Kuku Love Me",
+      "artist": "Amadi Blue",
+      "catalog_id": "1874677137",
+      "query": "Kuku Love Me Amadi Blue",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/1874677137"
+    },
+    {
+      "title": "Couldn't Cry",
+      "artist": "Ess thee Legend",
+      "catalog_id": "6771025044",
+      "query": "Couldn't Cry Ess thee Legend",
+      "explicitness": "notExplicit",
+      "apple_music_url": "https://music.apple.com/us/song/6771025044"
     }
   ],
   "shortfall": 0,
@@ -415,10 +415,10 @@
   "tempo_filter": "Measured BPM preferred where available. Unknown tempo allowed.",
   "favorites": 0,
   "discoveries": 50,
-  "release_discoveries": 17,
-  "explicit_tracks": 44,
-  "naturally_nonexplicit_tracks": 6,
+  "release_discoveries": 3,
+  "explicit_tracks": 11,
+  "naturally_nonexplicit_tracks": 39,
   "censored_tracks": 0,
-  "rotation_title": "everything i never said nightfall",
-  "naming_mood": "pain-into-power"
+  "rotation_title": "good vibrations late night",
+  "naming_mood": "afro-soul"
 }
